@@ -196,6 +196,11 @@ jobs:
         timeout-minutes: 10
         continue-on-error: true
 
+      # A step's timeout ends its shell but not the node or python under it, which kept
+      # writing data/ through the commit on 2026-11-28 (pull:games): the rebase refused the
+      # dirty tree and none of the day's data shipped. Stop any leftover before the checks.
+      - run: pkill -f '^(node|python) ' || true
+
       # Fatal: a short pull keeps yesterday's data and site. The node tests aren't run: they
       # assume a full latest season (they failed on 2026-27's first night) and footprint's
       # runs out of memory here; the deploy's export is the end-to-end check.
