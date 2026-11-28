@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "ATL",
   "gp": 14,
-  "generatedAt": "2026-11-23T14:05:33.472Z",
+  "generatedAt": "2026-11-28T22:07:29.038Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -14,16 +14,9 @@
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · ATL",
-      "minutes": 452,
-      "poss": 964,
-      "net": 3
-    },
-    {
-      "label": "On, w/o Alexander-Walker",
-      "sub": "2026–27 · ATL",
-      "minutes": 114,
-      "poss": 243,
-      "net": 7.4
+      "minutes": 500,
+      "poss": 1058,
+      "net": 2.8
     },
     {
       "label": "On, w/o Daniels",
@@ -33,6 +26,13 @@
       "net": -18.4
     },
     {
+      "label": "On, w/o Alexander-Walker",
+      "sub": "2026–27 · ATL",
+      "minutes": 114,
+      "poss": 243,
+      "net": 7.4
+    },
+    {
       "label": "On, w/o Okongwu",
       "sub": "2026–27 · ATL",
       "minutes": 76,
@@ -40,11 +40,11 @@
       "net": -8.8
     },
     {
-      "label": "Neither McCollum nor Alexander-Walker",
+      "label": "Neither McCollum nor Daniels",
       "sub": "2026–27 · ATL",
-      "minutes": 168,
-      "poss": 350,
-      "net": 3.4
+      "minutes": 213,
+      "poss": 452,
+      "net": 0.7
     }
   ]
 }

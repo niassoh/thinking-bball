@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "ATL",
-  "gp": 17,
-  "generatedAt": "2026-11-23T14:17:11.887Z",
+  "gp": 18,
+  "generatedAt": "2026-11-28T22:19:07.641Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · ATL",
-      "minutes": 525,
-      "poss": 1121,
-      "net": 4.2
+      "minutes": 558,
+      "poss": 1189,
+      "net": 4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · ATL",
-      "minutes": 296,
-      "poss": 631,
-      "net": 1
-    },
-    {
-      "label": "On, w/o Alexander-Walker",
-      "sub": "2026–27 · ATL",
-      "minutes": 113,
-      "poss": 244,
-      "net": -1.6
+      "minutes": 311,
+      "poss": 657,
+      "net": 1.1
     },
     {
       "label": "On, w/o Daniels",
       "sub": "2026–27 · ATL",
-      "minutes": 95,
-      "poss": 205,
-      "net": -7.3
+      "minutes": 103,
+      "poss": 225,
+      "net": -4.5
+    },
+    {
+      "label": "On, w/o Alexander-Walker",
+      "sub": "2026–27 · ATL",
+      "minutes": 116,
+      "poss": 250,
+      "net": -2
     },
     {
       "label": "On, w/o Johnson",
       "sub": "2026–27 · ATL",
-      "minutes": 130,
-      "poss": 275,
-      "net": 8.4
+      "minutes": 131,
+      "poss": 276,
+      "net": 7.2
     },
     {
-      "label": "Neither Okongwu nor Alexander-Walker",
+      "label": "Neither Okongwu nor Daniels",
       "sub": "2026–27 · ATL",
-      "minutes": 169,
-      "poss": 349,
-      "net": 9.7
+      "minutes": 192,
+      "poss": 407,
+      "net": -4.9
     }
   ]
 }
