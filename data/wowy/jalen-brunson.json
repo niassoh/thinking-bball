@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "NYK",
-  "gp": 18,
-  "generatedAt": "2026-11-26T13:34:36.695Z",
+  "gp": 19,
+  "generatedAt": "2026-11-29T14:31:56.194Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · NYK",
-      "minutes": 621,
-      "poss": 1227,
+      "minutes": 661,
+      "poss": 1309,
       "net": 5.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · NYK",
-      "minutes": 248,
-      "poss": 485,
-      "net": 9.3
+      "minutes": 256,
+      "poss": 500,
+      "net": 7.4
     },
     {
       "label": "On, w/o Towns",
       "sub": "2026–27 · NYK",
-      "minutes": 236,
-      "poss": 453,
-      "net": 0.7
-    },
-    {
-      "label": "On, w/o Anunoby",
-      "sub": "2026–27 · NYK",
-      "minutes": 259,
-      "poss": 502,
-      "net": 7.6
+      "minutes": 250,
+      "poss": 482,
+      "net": 0
     },
     {
       "label": "On, w/o Shamet",
       "sub": "2026–27 · NYK",
-      "minutes": 278,
-      "poss": 545,
-      "net": -10.7
+      "minutes": 288,
+      "poss": 565,
+      "net": -9.7
+    },
+    {
+      "label": "On, w/o Bridges",
+      "sub": "2026–27 · NYK",
+      "minutes": 275,
+      "poss": 539,
+      "net": 12.4
     },
     {
       "label": "Neither Brunson nor Towns",
       "sub": "2026–27 · NYK",
       "minutes": 79,
       "poss": 155,
-      "net": -18.1
+      "net": -19.4
     }
   ]
 }

@@ -1,22 +1,22 @@
 {
   "season": "2026-27",
   "team": "UTA",
-  "gp": 18,
-  "generatedAt": "2026-11-24T13:36:31.101Z",
+  "gp": 19,
+  "generatedAt": "2026-11-28T22:06:16.265Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · UTA",
-      "minutes": 329,
-      "poss": 666,
-      "net": -6.3
+      "minutes": 341,
+      "poss": 689,
+      "net": -6
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · UTA",
-      "minutes": 593,
-      "poss": 1237,
-      "net": -8.2
+      "minutes": 629,
+      "poss": 1314,
+      "net": -8.8
     },
     {
       "label": "On, w/o George",
@@ -26,25 +26,25 @@
       "net": -9.1
     },
     {
-      "label": "On, w/o Bailey",
-      "sub": "2026–27 · UTA",
-      "minutes": 202,
-      "poss": 409,
-      "net": -2.4
-    },
-    {
       "label": "On, w/o Peterson",
       "sub": "2026–27 · UTA",
-      "minutes": 155,
-      "poss": 322,
-      "net": -12.1
+      "minutes": 167,
+      "poss": 345,
+      "net": -11
+    },
+    {
+      "label": "On, w/o Bailey",
+      "sub": "2026–27 · UTA",
+      "minutes": 213,
+      "poss": 429,
+      "net": -1.2
     },
     {
       "label": "Neither Okogie nor George",
       "sub": "2026–27 · UTA",
-      "minutes": 154,
-      "poss": 335,
-      "net": -7.8
+      "minutes": 165,
+      "poss": 356,
+      "net": -7
     }
   ]
 }

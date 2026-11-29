@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "UTA",
   "gp": 15,
-  "generatedAt": "2026-11-24T13:48:16.765Z",
+  "generatedAt": "2026-11-28T22:19:46.337Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -14,9 +14,9 @@
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · UTA",
-      "minutes": 602,
-      "poss": 1248,
-      "net": -9.2
+      "minutes": 650,
+      "poss": 1348,
+      "net": -9.5
     },
     {
       "label": "On, w/o George",
@@ -26,13 +26,6 @@
       "net": -11.8
     },
     {
-      "label": "On, w/o Bailey",
-      "sub": "2026–27 · UTA",
-      "minutes": 120,
-      "poss": 248,
-      "net": 0.4
-    },
-    {
       "label": "On, w/o Peterson",
       "sub": "2026–27 · UTA",
       "minutes": 150,
@@ -40,11 +33,18 @@
       "net": 2.5
     },
     {
+      "label": "On, w/o Bailey",
+      "sub": "2026–27 · UTA",
+      "minutes": 120,
+      "poss": 248,
+      "net": 0.4
+    },
+    {
       "label": "Neither Bamba nor George",
       "sub": "2026–27 · UTA",
-      "minutes": 226,
-      "poss": 483,
-      "net": -7
+      "minutes": 236,
+      "poss": 504,
+      "net": -6.5
     }
   ]
 }

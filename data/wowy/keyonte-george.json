@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "UTA",
-  "gp": 18,
-  "generatedAt": "2026-11-24T13:35:00.385Z",
+  "gp": 19,
+  "generatedAt": "2026-11-29T14:39:05.923Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · UTA",
-      "minutes": 595,
-      "poss": 1215,
-      "net": -7
+      "minutes": 632,
+      "poss": 1294,
+      "net": -7.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · UTA",
-      "minutes": 327,
-      "poss": 687,
-      "net": -8.4
-    },
-    {
-      "label": "On, w/o Bailey",
-      "sub": "2026–27 · UTA",
-      "minutes": 141,
-      "poss": 286,
-      "net": -3.5
+      "minutes": 338,
+      "poss": 708,
+      "net": -8.1
     },
     {
       "label": "On, w/o Peterson",
       "sub": "2026–27 · UTA",
-      "minutes": 217,
-      "poss": 448,
-      "net": -10.3
+      "minutes": 231,
+      "poss": 477,
+      "net": -8.2
+    },
+    {
+      "label": "On, w/o Bailey",
+      "sub": "2026–27 · UTA",
+      "minutes": 154,
+      "poss": 313,
+      "net": -5.1
     },
     {
       "label": "On, w/o Mykhailiuk",
       "sub": "2026–27 · UTA",
-      "minutes": 431,
-      "poss": 873,
-      "net": -8
+      "minutes": 451,
+      "poss": 915,
+      "net": -8.5
     },
     {
-      "label": "Neither George nor Bailey",
+      "label": "Neither George nor Peterson",
       "sub": "2026–27 · UTA",
-      "minutes": 205,
-      "poss": 421,
-      "net": -7.6
+      "minutes": 131,
+      "poss": 286,
+      "net": 2.5
     }
   ]
 }
