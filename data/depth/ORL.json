@@ -1,7 +1,7 @@
 {
   "team": "ORL",
   "season": "2026-27",
-  "generatedAt": "2026-11-29T13:05:07.487Z",
+  "generatedAt": "2026-11-30T15:26:16.858Z",
   "rows": [
     {
       "pos": "PG",
@@ -28,7 +28,7 @@
           "name": "Anthony Black",
           "slug": "anthony-black",
           "espnId": "4712849",
-          "status": "DTD"
+          "status": null
         }
       ]
     },
@@ -39,12 +39,6 @@
           "name": "Anthony Black",
           "slug": "anthony-black",
           "espnId": "4712849",
-          "status": "DTD"
-        },
-        {
-          "name": "Desmond Bane",
-          "slug": "desmond-bane",
-          "espnId": "4066320",
           "status": null
         },
         {
@@ -52,6 +46,12 @@
           "slug": "kevin-porter-jr",
           "espnId": "4397140",
           "status": "DTD"
+        },
+        {
+          "name": "Desmond Bane",
+          "slug": "desmond-bane",
+          "espnId": "4066320",
+          "status": null
         },
         {
           "name": "Jamal Cain",
@@ -100,15 +100,15 @@
           "status": null
         },
         {
-          "name": "Nikola Vucevic",
-          "slug": "nikola-vucevic",
-          "espnId": "6478",
-          "status": null
-        },
-        {
           "name": "Tristan da Silva",
           "slug": "tristan-da-silva",
           "espnId": "4702382",
+          "status": null
+        },
+        {
+          "name": "Nikola Vucevic",
+          "slug": "nikola-vucevic",
+          "espnId": "6478",
           "status": null
         },
         {

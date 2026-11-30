@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "CHI",
   "gp": 17,
-  "generatedAt": "2026-11-29T15:59:54.749Z",
+  "generatedAt": "2026-11-30T14:58:01.211Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -19,18 +19,18 @@
       "net": -7
     },
     {
-      "label": "On, w/o Giddey",
-      "sub": "2026–27 · CHI",
-      "minutes": 226,
-      "poss": 472,
-      "net": -1.1
-    },
-    {
       "label": "On, w/o Buzelis",
       "sub": "2026–27 · CHI",
       "minutes": 183,
       "poss": 385,
       "net": -2.9
+    },
+    {
+      "label": "On, w/o Giddey",
+      "sub": "2026–27 · CHI",
+      "minutes": 226,
+      "poss": 472,
+      "net": -1.1
     },
     {
       "label": "On, w/o Okoro",
@@ -40,11 +40,11 @@
       "net": 5.3
     },
     {
-      "label": "Neither Hield nor Giddey",
+      "label": "Neither Hield nor Buzelis",
       "sub": "2026–27 · CHI",
-      "minutes": 183,
-      "poss": 385,
-      "net": -6.5
+      "minutes": 196,
+      "poss": 409,
+      "net": -1
     }
   ]
 }

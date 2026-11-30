@@ -1,7 +1,7 @@
 {
   "team": "SAS",
   "season": "2026-27",
-  "generatedAt": "2026-11-29T13:05:09.217Z",
+  "generatedAt": "2026-11-30T15:26:18.684Z",
   "rows": [
     {
       "pos": "PG",
@@ -19,15 +19,15 @@
           "status": null
         },
         {
-          "name": "Ja'Kobi Gillespie",
-          "slug": "ja-kobi-gillespie",
-          "espnId": "5107968",
+          "name": "Dylan Harper",
+          "slug": "dylan-harper",
+          "espnId": "5037871",
           "status": null
         },
         {
-          "name": "David Jones Garcia",
-          "slug": "david-jones-garcia",
-          "espnId": "4713010",
+          "name": "Ja'Kobi Gillespie",
+          "slug": "ja-kobi-gillespie",
+          "espnId": "5107968",
           "status": null
         }
       ]
@@ -45,7 +45,7 @@
           "name": "Keldon Johnson",
           "slug": "keldon-johnson",
           "espnId": "4395723",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Julian Champagnie",
@@ -54,9 +54,9 @@
           "status": null
         },
         {
-          "name": "Jordan McLaughlin",
-          "slug": "jordan-mclaughlin",
-          "espnId": "3134916",
+          "name": "Dylan Harper",
+          "slug": "dylan-harper",
+          "espnId": "5037871",
           "status": null
         }
       ]
@@ -65,9 +65,9 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Devin Vassell",
-          "slug": "devin-vassell",
-          "espnId": "4395630",
+          "name": "Dylan Harper",
+          "slug": "dylan-harper",
+          "espnId": "5037871",
           "status": null
         },
         {
@@ -86,13 +86,19 @@
           "name": "Keldon Johnson",
           "slug": "keldon-johnson",
           "espnId": "4395723",
-          "status": "DTD"
+          "status": null
         }
       ]
     },
     {
       "pos": "PF",
       "players": [
+        {
+          "name": "Devin Vassell",
+          "slug": "devin-vassell",
+          "espnId": "4395630",
+          "status": null
+        },
         {
           "name": "Julian Champagnie",
           "slug": "julian-champagnie",
@@ -110,12 +116,6 @@
           "slug": "harrison-barnes",
           "espnId": "6578",
           "status": null
-        },
-        {
-          "name": "Keldon Johnson",
-          "slug": "keldon-johnson",
-          "espnId": "4395723",
-          "status": "DTD"
         }
       ]
     },
