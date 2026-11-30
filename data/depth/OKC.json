@@ -1,7 +1,7 @@
 {
   "team": "OKC",
   "season": "2026-27",
-  "generatedAt": "2026-11-25T14:01:29.621Z",
+  "generatedAt": "2026-11-30T15:26:16.458Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,9 +13,9 @@
           "status": null
         },
         {
-          "name": "Bennett Stirtz",
-          "slug": "bennett-stirtz",
-          "espnId": "5241364",
+          "name": "Jared McCain",
+          "slug": "jared-mccain",
+          "espnId": "4683778",
           "status": null
         },
         {
@@ -25,9 +25,9 @@
           "status": null
         },
         {
-          "name": "Jared McCain",
-          "slug": "jared-mccain",
-          "espnId": "4683778",
+          "name": "Bennett Stirtz",
+          "slug": "bennett-stirtz",
+          "espnId": "5241364",
           "status": null
         }
       ]
@@ -36,9 +36,9 @@
       "pos": "SG",
       "players": [
         {
-          "name": "Jared McCain",
-          "slug": "jared-mccain",
-          "espnId": "4683778",
+          "name": "Bennett Stirtz",
+          "slug": "bennett-stirtz",
+          "espnId": "5241364",
           "status": null
         },
         {
@@ -48,9 +48,9 @@
           "status": null
         },
         {
-          "name": "Bennett Stirtz",
-          "slug": "bennett-stirtz",
-          "espnId": "5241364",
+          "name": "Jared McCain",
+          "slug": "jared-mccain",
+          "espnId": "4683778",
           "status": null
         },
         {
@@ -71,15 +71,15 @@
           "status": null
         },
         {
-          "name": "Alex Caruso",
-          "slug": "alex-caruso",
-          "espnId": "2991350",
-          "status": null
-        },
-        {
           "name": "Kenrich Williams",
           "slug": "kenrich-williams",
           "espnId": "3133626",
+          "status": null
+        },
+        {
+          "name": "Alex Caruso",
+          "slug": "alex-caruso",
+          "espnId": "2991350",
           "status": null
         },
         {
@@ -100,6 +100,12 @@
           "status": "OUT"
         },
         {
+          "name": "Micah Peavy",
+          "slug": "micah-peavy",
+          "espnId": "4432185",
+          "status": null
+        },
+        {
           "name": "Kenrich Williams",
           "slug": "kenrich-williams",
           "espnId": "3133626",
@@ -110,12 +116,6 @@
           "slug": "jaylin-williams",
           "espnId": "4432823",
           "status": "OUT"
-        },
-        {
-          "name": "Alex Caruso",
-          "slug": "alex-caruso",
-          "espnId": "2991350",
-          "status": null
         }
       ]
     },
@@ -141,10 +141,10 @@
           "status": "OUT"
         },
         {
-          "name": "Thomas Sorber",
-          "slug": "thomas-sorber",
-          "espnId": "5061603",
-          "status": "OUT"
+          "name": "Kenrich Williams",
+          "slug": "kenrich-williams",
+          "espnId": "3133626",
+          "status": null
         }
       ]
     }

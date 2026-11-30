@@ -1,7 +1,7 @@
 {
   "team": "UTA",
   "season": "2026-27",
-  "generatedAt": "2026-11-30T13:08:55.112Z",
+  "generatedAt": "2026-11-30T15:26:19.443Z",
   "rows": [
     {
       "pos": "PG",
@@ -45,7 +45,7 @@
           "name": "Svi Mykhailiuk",
           "slug": "svi-mykhailiuk",
           "espnId": "3133602",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Brice Sensabaugh",
@@ -123,6 +123,12 @@
       "pos": "C",
       "players": [
         {
+          "name": "Jusuf Nurkic",
+          "slug": "jusuf-nurkic",
+          "espnId": "3102530",
+          "status": null
+        },
+        {
           "name": "Jaxson Hayes",
           "slug": "jaxson-hayes",
           "espnId": "4397077",
@@ -138,12 +144,6 @@
           "name": "Kyle Filipowski",
           "slug": "kyle-filipowski",
           "espnId": "4684793",
-          "status": null
-        },
-        {
-          "name": "Jusuf Nurkic",
-          "slug": "jusuf-nurkic",
-          "espnId": "3102530",
           "status": null
         }
       ]
