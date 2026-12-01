@@ -1,11 +1,17 @@
 {
   "team": "IND",
   "season": "2026-27",
-  "generatedAt": "2026-11-29T13:05:04.104Z",
+  "generatedAt": "2026-12-01T13:05:48.143Z",
   "rows": [
     {
       "pos": "PG",
       "players": [
+        {
+          "name": "Tyrese Haliburton",
+          "slug": "tyrese-haliburton",
+          "espnId": "4396993",
+          "status": "OUT"
+        },
         {
           "name": "Andrew Nembhard",
           "slug": "andrew-nembhard",
@@ -16,19 +22,13 @@
           "name": "T.J. McConnell",
           "slug": "tj-mcconnell",
           "espnId": "2530530",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Braden Smith",
           "slug": "braden-smith",
           "espnId": "5105854",
           "status": null
-        },
-        {
-          "name": "Quenton Jackson",
-          "slug": "quenton-jackson",
-          "espnId": "4592829",
-          "status": "DTD"
         }
       ]
     },
@@ -45,7 +45,7 @@
           "name": "Quenton Jackson",
           "slug": "quenton-jackson",
           "espnId": "4592829",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Braden Smith",
@@ -80,7 +80,7 @@
           "name": "Quenton Jackson",
           "slug": "quenton-jackson",
           "espnId": "4592829",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Kelly Oubre Jr.",
