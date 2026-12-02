@@ -1,48 +1,72 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-10-28T14:48:20.460Z",
+  "generatedAt": "2026-12-02T14:48:43.261Z",
   "recent": {
-    "start": "2026-09-28",
-    "end": "2026-10-27",
-    "games": 3,
-    "seasonGames": 3
+    "start": "2026-11-02",
+    "end": "2026-12-01",
+    "games": 7,
+    "seasonGames": 10
   },
   "games": [
     {
-      "date": "2026-10-25",
-      "gameId": "0022600117",
-      "opp": "PHI",
-      "home": false,
-      "result": "W",
-      "pts": 2,
-      "reb": 0,
-      "ast": 0,
-      "ts": 100,
-      "oppRank": 12
-    },
-    {
-      "date": "2026-10-23",
-      "gameId": "0022600098",
-      "opp": "MIA",
-      "home": false,
-      "result": "W",
-      "pts": 12,
-      "reb": 3,
-      "ast": 1,
-      "ts": 54.5,
-      "oppRank": 26
-    },
-    {
-      "date": "2026-10-20",
-      "gameId": "0022600001",
-      "opp": "BOS",
+      "date": "2026-11-30",
+      "gameId": "0022600313",
+      "opp": "DEN",
       "home": true,
       "result": "W",
-      "pts": 8,
+      "pts": 18,
+      "reb": 8,
+      "ast": 10,
+      "ts": 60.7,
+      "oppRank": 16
+    },
+    {
+      "date": "2026-11-29",
+      "gameId": "0022600306",
+      "opp": "ORL",
+      "home": true,
+      "result": "L",
+      "pts": 23,
       "reb": 2,
-      "ast": 2,
-      "ts": 40,
-      "oppRank": 7
+      "ast": 4,
+      "ts": 82.1,
+      "oppRank": 19
+    },
+    {
+      "date": "2026-11-27",
+      "gameId": "0022600065",
+      "opp": "MIL",
+      "home": true,
+      "result": "W",
+      "pts": 22,
+      "reb": 1,
+      "ast": 3,
+      "ts": 68.8,
+      "oppRank": 29
+    },
+    {
+      "date": "2026-11-24",
+      "gameId": "0022600052",
+      "opp": "ORL",
+      "home": false,
+      "result": "W",
+      "pts": 21,
+      "reb": 4,
+      "ast": 0,
+      "ts": 70,
+      "oppRank": 19
+    },
+    {
+      "date": "2026-11-22",
+      "gameId": "0022600280",
+      "opp": "ATL",
+      "home": false,
+      "result": "L",
+      "pts": 19,
+      "reb": 2,
+      "ast": 3,
+      "ts": 59.4,
+      "oppRank": 10
     }
   ]
 }

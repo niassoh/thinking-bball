@@ -1,7 +1,7 @@
 {
   "team": "UTA",
   "season": "2026-27",
-  "generatedAt": "2026-12-01T13:05:54.647Z",
+  "generatedAt": "2026-12-02T13:15:51.404Z",
   "rows": [
     {
       "pos": "PG",
@@ -19,15 +19,15 @@
           "status": null
         },
         {
-          "name": "Darryn Peterson",
-          "slug": "darryn-peterson",
-          "espnId": "5041955",
-          "status": null
-        },
-        {
           "name": "Cam Thomas",
           "slug": "cam-thomas",
           "espnId": "4432174",
+          "status": null
+        },
+        {
+          "name": "Darryn Peterson",
+          "slug": "darryn-peterson",
+          "espnId": "5041955",
           "status": null
         }
       ]
@@ -68,7 +68,7 @@
           "name": "Josh Green",
           "slug": "josh-green",
           "espnId": "4432811",
-          "status": null
+          "status": "OUT"
         },
         {
           "name": "Josh Okogie",
@@ -135,15 +135,15 @@
           "status": null
         },
         {
-          "name": "Mo Bamba",
-          "slug": "mo-bamba",
-          "espnId": "4277919",
-          "status": null
-        },
-        {
           "name": "Kyle Filipowski",
           "slug": "kyle-filipowski",
           "espnId": "4684793",
+          "status": null
+        },
+        {
+          "name": "Mo Bamba",
+          "slug": "mo-bamba",
+          "espnId": "4277919",
           "status": null
         }
       ]

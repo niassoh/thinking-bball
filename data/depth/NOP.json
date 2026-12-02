@@ -1,7 +1,7 @@
 {
   "team": "NOP",
   "season": "2026-27",
-  "generatedAt": "2026-12-01T13:05:50.887Z",
+  "generatedAt": "2026-12-02T13:15:47.597Z",
   "rows": [
     {
       "pos": "PG",
@@ -48,16 +48,16 @@
           "status": null
         },
         {
-          "name": "Herbert Jones",
-          "slug": "herbert-jones",
-          "espnId": "4277813",
-          "status": "DTD"
+          "name": "Bryce McGowens",
+          "slug": "bryce-mcgowens",
+          "espnId": "4576086",
+          "status": null
         },
         {
-          "name": "Jordan Poole",
-          "slug": "jordan-poole",
-          "espnId": "4277956",
-          "status": null
+          "name": "Bennedict Mathurin",
+          "slug": "bennedict-mathurin",
+          "espnId": "4683634",
+          "status": "DTD"
         }
       ]
     },
@@ -100,6 +100,12 @@
           "status": null
         },
         {
+          "name": "Trendon Watford",
+          "slug": "trendon-watford",
+          "espnId": "4431675",
+          "status": null
+        },
+        {
           "name": "Derik Queen",
           "slug": "derik-queen",
           "espnId": "4869780",
@@ -110,12 +116,6 @@
           "slug": "saddiq-bey",
           "espnId": "4397136",
           "status": null
-        },
-        {
-          "name": "Herbert Jones",
-          "slug": "herbert-jones",
-          "espnId": "4277813",
-          "status": "DTD"
         }
       ]
     },
@@ -129,12 +129,6 @@
           "status": "DTD"
         },
         {
-          "name": "Karlo Matkovic",
-          "slug": "karlo-matkovic",
-          "espnId": "4997538",
-          "status": null
-        },
-        {
           "name": "Derik Queen",
           "slug": "derik-queen",
           "espnId": "4869780",
@@ -144,6 +138,12 @@
           "name": "DeAndre Jordan",
           "slug": "deandre-jordan",
           "espnId": "3442",
+          "status": null
+        },
+        {
+          "name": "Trendon Watford",
+          "slug": "trendon-watford",
+          "espnId": "4431675",
           "status": null
         }
       ]

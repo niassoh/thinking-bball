@@ -1,7 +1,7 @@
 {
   "team": "MIN",
   "season": "2026-27",
-  "generatedAt": "2026-12-01T13:05:50.508Z",
+  "generatedAt": "2026-12-02T13:15:47.252Z",
   "rows": [
     {
       "pos": "PG",
@@ -11,35 +11,6 @@
           "slug": "lamelo-ball",
           "espnId": "4432816",
           "status": "OUT"
-        },
-        {
-          "name": "Bones Hyland",
-          "slug": "bones-hyland",
-          "espnId": "4592492",
-          "status": null
-        },
-        {
-          "name": "Ayo Dosunmu",
-          "slug": "ayo-dosunmu",
-          "espnId": "4397002",
-          "status": null
-        },
-        {
-          "name": "Isaiah Evans",
-          "slug": "isaiah-evans",
-          "espnId": "5061585",
-          "status": null
-        }
-      ]
-    },
-    {
-      "pos": "SG",
-      "players": [
-        {
-          "name": "Ayo Dosunmu",
-          "slug": "ayo-dosunmu",
-          "espnId": "4397002",
-          "status": null
         },
         {
           "name": "Terrence Shannon Jr.",
@@ -54,9 +25,38 @@
           "status": null
         },
         {
-          "name": "Isaiah Evans",
-          "slug": "isaiah-evans",
-          "espnId": "5061585",
+          "name": "Ayo Dosunmu",
+          "slug": "ayo-dosunmu",
+          "espnId": "4397002",
+          "status": null
+        }
+      ]
+    },
+    {
+      "pos": "SG",
+      "players": [
+        {
+          "name": "Ayo Dosunmu",
+          "slug": "ayo-dosunmu",
+          "espnId": "4397002",
+          "status": null
+        },
+        {
+          "name": "Bones Hyland",
+          "slug": "bones-hyland",
+          "espnId": "4592492",
+          "status": null
+        },
+        {
+          "name": "Terrence Shannon Jr.",
+          "slug": "terrence-shannon-jr",
+          "espnId": "4432847",
+          "status": null
+        },
+        {
+          "name": "Zyon Pullin",
+          "slug": "zyon-pullin",
+          "espnId": "4592979",
           "status": null
         }
       ]

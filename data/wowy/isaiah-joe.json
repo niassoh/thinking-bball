@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "DET",
-  "gp": 3,
-  "generatedAt": "2026-10-28T14:48:20.461Z",
+  "gp": 10,
+  "generatedAt": "2026-12-02T14:48:43.262Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · DET",
-      "minutes": 42,
-      "poss": 89,
-      "net": -15.7
+      "minutes": 159,
+      "poss": 322,
+      "net": 12.1
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DET",
-      "minutes": 150,
-      "poss": 304,
-      "net": 12.5
+      "minutes": 715,
+      "poss": 1454,
+      "net": 4.9
+    },
+    {
+      "label": "On, w/o Jenkins",
+      "sub": "2026–27 · DET",
+      "minutes": 66,
+      "poss": 135,
+      "net": -4.4
+    },
+    {
+      "label": "On, w/o Thompson",
+      "sub": "2026–27 · DET",
+      "minutes": 78,
+      "poss": 162,
+      "net": 18
     },
     {
       "label": "On, w/o Cunningham",
       "sub": "2026–27 · DET",
-      "minutes": 21,
-      "poss": 44,
-      "net": 0
+      "minutes": 117,
+      "poss": 236,
+      "net": 19.1
     },
     {
-      "label": "On, w/o Robinson",
+      "label": "Neither Joe nor Jenkins",
       "sub": "2026–27 · DET",
-      "minutes": 42,
-      "poss": 89,
-      "net": -15.7
-    },
-    {
-      "label": "On, w/o Collins",
-      "sub": "2026–27 · DET",
-      "minutes": 25,
-      "poss": 52,
-      "net": -3.8
-    },
-    {
-      "label": "Neither Joe nor Cunningham",
-      "sub": "2026–27 · DET",
-      "minutes": 37,
-      "poss": 75,
-      "net": 14.7
+      "minutes": 256,
+      "poss": 518,
+      "net": 1.2
     }
   ]
 }
