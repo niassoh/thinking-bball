@@ -1,7 +1,7 @@
 {
   "team": "MIL",
   "season": "2026-27",
-  "generatedAt": "2026-12-01T13:05:50.139Z",
+  "generatedAt": "2026-12-02T18:01:32.594Z",
   "rows": [
     {
       "pos": "PG",
@@ -28,7 +28,7 @@
           "name": "Kasparas Jakucionis",
           "slug": "kasparas-jakucionis",
           "espnId": "5214640",
-          "status": "OUT"
+          "status": null
         }
       ]
     },
@@ -42,22 +42,22 @@
           "status": null
         },
         {
+          "name": "Kasparas Jakucionis",
+          "slug": "kasparas-jakucionis",
+          "espnId": "5214640",
+          "status": null
+        },
+        {
           "name": "Brayden Burries",
           "slug": "brayden-burries",
           "espnId": "5082206",
           "status": null
         },
         {
-          "name": "Ryan Rollins",
-          "slug": "ryan-rollins",
-          "espnId": "4591725",
+          "name": "AJ Green",
+          "slug": "aj-green",
+          "espnId": "4397475",
           "status": null
-        },
-        {
-          "name": "Jaime Jaquez Jr.",
-          "slug": "jaime-jaquez-jr",
-          "espnId": "4432848",
-          "status": "DTD"
         }
       ]
     },
@@ -71,21 +71,21 @@
           "status": "DTD"
         },
         {
-          "name": "Kasparas Jakucionis",
-          "slug": "kasparas-jakucionis",
-          "espnId": "5214640",
-          "status": "OUT"
-        },
-        {
           "name": "Nate Ament",
           "slug": "nate-ament",
           "espnId": "5164559",
           "status": null
         },
         {
-          "name": "Kyle Kuzma",
-          "slug": "kyle-kuzma",
-          "espnId": "3134907",
+          "name": "Kasparas Jakucionis",
+          "slug": "kasparas-jakucionis",
+          "espnId": "5214640",
+          "status": null
+        },
+        {
+          "name": "Ousmane Dieng",
+          "slug": "ousmane-dieng",
+          "espnId": "4997526",
           "status": null
         }
       ]
@@ -106,16 +106,16 @@
           "status": null
         },
         {
+          "name": "Ousmane Dieng",
+          "slug": "ousmane-dieng",
+          "espnId": "4997526",
+          "status": null
+        },
+        {
           "name": "Kel'el Ware",
           "slug": "kel-el-ware",
           "espnId": "5105623",
           "status": null
-        },
-        {
-          "name": "Jaime Jaquez Jr.",
-          "slug": "jaime-jaquez-jr",
-          "espnId": "4432848",
-          "status": "DTD"
         }
       ]
     },
@@ -123,27 +123,27 @@
       "pos": "C",
       "players": [
         {
-          "name": "Myles Turner",
-          "slug": "myles-turner",
-          "espnId": "3133628",
-          "status": "OUT"
-        },
-        {
           "name": "Kel'el Ware",
           "slug": "kel-el-ware",
           "espnId": "5105623",
           "status": null
         },
         {
-          "name": "Jericho Sims",
-          "slug": "jericho-sims",
-          "espnId": "4277922",
-          "status": null
-        },
-        {
           "name": "Ousmane Dieng",
           "slug": "ousmane-dieng",
           "espnId": "4997526",
+          "status": null
+        },
+        {
+          "name": "Pete Nance",
+          "slug": "pete-nance",
+          "espnId": "4397233",
+          "status": null
+        },
+        {
+          "name": "Jericho Sims",
+          "slug": "jericho-sims",
+          "espnId": "4277922",
           "status": null
         }
       ]

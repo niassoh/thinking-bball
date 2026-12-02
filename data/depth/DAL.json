@@ -1,7 +1,7 @@
 {
   "team": "DAL",
   "season": "2026-27",
-  "generatedAt": "2026-12-01T13:05:46.186Z",
+  "generatedAt": "2026-12-02T13:15:43.228Z",
   "rows": [
     {
       "pos": "PG",
@@ -22,7 +22,7 @@
           "name": "Marcus Sasser",
           "slug": "marcus-sasser",
           "espnId": "4432107",
-          "status": null
+          "status": "OUT"
         },
         {
           "name": "Cooper Flagg",
@@ -48,15 +48,15 @@
           "status": null
         },
         {
-          "name": "Marcus Sasser",
-          "slug": "marcus-sasser",
-          "espnId": "4432107",
-          "status": null
-        },
-        {
           "name": "Kyrie Irving",
           "slug": "kyrie-irving",
           "espnId": "6442",
+          "status": null
+        },
+        {
+          "name": "Walter Clayton Jr.",
+          "slug": "walter-clayton-jr",
+          "espnId": "4896372",
           "status": null
         }
       ]

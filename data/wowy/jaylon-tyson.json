@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "CLE",
-  "gp": 11,
-  "generatedAt": "2026-11-30T14:58:49.466Z",
+  "gp": 12,
+  "generatedAt": "2026-12-02T18:29:40.973Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · CLE",
-      "minutes": 232,
-      "poss": 478,
-      "net": 4
+      "minutes": 288,
+      "poss": 593,
+      "net": 0.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · CLE",
-      "minutes": 685,
-      "poss": 1423,
-      "net": -0.8
-    },
-    {
-      "label": "On, w/o Harden",
-      "sub": "2026–27 · CLE",
-      "minutes": 117,
-      "poss": 250,
-      "net": 18
+      "minutes": 725,
+      "poss": 1504,
+      "net": -1.2
     },
     {
       "label": "On, w/o Mitchell",
       "sub": "2026–27 · CLE",
-      "minutes": 108,
-      "poss": 215,
-      "net": 1.4
+      "minutes": 122,
+      "poss": 245,
+      "net": 4.5
+    },
+    {
+      "label": "On, w/o Harden",
+      "sub": "2026–27 · CLE",
+      "minutes": 155,
+      "poss": 327,
+      "net": 9.8
     },
     {
       "label": "On, w/o Allen",
       "sub": "2026–27 · CLE",
-      "minutes": 146,
-      "poss": 300,
-      "net": 9.7
+      "minutes": 155,
+      "poss": 317,
+      "net": 11
     },
     {
-      "label": "Neither Tyson nor Harden",
+      "label": "Neither Tyson nor Mitchell",
       "sub": "2026–27 · CLE",
-      "minutes": 190,
-      "poss": 387,
-      "net": -7.8
+      "minutes": 219,
+      "poss": 447,
+      "net": -1.1
     }
   ]
 }

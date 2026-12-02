@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "MIL",
-  "gp": 19,
-  "generatedAt": "2026-11-29T15:47:35.887Z",
+  "gp": 20,
+  "generatedAt": "2026-12-02T18:27:27.304Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MIL",
-      "minutes": 599,
-      "poss": 1259,
-      "net": -10.9
+      "minutes": 631,
+      "poss": 1331,
+      "net": -10.2
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIL",
-      "minutes": 409,
-      "poss": 842,
-      "net": -9.7
-    },
-    {
-      "label": "On, w/o Jaquez Jr.",
-      "sub": "2026–27 · MIL",
-      "minutes": 197,
-      "poss": 395,
-      "net": -10.9
+      "minutes": 425,
+      "poss": 872,
+      "net": -8.7
     },
     {
       "label": "On, w/o Kuzma",
       "sub": "2026–27 · MIL",
-      "minutes": 196,
-      "poss": 407,
-      "net": -12.3
+      "minutes": 202,
+      "poss": 422,
+      "net": -11.4
+    },
+    {
+      "label": "On, w/o Jaquez Jr.",
+      "sub": "2026–27 · MIL",
+      "minutes": 229,
+      "poss": 467,
+      "net": -9
     },
     {
       "label": "On, w/o Burries",
       "sub": "2026–27 · MIL",
-      "minutes": 347,
-      "poss": 746,
-      "net": -14.1
+      "minutes": 376,
+      "poss": 813,
+      "net": -12.3
     },
     {
-      "label": "Neither Herro nor Jaquez Jr.",
+      "label": "Neither Herro nor Kuzma",
       "sub": "2026–27 · MIL",
-      "minutes": 256,
-      "poss": 516,
-      "net": -12.4
+      "minutes": 296,
+      "poss": 595,
+      "net": -5.4
     }
   ]
 }

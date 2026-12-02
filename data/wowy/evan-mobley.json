@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "CLE",
   "gp": 12,
-  "generatedAt": "2026-11-26T13:49:45.877Z",
+  "generatedAt": "2026-12-02T18:38:08.547Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -14,16 +14,9 @@
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · CLE",
-      "minutes": 534,
-      "poss": 1113,
-      "net": 2.3
-    },
-    {
-      "label": "On, w/o Harden",
-      "sub": "2026–27 · CLE",
-      "minutes": 64,
-      "poss": 126,
-      "net": 7.9
+      "minutes": 630,
+      "poss": 1309,
+      "net": 0.3
     },
     {
       "label": "On, w/o Mitchell",
@@ -33,6 +26,13 @@
       "net": -27.7
     },
     {
+      "label": "On, w/o Harden",
+      "sub": "2026–27 · CLE",
+      "minutes": 64,
+      "poss": 126,
+      "net": 7.9
+    },
+    {
       "label": "On, w/o Allen",
       "sub": "2026–27 · CLE",
       "minutes": 257,
@@ -40,11 +40,11 @@
       "net": -1
     },
     {
-      "label": "Neither Mobley nor Harden",
+      "label": "Neither Mobley nor Mitchell",
       "sub": "2026–27 · CLE",
       "minutes": 243,
-      "poss": 511,
-      "net": 1
+      "poss": 497,
+      "net": 12.1
     }
   ]
 }

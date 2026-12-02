@@ -1,7 +1,7 @@
 {
   "team": "POR",
   "season": "2026-27",
-  "generatedAt": "2026-12-01T13:05:53.112Z",
+  "generatedAt": "2026-12-02T18:01:35.403Z",
   "rows": [
     {
       "pos": "PG",
@@ -11,6 +11,12 @@
           "slug": "damian-lillard",
           "espnId": "6606",
           "status": "OUT"
+        },
+        {
+          "name": "Ja Morant",
+          "slug": "ja-morant",
+          "espnId": "4279888",
+          "status": null
         },
         {
           "name": "Jrue Holiday",
@@ -23,12 +29,6 @@
           "slug": "scoot-henderson",
           "espnId": "4683678",
           "status": null
-        },
-        {
-          "name": "Deni Avdija",
-          "slug": "deni-avdija",
-          "espnId": "4683021",
-          "status": "DTD"
         }
       ]
     },
@@ -54,10 +54,10 @@
           "status": null
         },
         {
-          "name": "Damian Lillard",
-          "slug": "damian-lillard",
-          "espnId": "6606",
-          "status": "OUT"
+          "name": "Ja Morant",
+          "slug": "ja-morant",
+          "espnId": "4279888",
+          "status": null
         }
       ]
     },
@@ -77,16 +77,16 @@
           "status": null
         },
         {
+          "name": "Chris Youngblood",
+          "slug": "chris-youngblood",
+          "espnId": "4706557",
+          "status": "OUT"
+        },
+        {
           "name": "Sidy Cissoko",
           "slug": "sidy-cissoko",
           "espnId": "5081727",
           "status": null
-        },
-        {
-          "name": "Deni Avdija",
-          "slug": "deni-avdija",
-          "espnId": "4683021",
-          "status": "DTD"
         }
       ]
     },
@@ -97,7 +97,7 @@
           "name": "Deni Avdija",
           "slug": "deni-avdija",
           "espnId": "4683021",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Sidy Cissoko",
@@ -106,15 +106,15 @@
           "status": null
         },
         {
-          "name": "Jayson Kent",
-          "slug": "jayson-kent",
-          "espnId": "4703889",
-          "status": null
-        },
-        {
           "name": "Micah Potter",
           "slug": "micah-potter",
           "espnId": "4066399",
+          "status": null
+        },
+        {
+          "name": "Jayson Kent",
+          "slug": "jayson-kent",
+          "espnId": "4703889",
           "status": null
         }
       ]
@@ -144,7 +144,7 @@
           "name": "Yang Hansen",
           "slug": "yang-hansen",
           "espnId": "5217746",
-          "status": "OUT"
+          "status": "DTD"
         }
       ]
     }

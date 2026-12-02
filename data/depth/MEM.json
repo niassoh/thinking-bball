@@ -1,7 +1,7 @@
 {
   "team": "MEM",
   "season": "2026-27",
-  "generatedAt": "2026-12-01T13:05:49.422Z",
+  "generatedAt": "2026-12-02T18:01:31.834Z",
   "rows": [
     {
       "pos": "PG",
@@ -115,7 +115,7 @@
           "name": "Isaiah Stewart",
           "slug": "isaiah-stewart",
           "espnId": "4432810",
-          "status": "DTD"
+          "status": null
         }
       ]
     },
@@ -126,24 +126,24 @@
           "name": "Zach Edey",
           "slug": "zach-edey",
           "espnId": "4600663",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Isaiah Stewart",
           "slug": "isaiah-stewart",
           "espnId": "4432810",
-          "status": "DTD"
+          "status": null
+        },
+        {
+          "name": "Lawson Lovering",
+          "slug": "lawson-lovering",
+          "espnId": "4596528",
+          "status": null
         },
         {
           "name": "Quinten Post",
           "slug": "quinten-post",
           "espnId": "4593016",
-          "status": null
-        },
-        {
-          "name": "Taylor Hendricks",
-          "slug": "taylor-hendricks",
-          "espnId": "4684806",
           "status": null
         }
       ]
