@@ -37,7 +37,7 @@
   },
   {
     "slug": "leonard-miller",
-    "status": "OUT",
+    "status": "DTD",
     "team": "Chicago Bulls",
     "reason": "injured but not on a depth chart"
   },
@@ -121,7 +121,7 @@
   },
   {
     "slug": "isaiah-crawford",
-    "status": "OUT",
+    "status": "DTD",
     "team": "Houston Rockets",
     "reason": "injured but not on a depth chart"
   },
@@ -180,6 +180,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "cormac-ryan",
+    "status": "DTD",
+    "team": "Milwaukee Bucks",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "myles-turner",
     "status": "OUT",
     "team": "Milwaukee Bucks",
@@ -201,6 +207,12 @@
     "slug": "anthony-edwards",
     "status": "OUT",
     "team": "Minnesota Timberwolves",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "malik-dia",
+    "status": "DTD",
+    "team": "New Orleans Pelicans",
     "reason": "injured but not on a depth chart"
   },
   {
