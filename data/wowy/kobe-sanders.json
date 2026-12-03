@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "LAC",
-  "gp": 19,
-  "generatedAt": "2026-12-02T18:30:00.102Z",
+  "gp": 20,
+  "generatedAt": "2026-12-03T13:29:41.473Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAC",
-      "minutes": 354,
-      "poss": 732,
-      "net": -3
+      "minutes": 384,
+      "poss": 799,
+      "net": -2.6
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAC",
-      "minutes": 611,
-      "poss": 1241,
+      "minutes": 629,
+      "poss": 1280,
       "net": -7.9
     },
     {
       "label": "On, w/o Garland",
       "sub": "2026–27 · LAC",
-      "minutes": 204,
-      "poss": 422,
-      "net": -0.2
-    },
-    {
-      "label": "On, w/o Hachimura",
-      "sub": "2026–27 · LAC",
-      "minutes": 309,
-      "poss": 639,
-      "net": -0.6
+      "minutes": 217,
+      "poss": 455,
+      "net": -1.5
     },
     {
       "label": "On, w/o Jones Jr.",
       "sub": "2026–27 · LAC",
-      "minutes": 270,
-      "poss": 562,
+      "minutes": 276,
+      "poss": 577,
       "net": -1.4
+    },
+    {
+      "label": "On, w/o Hachimura",
+      "sub": "2026–27 · LAC",
+      "minutes": 339,
+      "poss": 705,
+      "net": -0.4
     },
     {
       "label": "Neither Sanders nor Garland",
       "sub": "2026–27 · LAC",
-      "minutes": 103,
-      "poss": 209,
-      "net": 12.9
+      "minutes": 117,
+      "poss": 240,
+      "net": 10.9
     }
   ]
 }
