@@ -1,72 +1,72 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-11-14T13:41:28.312Z",
+  "generatedAt": "2026-12-03T13:35:03.077Z",
   "recent": {
-    "start": "2026-10-15",
-    "end": "2026-11-13",
-    "games": 9,
-    "seasonGames": 9
+    "start": "2026-11-03",
+    "end": "2026-12-02",
+    "games": 7,
+    "seasonGames": 15
   },
   "games": [
     {
-      "date": "2026-11-04",
-      "gameId": "0022600173",
-      "opp": "DET",
-      "home": false,
-      "result": "W",
-      "pts": 5,
-      "reb": 2,
-      "ast": 1,
-      "ts": 62.5,
-      "oppRank": 7
-    },
-    {
-      "date": "2026-11-02",
-      "gameId": "0022600163",
-      "opp": "CHI",
+      "date": "2026-12-02",
+      "gameId": "0022600328",
+      "opp": "DEN",
       "home": true,
       "result": "W",
-      "pts": 3,
-      "reb": 6,
-      "ast": 0,
-      "ts": 30,
-      "oppRank": 29
-    },
-    {
-      "date": "2026-10-31",
-      "gameId": "0022600148",
-      "opp": "CHA",
-      "home": false,
-      "result": "W",
-      "pts": 2,
-      "reb": 5,
+      "pts": 14,
+      "reb": 15,
       "ast": 3,
-      "ts": 25,
-      "oppRank": 27
+      "ts": 63.6,
+      "oppRank": 17
     },
     {
-      "date": "2026-10-30",
-      "gameId": "0022600018",
-      "opp": "NYK",
+      "date": "2026-12-01",
+      "gameId": "0022600320",
+      "opp": "MEM",
       "home": true,
       "result": "W",
       "pts": 0,
-      "reb": 2,
+      "reb": 4,
       "ast": 0,
       "ts": null,
-      "oppRank": 9
+      "oppRank": 5
     },
     {
-      "date": "2026-10-28",
-      "gameId": "0022600135",
+      "date": "2026-11-28",
+      "gameId": "0022600301",
+      "opp": "HOU",
+      "home": false,
+      "result": "L",
+      "pts": 8,
+      "reb": 7,
+      "ast": 2,
+      "ts": 80,
+      "oppRank": 2
+    },
+    {
+      "date": "2026-11-27",
+      "gameId": "0022600066",
       "opp": "IND",
       "home": false,
       "result": "W",
-      "pts": 1,
-      "reb": 1,
+      "pts": 0,
+      "reb": 3,
       "ast": 0,
-      "ts": 25,
-      "oppRank": 18
+      "ts": null,
+      "oppRank": 21
+    },
+    {
+      "date": "2026-11-25",
+      "gameId": "0022600055",
+      "opp": "MIA",
+      "home": true,
+      "result": "W",
+      "pts": 0,
+      "reb": 6,
+      "ast": 0,
+      "ts": null,
+      "oppRank": 13
     }
   ]
 }

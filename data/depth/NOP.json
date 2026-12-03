@@ -1,7 +1,7 @@
 {
   "team": "NOP",
   "season": "2026-27",
-  "generatedAt": "2026-12-02T13:15:47.597Z",
+  "generatedAt": "2026-12-03T13:04:10.602Z",
   "rows": [
     {
       "pos": "PG",
@@ -11,6 +11,12 @@
           "slug": "jeremiah-fears",
           "espnId": "5144091",
           "status": null
+        },
+        {
+          "name": "Jalen Green",
+          "slug": "jalen-green",
+          "espnId": "4437244",
+          "status": "DTD"
         },
         {
           "name": "Jordan Poole",
@@ -23,12 +29,6 @@
           "slug": "aj-johnson",
           "espnId": "5170947",
           "status": null
-        },
-        {
-          "name": "Dejounte Murray",
-          "slug": "dejounte-murray",
-          "espnId": "3907497",
-          "status": "OUT"
         }
       ]
     },
@@ -39,6 +39,12 @@
           "name": "Trey Murphy III",
           "slug": "trey-murphy-iii",
           "espnId": "4397688",
+          "status": null
+        },
+        {
+          "name": "Jalen Green",
+          "slug": "jalen-green",
+          "espnId": "4437244",
           "status": "DTD"
         },
         {
@@ -52,12 +58,6 @@
           "slug": "bryce-mcgowens",
           "espnId": "4576086",
           "status": null
-        },
-        {
-          "name": "Bennedict Mathurin",
-          "slug": "bennedict-mathurin",
-          "espnId": "4683634",
-          "status": "DTD"
         }
       ]
     },
@@ -80,7 +80,7 @@
           "name": "Trey Murphy III",
           "slug": "trey-murphy-iii",
           "espnId": "4397688",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Bryce McGowens",
@@ -126,7 +126,7 @@
           "name": "Yves Missi",
           "slug": "yves-missi",
           "espnId": "5061589",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Derik Queen",

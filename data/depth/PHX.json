@@ -1,11 +1,17 @@
 {
   "team": "PHX",
   "season": "2026-27",
-  "generatedAt": "2026-11-25T14:01:30.909Z",
+  "generatedAt": "2026-12-03T13:04:12.790Z",
   "rows": [
     {
       "pos": "PG",
       "players": [
+        {
+          "name": "Dejounte Murray",
+          "slug": "dejounte-murray",
+          "espnId": "3907497",
+          "status": "OUT"
+        },
         {
           "name": "Devin Booker",
           "slug": "devin-booker",
@@ -23,12 +29,6 @@
           "slug": "luke-kennard",
           "espnId": "3913174",
           "status": null
-        },
-        {
-          "name": "Jordan Goodwin",
-          "slug": "jordan-goodwin",
-          "espnId": "4278402",
-          "status": null
         }
       ]
     },
@@ -36,21 +36,21 @@
       "pos": "SG",
       "players": [
         {
-          "name": "Jalen Green",
-          "slug": "jalen-green",
-          "espnId": "4437244",
+          "name": "Devin Booker",
+          "slug": "devin-booker",
+          "espnId": "3136193",
           "status": null
+        },
+        {
+          "name": "Dejounte Murray",
+          "slug": "dejounte-murray",
+          "espnId": "3907497",
+          "status": "OUT"
         },
         {
           "name": "Luke Kennard",
           "slug": "luke-kennard",
           "espnId": "3913174",
-          "status": null
-        },
-        {
-          "name": "Devin Booker",
-          "slug": "devin-booker",
-          "espnId": "3136193",
           "status": null
         },
         {
@@ -83,9 +83,9 @@
           "status": null
         },
         {
-          "name": "Jalen Green",
-          "slug": "jalen-green",
-          "espnId": "4437244",
+          "name": "Ryan Dunn",
+          "slug": "ryan-dunn",
+          "espnId": "4888725",
           "status": null
         }
       ]
