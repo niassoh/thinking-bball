@@ -1,7 +1,15 @@
 [
   {
+    "name": "Brandon Williams",
+    "shots": 120
+  },
+  {
     "name": "Anthony Edwards",
     "shots": 102
+  },
+  {
+    "name": "Ja Morant",
+    "shots": 93
   },
   {
     "name": "Corey Kispert",
@@ -16,8 +24,8 @@
     "shots": 79
   },
   {
-    "name": "Ja Morant",
-    "shots": 78
+    "name": "Jordan Hawkins",
+    "shots": 71
   },
   {
     "name": "Tyrese Haliburton",
@@ -28,11 +36,11 @@
     "shots": 67
   },
   {
-    "name": "Jordan Hawkins",
-    "shots": 65
+    "name": "Bennedict Mathurin",
+    "shots": 63
   },
   {
-    "name": "Bennedict Mathurin",
+    "name": "Nikola Vucevic",
     "shots": 63
   },
   {
@@ -45,7 +53,7 @@
   },
   {
     "name": "Kyle Filipowski",
-    "shots": 58
+    "shots": 60
   },
   {
     "name": "T.J. McConnell",
@@ -56,6 +64,10 @@
     "shots": 57
   },
   {
+    "name": "Leonard Miller",
+    "shots": 56
+  },
+  {
     "name": "Quinten Post",
     "shots": 55
   },
@@ -64,16 +76,8 @@
     "shots": 55
   },
   {
-    "name": "Leonard Miller",
-    "shots": 54
-  },
-  {
     "name": "Zuby Ejiofor",
     "shots": 54
-  },
-  {
-    "name": "Nic Claxton",
-    "shots": 53
   },
   {
     "name": "Grant Williams",
@@ -97,6 +101,10 @@
   },
   {
     "name": "Zach Collins",
+    "shots": 47
+  },
+  {
+    "name": "Will Riley",
     "shots": 45
   },
   {
@@ -132,10 +140,6 @@
     "shots": 39
   },
   {
-    "name": "Will Riley",
-    "shots": 39
-  },
-  {
     "name": "Josh Dix",
     "shots": 39
   },
@@ -164,11 +168,15 @@
     "shots": 37
   },
   {
+    "name": "Nikola Jovic",
+    "shots": 35
+  },
+  {
     "name": "Daeqwon Plowden",
     "shots": 35
   },
   {
-    "name": "Nikola Jovic",
+    "name": "Khris Middleton",
     "shots": 34
   },
   {
@@ -184,7 +192,7 @@
     "shots": 33
   },
   {
-    "name": "Khris Middleton",
+    "name": "Jayson Kent",
     "shots": 32
   },
   {
@@ -200,15 +208,19 @@
     "shots": 31
   },
   {
-    "name": "Jayson Kent",
-    "shots": 31
-  },
-  {
     "name": "Trendon Watford",
     "shots": 31
   },
   {
+    "name": "Myron Gardner",
+    "shots": 31
+  },
+  {
     "name": "Trayce Jackson-Davis",
+    "shots": 30
+  },
+  {
+    "name": "Micah Potter",
     "shots": 30
   },
   {
@@ -236,6 +248,10 @@
     "shots": 29
   },
   {
+    "name": "Chris Youngblood",
+    "shots": 29
+  },
+  {
     "name": "Spencer Jones",
     "shots": 29
   },
@@ -256,16 +272,8 @@
     "shots": 27
   },
   {
-    "name": "Chris Youngblood",
-    "shots": 27
-  },
-  {
     "name": "Chris Cenac Jr.",
     "shots": 26
-  },
-  {
-    "name": "Micah Potter",
-    "shots": 25
   },
   {
     "name": "Mike Conley",
@@ -276,12 +284,12 @@
     "shots": 25
   },
   {
-    "name": "Myron Gardner",
+    "name": "Pete Nance",
     "shots": 25
   },
   {
-    "name": "Pete Nance",
-    "shots": 25
+    "name": "Jusuf Nurkic",
+    "shots": 24
   },
   {
     "name": "Chet Holmgren",
@@ -344,10 +352,6 @@
     "shots": 19
   },
   {
-    "name": "Jusuf Nurkic",
-    "shots": 19
-  },
-  {
     "name": "Cason Wallace",
     "shots": 18
   },
@@ -361,6 +365,10 @@
   },
   {
     "name": "Zyon Pullin",
+    "shots": 18
+  },
+  {
+    "name": "Cam Thomas",
     "shots": 18
   },
   {
@@ -588,10 +596,6 @@
     "shots": 7
   },
   {
-    "name": "Cam Thomas",
-    "shots": 7
-  },
-  {
     "name": "Moussa Cisse",
     "shots": 6
   },
@@ -708,11 +712,19 @@
     "shots": 2
   },
   {
+    "name": "Zack Austin",
+    "shots": 2
+  },
+  {
     "name": "Bogoljub Markovic",
     "shots": 1
   },
   {
     "name": "Kon Knueppel",
+    "shots": 1
+  },
+  {
+    "name": "Khalifa Diop",
     "shots": 1
   }
 ]
