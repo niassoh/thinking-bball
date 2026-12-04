@@ -262,7 +262,8 @@ const toCache = data => {
   const roundO = {}
   const sortO = {}
   for (let i = 0; i < col.length; i++) {
-    glossO[col[i]] = gloss[i]
+    // The API drops a row's trailing blank cells (the Fit columns' glossary).
+    glossO[col[i]] = gloss[i] || ''
     roundO[col[i]] = roundy[i] ? roundy[i] : ''
     sortO[col[i]] = sorty[i] ? sorty[i] : ''
   }
@@ -397,7 +398,11 @@ const main = async () => {
   }
 }
 
-main().catch(err => {
-  console.error(err)
-  process.exit(1)
-})
+if (require.main === module) {
+  main().catch(err => {
+    console.error(err)
+    process.exit(1)
+  })
+}
+
+module.exports = { toCache }
