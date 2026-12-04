@@ -16,6 +16,12 @@ test('slugify strips diacritics, periods and undecomposable letters', () => {
   assert.strictEqual(slugify('Kristaps Porziņģis'), 'kristaps-porzingis')
 })
 
+test('season keys run oldest to newest across the century (dailycat-97 before dailycat-00)', () => {
+  const seasons = regularSeasonKeys().map(seasonOf)
+  assert.deepStrictEqual(seasons, [...seasons].sort())
+  assert.strictEqual(seasons[0], '1996-97')
+})
+
 test('percentileOf ranks ties together and respects lower-is-better', () => {
   const pool = [1, 2, 2, 3, 4]
   assert.strictEqual(percentileOf(2, pool), 20)
@@ -24,24 +30,24 @@ test('percentileOf ranks ties together and respects lower-is-better', () => {
   assert.strictEqual(percentileOf(null, pool), null)
 })
 
-test('fillWindows: in the season being played a player with no wide-open threes yet keeps his 3yr window', () => {
+test('fillWindows: in the season being played a player with no rim contests yet keeps his 2yr window', () => {
   const rows = entries => ({ rows: new Map(entries) })
   const seasons = new Map([
-    ['2024-25', rows([['a', { MP: '2000' }]])],
     ['2025-26', rows([['a', { MP: '1000' }]])],
-    ['2026-27', rows([['a', { MP: '30' }], ['b', { MP: '30', '3yr Wide Open 3s/36': '2.0', 'perc3yr Wide Open 3s/36': '0.00' }]])]
+    ['2026-27', rows([['a', { MP: '30' }], ['b', { MP: '30', '2yr Def FGA < 6 per36': '2.0', 'perc2yr Def FGA < 6 per36': '0.00' }]])]
   ])
   const one = {
-    '2024-25': { a: { 'Wide Open 3s/36': 3, 'Wide Open 3%': 40 } },
-    '2025-26': { a: { 'Wide Open 3s/36': 1.5, 'Wide Open 3%': 30 } },
-    '2026-27': { a: { 'Wide Open 3s/36': 0 } }
+    '2025-26': { a: { 'Def FGA <6ft /36': 3, 'Def FGA Diff%': -4 } },
+    '2026-27': { a: { 'Def FGA <6ft /36': 0 } }
   }
   fillWindows(seasons, one)
   const [a, b] = ['a', 'b'].map(slug => seasons.get('2026-27').rows.get(slug))
-  // (3 x 2000 + 1.5 x 1000 + 0 x 30) / 3030 minutes; the percentage weighted by attempts.
-  assert.strictEqual(a['3yr Wide Open 3s/36'], '2.5')
-  assert.strictEqual(a['3yr Wide Open 3%'], '38.0')
-  assert.deepStrictEqual([a['perc3yr Wide Open 3s/36'], b['perc3yr Wide Open 3s/36']], ['0.50', '0.00'])
+  // (3 x 1000 + 0 x 30) / 1030 minutes; the percentage weighted by contests.
+  assert.strictEqual(a['2yr Def FGA < 6 per36'], '2.9')
+  assert.strictEqual(a['2yr Def FGA Diff%'], '-4.0')
+  assert.deepStrictEqual([a['perc2yr Def FGA < 6 per36'], b['perc2yr Def FGA < 6 per36']], ['0.50', '0.00'])
+  // The shooting stats are one season's now: nothing to fill.
+  assert.strictEqual(a['Wide Open 3s/36'], undefined)
 })
 
 test('weightedMean ignores missing values and zero weights', () => {
@@ -104,7 +110,7 @@ test('profile: traded seasons are labelled', () => {
   assert.deepStrictEqual(harden.seasons.find(s => s.season === '2023-24').teams, ['LAC'])
 })
 
-test('profile: seasons start at 1996-97 (the historical tab before 2000-01)', () => {
+test('profile: seasons start at 1996-97', () => {
   const lebron = buildProfile('lebron-james')
   assert.strictEqual(lebron.seasons[0].season, '2003-04')
   assert.ok(lebron.seasons.length >= 23)
@@ -113,10 +119,10 @@ test('profile: seasons start at 1996-97 (the historical tab before 2000-01)', ()
   const iverson = buildProfile('allen-iverson')
   assert.strictEqual(iverson.seasons[0].season, '1996-97')
   assert.strictEqual(iverson.seasons[iverson.seasons.length - 1].season, '2009-10')
-  // A career over before the season tabs begin: the historical tab's rows alone, and his
-  // Footprint from play-by-play (an NBA id from bio.json).
+  // A career over by 2000: Ben's Format export has every season of it, his 20-game 1999-00
+  // too, and his Footprint from play-by-play (an NBA id from bio.json).
   const barkley = buildProfile('charles-barkley')
-  assert.deepStrictEqual(barkley.seasons.map(s => s.season), ['1996-97', '1997-98', '1998-99'])
+  assert.deepStrictEqual(barkley.seasons.map(s => s.season), ['1996-97', '1997-98', '1998-99', '1999-00'])
   assert.ok(barkley.footprint.seasons.includes('1999-00'))
 })
 
@@ -128,15 +134,15 @@ test('profile: a past season\'s rotation sets each starter by his position that 
 })
 
 test('profile: a past rotation places players without a profile by their listed position', () => {
-  // Jim McIlvaine starts at center (not SF, which pushed Kemp to C). He and Larry Stewart
-  // have profiles only from the box score (off the historical tab; lib/historical.js), with
-  // no sheet position; Greg Graham (180 minutes) has none, placed by his listed SG.
+  // Jim McIlvaine starts at center (not SF, which pushed Kemp to C).
   const rows = buildProfile('gary-payton').seasons.find(s => s.season === '1996-97').card.rotation.rows
   assert.deepStrictEqual(rows.map(r => [r.pos, r.players[0].name]), [['PG', 'Gary Payton'], ['SG', 'Hersey Hawkins'], ['SF', 'Detlef Schrempf'], ['PF', 'Shawn Kemp'], ['C', 'Jim McIlvaine']])
   const stewart = rows.flatMap(r => r.players).find(p => p.name === 'Larry Stewart')
   assert.ok(stewart && stewart.hasProfile)
-  const graham = rows.find(r => r.pos === 'SG').players.find(p => p.name === 'Greg Graham')
-  assert.ok(graham && !graham.hasProfile)
+  // Ruben Nembhard, off Ben's Format export, has none, placed by his listed SG.
+  const utah = buildProfile('karl-malone').seasons.find(s => s.season === '1996-97').card.rotation.rows
+  const nembhard = utah.find(r => r.pos === 'SG').players.find(p => p.name === 'Ruben Nembhard')
+  assert.ok(nembhard && !nembhard.hasProfile)
 })
 
 test('units view: each player carries his position that season, as the rotation sets it', () => {
@@ -213,12 +219,13 @@ test('recent shift: a season under 30 days old sets the season so far against la
   assert.strictEqual(out.shotShift, null)
 })
 
-test('shift cards: Time of Poss % only for seasons NBA.com tracked (2013-14 on), in the career view and the playoffs', () => {
+test('shift cards: Time of Poss % for the seasons that have it, in the career view and the playoffs', () => {
   const has = shift => !!shift && shift.stats.some(r => r.stat === 'Time of Poss %')
   const wade = buildProfile('dwyane-wade')
   const career = season => wade.seasons.find(s => s.season === season).career
   assert.ok(has(career('2015-16')))
-  assert.ok(!has(career('2009-10')))
+  // Ben's Format export has it back to 1996-97, before NBA.com's tracking; the playoff sheet doesn't.
+  assert.ok(has(career('2009-10')))
   const po = buildProfile('lebron-james', { type: 'playoffs' })
   const run = season => po.seasons.find(s => s.season === season).shift
   assert.ok(!has(run('2011-12')))
@@ -424,7 +431,8 @@ test('playoffs profile: his runs in the regular profile\'s shape, percentiles fr
 test('multi-year stats say how many seasons they span in the regular season only', () => {
   const r = buildProfile('nikola-jokic')
   const p = buildProfile('nikola-jokic', { type: 'playoffs' })
-  assert.strictEqual(r.stats['Pullup 3%'].years, 3)
+  // Ben's shooting splits are one season's; his 3yr windows aren't stats here.
+  assert.strictEqual(r.stats['Pullup 3%'].years, null)
   assert.strictEqual(r.stats['Def FGA <6ft /36'].years, 2)
   assert.strictEqual(r.stats.BPM.years, null)
   assert.ok(Object.values(p.stats).every(s => s.years === null))
@@ -495,34 +503,20 @@ test('both season types list the same seasons, a season without the type\'s game
   assert.ok(Object.values(p.stats).every(s => s.vals[i] === null && s.lg[i] === null))
 })
 
-test('an empty season the historical tab has no row for is unsourced, one under a season tab\'s floor is not', () => {
+test('before 2000-01 every season is a row of Ben\'s Format export, nothing worked out', () => {
   const at = (doc, season) => doc.seasons.find(s => s.season === season)
-  // Steve Kerr's 1998-99: 734 minutes, off the tab and under the floor its missing players are
-  // worked out over; his playoff run puts the season on the profile.
+  // Steve Kerr's 1998-99, 732 minutes the historical tab left out: a season of its own now.
   const kerr = at(buildProfile('steve-kerr'), '1998-99')
-  assert.deepStrictEqual([kerr.empty, kerr.unsourced], [true, true])
-  // Rondo's 2020-21, under the season tab's 800-minute floor.
-  assert.strictEqual(at(buildProfile('rajon-rondo'), '2020-21').unsourced, undefined)
-  assert.ok(buildProfile('kobe-bryant', { type: 'playoffs' }).seasons.every(s => !s.unsourced))
-})
-
-test('a season over the floor the historical tab has no row for is worked out from his box score', () => {
+  assert.ok(!kerr.empty && !kerr.unsourced)
+  assert.deepStrictEqual([kerr.mp, kerr.tm], [732, 'SAS'])
+  // Kobe's 1996-97: the play-by-play archive's games (67 of his 71), every stat the sheet's.
   const kobe = buildProfile('kobe-bryant')
   const i = kobe.seasons.findIndex(s => s.season === '1996-97')
   const s = kobe.seasons[i]
-  // Kobe's 1996-97: 1,103 minutes, off the tab's ~175 players (lib/historical.js).
-  assert.deepStrictEqual([s.empty, s.mp, s.gp, s.tm], [undefined, 1103, 71, 'LAL'])
-  assert.deepStrictEqual(s.derived, ['BPM', 'ScoreVal', 'PlayVal', 'Load', 'rTS%', 'Box Creation', 'Passer Rating'])
-  assert.deepStrictEqual(s.unsourced, ['OBPM', 'AuPM / g'])
-  assert.deepStrictEqual([kobe.stats.BPM.vals[i].n, kobe.stats['rTS%'].vals[i].n, kobe.stats.OBPM.vals[i]], [-0.7, 0.8, null])
-  // Play-by-play's columns come with it, as for the tab's players.
-  assert.strictEqual(kobe.stats['Net On'].vals[i].n, 2.3)
-  assert.ok(!kobe.seasons.find(x => x.season === '1997-98').derived)
-  // On the season's Leaderboard, as the tab's players are.
+  assert.deepStrictEqual([s.mp, s.gp, s.tm, s.role], [1010, 67, 'LAL', 'Spot-Up Shooter'])
+  assert.ok(!s.derived && !s.unsourced && kobe.stats.OBPM.vals[i] !== null)
   assert.ok(leaderboard('1996-97').players.some(r => r.slug === 'kobe-bryant'))
-  // A traded player's season is his combined one.
-  const tim = buildProfile('tim-thomas').seasons.find(x => x.season === '1998-99')
-  assert.deepStrictEqual([tim.mp, tim.tm, tim.teams], [812, '2 TM', ['PHI', 'MIL']])
+  assert.ok(buildProfile('kobe-bryant', { type: 'playoffs' }).seasons.every(x => !x.unsourced))
 })
 
 test('distribution: playoffs read the playoff runs', () => {
@@ -592,18 +586,15 @@ test("footprint: teammates' stats leave his own shots out (Giannis's teammates s
 
 test('leaderboard: a season\'s players with each stat as their profiles show it, and Footprint\'s swings in the regular season', () => {
   const d = leaderboard('2025-26')
-  assert.deepStrictEqual(d.groups.map(g => g.id), ['impact', 'creation', 'offense', 'rim', 'shooting', 'defense', 'team', 'footprint', 'lonestar', 'lonestar-duo'])
+  assert.deepStrictEqual(d.groups.map(g => g.id), ['impact', 'fit', 'creation', 'offense', 'rim', 'shooting', 'adv-shooting', 'defense', 'man-defense', 'team', 'footprint', 'lonestar', 'lonestar-duo'])
   // Every group's stats and their sides (Lonestar's on and off), then the hidden
-  // single-season shooting columns and Footprint's span weights (in no group).
+  // single-season rim-defense columns and Footprint's span weights (in no group).
   const hidden = d.labels.filter(l => !d.groups.some(g => g.stats.some(x => x === l || (d.stats[x].sub || []).includes(l))))
   const fpStats = d.groups.find(g => g.id === 'footprint').stats
-  assert.deepStrictEqual(hidden, [...['Wide Open 3s/36', 'Wide Open 3%', 'Pullup 3s/36', 'Pullup 3%', 'C&S 3s/36', 'C&S 3%', 'Def FGA <6ft /36', 'Def FGA Diff%'].map(l => `1yr ${l}`), ...fpStats.map(l => `${l} weight`)])
+  assert.deepStrictEqual(hidden, [...['Def FGA <6ft /36', 'Def FGA Diff%'].map(l => `1yr ${l}`), ...fpStats.map(l => `${l} weight`)])
   // Read the way the stat they stand for is: opponents' FG% is better lower.
   assert.strictEqual(d.stats['1yr Def FGA Diff%'].lowerBetter, d.stats['Def FGA Diff%'].lowerBetter)
   assert.ok(hidden.every(l => d.stats[l].hidden))
-  // Curry's 2025-26 single season: the bucket's catch-and-shoot file for that season alone.
-  const one = require('../data/tracking-seasons.json').seasons['2025-26']['stephen-curry']
-  assert.strictEqual(d.players.find(x => x.slug === 'stephen-curry').v[d.labels.indexOf('1yr C&S 3%')], one['C&S 3%'])
   const row = d.players.find(x => x.slug === 'jaylen-brown')
   const p = buildProfile('jaylen-brown')
   const i = p.seasons.findIndex(s => s.season === '2025-26')
@@ -689,8 +680,6 @@ test('leaderboard: descriptions match the formulas where the sheet\'s glossary d
   assert.match(stats['FTA : Rim FGA'].desc, /^Free throw attempts per field goal attempt at the rim/)
   assert.match(stats['Handle TOV%'].desc, /offensive load$/)
   assert.match(stats['Non-Pass TOV%'].desc, /offensive load$/)
-  assert.match(stats['C&S 3s/36'].desc, /^3-year /)
-  assert.match(stats['1yr C&S 3s/36'].desc, /^Catch & Shoot/)
   assert.match(stats['1yr Def FGA Diff%'].desc, /^expected difference/)
 })
 
@@ -734,7 +723,9 @@ test('leaderboard recent: the last 30 days as the sheet scoped them, with the st
     assert.ok(doc.players.filter(p => p.v[top] !== null).length > doc.players.length * 0.9)
     assert.ok(doc.players.every(p => p.v[top] === null || (p.p[top] >= 0 && p.p[top] <= 100)))
   }
-  assert.deepStrictEqual(doc.groups.filter(g => g.na).map(g => g.id), ['team', 'footprint', 'lonestar'])
+  // Ben's DEV-only categories too: the window is the production sheet's.
+  assert.deepStrictEqual(doc.groups.filter(g => g.na).map(g => g.id), ['fit', 'adv-shooting', 'man-defense', 'team', 'footprint', 'lonestar'])
+  assert.strictEqual(doc.stats.LIFT.na, true)
   assert.ok(!doc.stats.BPM.na)
 })
 
