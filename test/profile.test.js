@@ -245,13 +245,13 @@ test('player index: active players without a portrait are ordered by (BPM + 2) x
   for (let i = 1; i < group.length; i++) assert.ok(value(group[i - 1].slug) >= value(group[i].slug) - 1e-6, `${group[i - 1].slug} before ${group[i].slug}`)
 })
 
-test('index: each player\'s best season is his top BPM among seasons of 800+ minutes', () => {
+test('index: each player\'s best season is his top LIFT among seasons of 800+ minutes', () => {
   const index = new Map(playerIndex().map(p => [p.slug, p]))
   for (const slug of ['nikola-jokic', 'stephen-curry', 'tim-duncan', 'karl-malone']) {
     const p = buildProfile(slug)
-    const qualified = p.seasons.map((s, i) => ({ season: s.season, mp: s.mp, bpm: p.stats.BPM.vals[i].n })).filter(s => s.mp >= 800 && s.bpm !== null)
-    const top = qualified.reduce((a, b) => (b.bpm > a.bpm ? b : a))
-    assert.deepStrictEqual([index.get(slug).bestSeason.season, index.get(slug).bestSeason.bpm], [top.season, top.bpm], slug)
+    const qualified = p.seasons.map((s, i) => ({ season: s.season, mp: s.mp, lift: p.stats.LIFT.vals[i].n })).filter(s => s.mp >= 800 && s.lift !== null)
+    const top = qualified.reduce((a, b) => (b.lift > a.lift ? b : a))
+    assert.deepStrictEqual([index.get(slug).bestSeason.season, index.get(slug).bestSeason.lift], [top.season, top.lift], slug)
   }
 })
 
