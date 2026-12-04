@@ -97,10 +97,11 @@ test('profile: league average is 0 for relative stats and minutes-weighted other
   const keys = regularSeasonKeys()
   const rows = loadSheet(keys[keys.length - 1]).rows
   const expected = weightedMean(rows.map(r => [num(r.Load), num(r.MP)]))
-  assert.ok(Math.abs(p.stats.Load.lg[p.stats.Load.lg.length - 1] - expected) < 1e-9)
+  // To the profile's 4 decimals.
+  assert.ok(Math.abs(p.stats.Load.lg[p.stats.Load.lg.length - 1] - expected) <= 5e-5)
   // Shooting percentages are averaged over shots: weight = attempt rate x minutes.
   const drivesTs = weightedMean(rows.map(r => [num(r['Drives TS%']), num(r['Drives/36']) * num(r.MP)]))
-  assert.ok(Math.abs(p.stats['Drives TS%'].lg[p.stats['Drives TS%'].lg.length - 1] - drivesTs) < 1e-9)
+  assert.ok(Math.abs(p.stats['Drives TS%'].lg[p.stats['Drives TS%'].lg.length - 1] - drivesTs) <= 5e-5)
 })
 
 test('profile: traded seasons are labelled', () => {
