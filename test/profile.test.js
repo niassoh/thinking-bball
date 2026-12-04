@@ -486,7 +486,17 @@ test('playoffs profile: a player without playoff runs has an empty one, not none
   assert.ok(p)
   assert.deepStrictEqual([p.seasons[0].season, p.playoffs.runs, p.recentShift], ['2025-26', 0, null])
   assert.ok(p.seasons.every(s => s.empty))
-  assert.ok(Object.values(p.stats).every(s => !s.available))
+  assert.deepStrictEqual(p.stats, {})
+})
+
+test('profile: a stat with no value in any of his seasons is left out, tabs and all', () => {
+  for (const type of ['regular', 'playoffs']) {
+    const p = buildProfile('michael-jordan', { type })
+    assert.ok(Object.keys(p.stats).length < ALL_STATS.length, type)
+    assert.ok(Object.values(p.stats).every(s => s.available), type)
+    assert.ok(p.tabs.every(t => t.stats.every(l => p.stats[l])), type)
+  }
+  assert.ok(buildProfile('michael-jordan').stats.BPM)
 })
 
 test('both season types list the same seasons, a season without the type\'s games empty', () => {
