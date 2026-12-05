@@ -1,7 +1,7 @@
 {
   "team": "PHX",
   "season": "2026-27",
-  "generatedAt": "2026-12-03T13:04:12.790Z",
+  "generatedAt": "2026-12-05T13:03:51.590Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,12 +13,6 @@
           "status": "OUT"
         },
         {
-          "name": "Devin Booker",
-          "slug": "devin-booker",
-          "espnId": "3136193",
-          "status": null
-        },
-        {
           "name": "Collin Gillespie",
           "slug": "collin-gillespie",
           "espnId": "4278585",
@@ -28,6 +22,12 @@
           "name": "Luke Kennard",
           "slug": "luke-kennard",
           "espnId": "3913174",
+          "status": null
+        },
+        {
+          "name": "Jordan Goodwin",
+          "slug": "jordan-goodwin",
+          "espnId": "4278402",
           "status": null
         }
       ]
@@ -42,12 +42,6 @@
           "status": null
         },
         {
-          "name": "Dejounte Murray",
-          "slug": "dejounte-murray",
-          "espnId": "3907497",
-          "status": "OUT"
-        },
-        {
           "name": "Luke Kennard",
           "slug": "luke-kennard",
           "espnId": "3913174",
@@ -57,6 +51,12 @@
           "name": "Jordan Goodwin",
           "slug": "jordan-goodwin",
           "espnId": "4278402",
+          "status": null
+        },
+        {
+          "name": "Collin Gillespie",
+          "slug": "collin-gillespie",
+          "espnId": "4278585",
           "status": null
         }
       ]

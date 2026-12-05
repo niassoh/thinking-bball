@@ -1,11 +1,17 @@
 {
   "team": "GSW",
   "season": "2026-27",
-  "generatedAt": "2026-12-02T13:15:44.390Z",
+  "generatedAt": "2026-12-05T13:03:44.405Z",
   "rows": [
     {
       "pos": "PG",
       "players": [
+        {
+          "name": "Stephen Curry",
+          "slug": "stephen-curry",
+          "espnId": "3975",
+          "status": "OUT"
+        },
         {
           "name": "De'Anthony Melton",
           "slug": "de-anthony-melton",
@@ -22,12 +28,6 @@
           "name": "Brandin Podziemski",
           "slug": "brandin-podziemski",
           "espnId": "4709138",
-          "status": null
-        },
-        {
-          "name": "Gary Payton II",
-          "slug": "gary-payton-ii",
-          "espnId": "3134903",
           "status": null
         }
       ]
