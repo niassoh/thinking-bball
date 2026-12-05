@@ -1,7 +1,7 @@
 {
   "team": "PHI",
   "season": "2026-27",
-  "generatedAt": "2026-12-04T13:03:45.579Z",
+  "generatedAt": "2026-12-05T13:03:51.243Z",
   "rows": [
     {
       "pos": "PG",
@@ -106,15 +106,15 @@
           "status": "OUT"
         },
         {
-          "name": "Jabari Walker",
-          "slug": "jabari-walker",
-          "espnId": "4432446",
-          "status": null
-        },
-        {
           "name": "Dominick Barlow",
           "slug": "dominick-barlow",
           "espnId": "4870562",
+          "status": null
+        },
+        {
+          "name": "Jabari Walker",
+          "slug": "jabari-walker",
+          "espnId": "4432446",
           "status": null
         }
       ]
@@ -129,6 +129,12 @@
           "status": null
         },
         {
+          "name": "Adem Bona",
+          "slug": "adem-bona",
+          "espnId": "5105637",
+          "status": null
+        },
+        {
           "name": "Dominick Barlow",
           "slug": "dominick-barlow",
           "espnId": "4870562",
@@ -138,12 +144,6 @@
           "name": "Jabari Walker",
           "slug": "jabari-walker",
           "espnId": "4432446",
-          "status": null
-        },
-        {
-          "name": "Adem Bona",
-          "slug": "adem-bona",
-          "espnId": "5105637",
           "status": null
         }
       ]
