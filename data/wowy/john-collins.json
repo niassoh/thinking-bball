@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "DET",
-  "gp": 21,
-  "generatedAt": "2026-12-03T13:36:00.349Z",
+  "gp": 22,
+  "generatedAt": "2026-12-06T16:02:27.480Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · DET",
-      "minutes": 538,
-      "poss": 1079,
-      "net": 0.1
+      "minutes": 566,
+      "poss": 1136,
+      "net": -1.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DET",
-      "minutes": 480,
-      "poss": 981,
+      "minutes": 500,
+      "poss": 1017,
       "net": 12.5
     },
     {
       "label": "On, w/o Jenkins",
       "sub": "2026–27 · DET",
-      "minutes": 205,
-      "poss": 415,
-      "net": -2.9
+      "minutes": 211,
+      "poss": 430,
+      "net": -3.7
     },
     {
       "label": "On, w/o Thompson",
       "sub": "2026–27 · DET",
-      "minutes": 152,
-      "poss": 311,
-      "net": 0
+      "minutes": 153,
+      "poss": 314,
+      "net": -0.3
     },
     {
       "label": "On, w/o Huerter",
       "sub": "2026–27 · DET",
-      "minutes": 279,
-      "poss": 557,
-      "net": 9
+      "minutes": 293,
+      "poss": 585,
+      "net": 7
     },
     {
       "label": "Neither Collins nor Jenkins",
       "sub": "2026–27 · DET",
-      "minutes": 159,
-      "poss": 325,
-      "net": 8.6
+      "minutes": 164,
+      "poss": 333,
+      "net": 6.3
     }
   ]
 }
