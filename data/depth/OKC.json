@@ -1,7 +1,7 @@
 {
   "team": "OKC",
   "season": "2026-27",
-  "generatedAt": "2026-12-06T13:03:41.397Z",
+  "generatedAt": "2026-12-08T13:06:29.871Z",
   "rows": [
     {
       "pos": "PG",
@@ -36,6 +36,12 @@
       "pos": "SG",
       "players": [
         {
+          "name": "Jared McCain",
+          "slug": "jared-mccain",
+          "espnId": "4683778",
+          "status": null
+        },
+        {
           "name": "Bennett Stirtz",
           "slug": "bennett-stirtz",
           "espnId": "5241364",
@@ -45,12 +51,6 @@
           "name": "Alex Caruso",
           "slug": "alex-caruso",
           "espnId": "2991350",
-          "status": null
-        },
-        {
-          "name": "Jared McCain",
-          "slug": "jared-mccain",
-          "espnId": "4683778",
           "status": null
         },
         {
@@ -94,6 +94,12 @@
       "pos": "PF",
       "players": [
         {
+          "name": "Alex Caruso",
+          "slug": "alex-caruso",
+          "espnId": "2991350",
+          "status": null
+        },
+        {
           "name": "Aday Mara",
           "slug": "aday-mara",
           "espnId": "5174983",
@@ -110,12 +116,6 @@
           "slug": "kenrich-williams",
           "espnId": "3133626",
           "status": null
-        },
-        {
-          "name": "Jaylin Williams",
-          "slug": "jaylin-williams",
-          "espnId": "4432823",
-          "status": "OUT"
         }
       ]
     },

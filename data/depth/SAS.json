@@ -1,7 +1,7 @@
 {
   "team": "SAS",
   "season": "2026-27",
-  "generatedAt": "2026-12-04T13:03:47.170Z",
+  "generatedAt": "2026-12-08T13:06:31.961Z",
   "rows": [
     {
       "pos": "PG",
@@ -71,15 +71,15 @@
           "status": null
         },
         {
-          "name": "Harrison Barnes",
-          "slug": "harrison-barnes",
-          "espnId": "6578",
-          "status": null
-        },
-        {
           "name": "Julian Champagnie",
           "slug": "julian-champagnie",
           "espnId": "4592479",
+          "status": null
+        },
+        {
+          "name": "Harrison Barnes",
+          "slug": "harrison-barnes",
+          "espnId": "6578",
           "status": null
         },
         {
@@ -100,6 +100,12 @@
           "status": null
         },
         {
+          "name": "Tobias Harris",
+          "slug": "tobias-harris",
+          "espnId": "6440",
+          "status": "OUT"
+        },
+        {
           "name": "Julian Champagnie",
           "slug": "julian-champagnie",
           "espnId": "4592479",
@@ -109,12 +115,6 @@
           "name": "Carter Bryant",
           "slug": "carter-bryant",
           "espnId": "5061568",
-          "status": null
-        },
-        {
-          "name": "Harrison Barnes",
-          "slug": "harrison-barnes",
-          "espnId": "6578",
           "status": null
         }
       ]
