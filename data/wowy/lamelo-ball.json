@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "MIN",
   "gp": 19,
-  "generatedAt": "2026-12-07T15:57:41.201Z",
+  "generatedAt": "2026-12-08T15:02:41.588Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -19,18 +19,18 @@
       "net": 6.1
     },
     {
-      "label": "On, w/o McDaniels",
-      "sub": "2026–27 · MIN",
-      "minutes": 84,
-      "poss": 181,
-      "net": -6.1
-    },
-    {
       "label": "On, w/o Dosunmu",
       "sub": "2026–27 · MIN",
       "minutes": 179,
       "poss": 372,
       "net": 18
+    },
+    {
+      "label": "On, w/o McDaniels",
+      "sub": "2026–27 · MIN",
+      "minutes": 84,
+      "poss": 181,
+      "net": -6.1
     },
     {
       "label": "On, w/o Kuminga",
@@ -40,11 +40,11 @@
       "net": 5.8
     },
     {
-      "label": "Neither Ball nor McDaniels",
+      "label": "Neither Ball nor Dosunmu",
       "sub": "2026–27 · MIN",
-      "minutes": 299,
-      "poss": 607,
-      "net": 8.9
+      "minutes": 199,
+      "poss": 411,
+      "net": -9.3
     }
   ]
 }
