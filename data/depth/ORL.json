@@ -1,7 +1,7 @@
 {
   "team": "ORL",
   "season": "2026-27",
-  "generatedAt": "2026-12-02T13:15:48.644Z",
+  "generatedAt": "2026-12-08T13:06:30.220Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,12 +13,6 @@
           "status": null
         },
         {
-          "name": "Jevon Carter",
-          "slug": "jevon-carter",
-          "espnId": "3133635",
-          "status": null
-        },
-        {
           "name": "Kevin Porter Jr.",
           "slug": "kevin-porter-jr",
           "espnId": "4397140",
@@ -28,6 +22,12 @@
           "name": "Anthony Black",
           "slug": "anthony-black",
           "espnId": "4712849",
+          "status": null
+        },
+        {
+          "name": "Jevon Carter",
+          "slug": "jevon-carter",
+          "espnId": "3133635",
           "status": null
         }
       ]
@@ -36,6 +36,12 @@
       "pos": "SG",
       "players": [
         {
+          "name": "Desmond Bane",
+          "slug": "desmond-bane",
+          "espnId": "4066320",
+          "status": null
+        },
+        {
           "name": "Anthony Black",
           "slug": "anthony-black",
           "espnId": "4712849",
@@ -45,12 +51,6 @@
           "name": "Kevin Porter Jr.",
           "slug": "kevin-porter-jr",
           "espnId": "4397140",
-          "status": null
-        },
-        {
-          "name": "Desmond Bane",
-          "slug": "desmond-bane",
-          "espnId": "4066320",
           "status": null
         },
         {
@@ -65,9 +65,9 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Desmond Bane",
-          "slug": "desmond-bane",
-          "espnId": "4066320",
+          "name": "Franz Wagner",
+          "slug": "franz-wagner",
+          "espnId": "4566434",
           "status": null
         },
         {
@@ -77,9 +77,9 @@
           "status": null
         },
         {
-          "name": "Franz Wagner",
-          "slug": "franz-wagner",
-          "espnId": "4566434",
+          "name": "Desmond Bane",
+          "slug": "desmond-bane",
+          "espnId": "4066320",
           "status": null
         },
         {
@@ -94,6 +94,12 @@
       "pos": "PF",
       "players": [
         {
+          "name": "Wendell Carter Jr.",
+          "slug": "wendell-carter-jr",
+          "espnId": "4277847",
+          "status": null
+        },
+        {
           "name": "Franz Wagner",
           "slug": "franz-wagner",
           "espnId": "4566434",
@@ -110,24 +116,12 @@
           "slug": "nikola-vucevic",
           "espnId": "6478",
           "status": null
-        },
-        {
-          "name": "Jamal Cain",
-          "slug": "jamal-cain",
-          "espnId": "4278572",
-          "status": null
         }
       ]
     },
     {
       "pos": "C",
       "players": [
-        {
-          "name": "Wendell Carter Jr.",
-          "slug": "wendell-carter-jr",
-          "espnId": "4277847",
-          "status": null
-        },
         {
           "name": "Goga Bitadze",
           "slug": "goga-bitadze",
@@ -138,6 +132,12 @@
           "name": "Nikola Vucevic",
           "slug": "nikola-vucevic",
           "espnId": "6478",
+          "status": null
+        },
+        {
+          "name": "Wendell Carter Jr.",
+          "slug": "wendell-carter-jr",
+          "espnId": "4277847",
           "status": null
         },
         {
