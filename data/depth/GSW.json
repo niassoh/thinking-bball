@@ -1,7 +1,7 @@
 {
   "team": "GSW",
   "season": "2026-27",
-  "generatedAt": "2026-12-08T13:06:26.030Z",
+  "generatedAt": "2026-12-09T13:03:45.170Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,15 +13,15 @@
           "status": null
         },
         {
-          "name": "De'Anthony Melton",
-          "slug": "de-anthony-melton",
-          "espnId": "4066436",
-          "status": null
-        },
-        {
           "name": "Brandon Williams",
           "slug": "brandon-williams",
           "espnId": "4397040",
+          "status": null
+        },
+        {
+          "name": "De'Anthony Melton",
+          "slug": "de-anthony-melton",
+          "espnId": "4066436",
           "status": null
         },
         {
@@ -42,21 +42,21 @@
           "status": null
         },
         {
+          "name": "De'Anthony Melton",
+          "slug": "de-anthony-melton",
+          "espnId": "4066436",
+          "status": null
+        },
+        {
           "name": "Gary Payton II",
           "slug": "gary-payton-ii",
           "espnId": "3134903",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Will Richard",
           "slug": "will-richard",
           "espnId": "4897262",
-          "status": null
-        },
-        {
-          "name": "De'Anthony Melton",
-          "slug": "de-anthony-melton",
-          "espnId": "4066436",
           "status": null
         }
       ]
@@ -64,12 +64,6 @@
     {
       "pos": "SF",
       "players": [
-        {
-          "name": "Yaxel Lendeborg",
-          "slug": "yaxel-lendeborg",
-          "espnId": "5175737",
-          "status": null
-        },
         {
           "name": "Gui Santos",
           "slug": "gui-santos",
@@ -83,10 +77,16 @@
           "status": null
         },
         {
+          "name": "Yaxel Lendeborg",
+          "slug": "yaxel-lendeborg",
+          "espnId": "5175737",
+          "status": null
+        },
+        {
           "name": "Gary Payton II",
           "slug": "gary-payton-ii",
           "espnId": "3134903",
-          "status": "OUT"
+          "status": "DTD"
         }
       ]
     },
@@ -94,9 +94,9 @@
       "pos": "PF",
       "players": [
         {
-          "name": "Draymond Green",
-          "slug": "draymond-green",
-          "espnId": "6589",
+          "name": "Yaxel Lendeborg",
+          "slug": "yaxel-lendeborg",
+          "espnId": "5175737",
           "status": null
         },
         {
@@ -106,15 +106,15 @@
           "status": null
         },
         {
-          "name": "Gui Santos",
-          "slug": "gui-santos",
-          "espnId": "4997536",
+          "name": "Draymond Green",
+          "slug": "draymond-green",
+          "espnId": "6589",
           "status": null
         },
         {
-          "name": "Yaxel Lendeborg",
-          "slug": "yaxel-lendeborg",
-          "espnId": "5175737",
+          "name": "Gui Santos",
+          "slug": "gui-santos",
+          "espnId": "4997536",
           "status": null
         }
       ]
@@ -122,6 +122,12 @@
     {
       "pos": "C",
       "players": [
+        {
+          "name": "Draymond Green",
+          "slug": "draymond-green",
+          "espnId": "6589",
+          "status": null
+        },
         {
           "name": "Charles Bassey",
           "slug": "charles-bassey",
@@ -132,12 +138,6 @@
           "name": "Al Horford",
           "slug": "al-horford",
           "espnId": "3213",
-          "status": null
-        },
-        {
-          "name": "Draymond Green",
-          "slug": "draymond-green",
-          "espnId": "6589",
           "status": null
         },
         {

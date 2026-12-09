@@ -108,6 +108,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "quenton-jackson",
+    "status": "OUT",
+    "team": "Indiana Pacers",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "ben-sheppard",
     "status": "OUT",
     "team": "Indiana Pacers",
@@ -123,18 +129,6 @@
     "slug": "jordan-miller",
     "status": "OUT",
     "team": "LA Clippers",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "jerami-grant",
-    "status": "OUT",
-    "team": "Memphis Grizzlies",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "scotty-pippen-jr",
-    "status": "OUT",
-    "team": "Memphis Grizzlies",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -181,13 +175,13 @@
   },
   {
     "slug": "karlo-matkovic",
-    "status": "OUT",
+    "status": "DTD",
     "team": "New Orleans Pelicans",
     "reason": "injured but not on a depth chart"
   },
   {
     "slug": "bennedict-mathurin",
-    "status": "OUT",
+    "status": "DTD",
     "team": "New Orleans Pelicans",
     "reason": "injured but not on a depth chart"
   },
@@ -273,6 +267,12 @@
     "slug": "shaedon-sharpe",
     "status": "OUT",
     "team": "Portland Trail Blazers",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "zach-lavine",
+    "status": "OUT",
+    "team": "Sacramento Kings",
     "reason": "injured but not on a depth chart"
   },
   {

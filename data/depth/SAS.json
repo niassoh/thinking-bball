@@ -1,7 +1,7 @@
 {
   "team": "SAS",
   "season": "2026-27",
-  "generatedAt": "2026-12-08T13:06:31.961Z",
+  "generatedAt": "2026-12-09T13:03:51.522Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,15 +13,15 @@
           "status": null
         },
         {
-          "name": "Jordan McLaughlin",
-          "slug": "jordan-mclaughlin",
-          "espnId": "3134916",
-          "status": null
-        },
-        {
           "name": "Dylan Harper",
           "slug": "dylan-harper",
           "espnId": "5037871",
+          "status": "DTD"
+        },
+        {
+          "name": "Jordan McLaughlin",
+          "slug": "jordan-mclaughlin",
+          "espnId": "3134916",
           "status": null
         },
         {
@@ -45,7 +45,7 @@
           "name": "Keldon Johnson",
           "slug": "keldon-johnson",
           "espnId": "4395723",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Julian Champagnie",
@@ -57,7 +57,7 @@
           "name": "Dylan Harper",
           "slug": "dylan-harper",
           "espnId": "5037871",
-          "status": null
+          "status": "DTD"
         }
       ]
     },
@@ -68,7 +68,7 @@
           "name": "Dylan Harper",
           "slug": "dylan-harper",
           "espnId": "5037871",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Julian Champagnie",
@@ -77,15 +77,15 @@
           "status": null
         },
         {
-          "name": "Harrison Barnes",
-          "slug": "harrison-barnes",
-          "espnId": "6578",
-          "status": null
-        },
-        {
           "name": "Keldon Johnson",
           "slug": "keldon-johnson",
           "espnId": "4395723",
+          "status": "DTD"
+        },
+        {
+          "name": "Carter Bryant",
+          "slug": "carter-bryant",
+          "espnId": "5061568",
           "status": null
         }
       ]
@@ -132,7 +132,7 @@
           "name": "Luke Kornet",
           "slug": "luke-kornet",
           "espnId": "3064560",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Tarris Reed Jr.",

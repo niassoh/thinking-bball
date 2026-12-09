@@ -1,7 +1,7 @@
 {
   "team": "NYK",
   "season": "2026-27",
-  "generatedAt": "2026-12-06T13:03:41.038Z",
+  "generatedAt": "2026-12-09T13:03:48.840Z",
   "rows": [
     {
       "pos": "PG",
@@ -100,6 +100,12 @@
           "status": "DTD"
         },
         {
+          "name": "Mohamed Diawara",
+          "slug": "mohamed-diawara",
+          "espnId": "5289900",
+          "status": null
+        },
+        {
           "name": "Landry Shamet",
           "slug": "landry-shamet",
           "espnId": "3914044",
@@ -109,12 +115,6 @@
           "name": "Pacome Dadiet",
           "slug": "pacome-dadiet",
           "espnId": "5211983",
-          "status": null
-        },
-        {
-          "name": "Karl-Anthony Towns",
-          "slug": "karl-anthony-towns",
-          "espnId": "3136195",
           "status": null
         }
       ]
