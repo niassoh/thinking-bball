@@ -1,7 +1,7 @@
 {
   "team": "MEM",
   "season": "2026-27",
-  "generatedAt": "2026-12-08T13:06:27.810Z",
+  "generatedAt": "2026-12-09T13:03:46.919Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,9 +13,9 @@
           "status": "DTD"
         },
         {
-          "name": "Javon Small",
-          "slug": "javon-small",
-          "espnId": "4781746",
+          "name": "Scotty Pippen Jr.",
+          "slug": "scotty-pippen-jr",
+          "espnId": "4431785",
           "status": null
         },
         {
@@ -25,9 +25,9 @@
           "status": null
         },
         {
-          "name": "Jahmai Mashack",
-          "slug": "jahmai-mashack",
-          "espnId": "4683934",
+          "name": "Javon Small",
+          "slug": "javon-small",
+          "espnId": "4781746",
           "status": null
         }
       ]
@@ -39,7 +39,7 @@
           "name": "Cedric Coward",
           "slug": "cedric-coward",
           "espnId": "4903027",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Cam Spencer",
@@ -48,15 +48,15 @@
           "status": null
         },
         {
-          "name": "Ty Jerome",
-          "slug": "ty-jerome",
-          "espnId": "4065733",
-          "status": "DTD"
-        },
-        {
           "name": "Jahmai Mashack",
           "slug": "jahmai-mashack",
           "espnId": "4683934",
+          "status": null
+        },
+        {
+          "name": "Javon Small",
+          "slug": "javon-small",
+          "espnId": "4781746",
           "status": null
         }
       ]
@@ -71,6 +71,12 @@
           "status": null
         },
         {
+          "name": "Jerami Grant",
+          "slug": "jerami-grant",
+          "espnId": "2991070",
+          "status": "OUT"
+        },
+        {
           "name": "Taylor Hendricks",
           "slug": "taylor-hendricks",
           "espnId": "4684806",
@@ -80,12 +86,6 @@
           "name": "Olivier-Maxence Prosper",
           "slug": "olivier-maxence-prosper",
           "espnId": "4595400",
-          "status": null
-        },
-        {
-          "name": "Cam Spencer",
-          "slug": "cam-spencer",
-          "espnId": "4433083",
           "status": null
         }
       ]
@@ -100,21 +100,21 @@
           "status": null
         },
         {
-          "name": "Olivier-Maxence Prosper",
-          "slug": "olivier-maxence-prosper",
-          "espnId": "4595400",
-          "status": null
-        },
-        {
           "name": "Taylor Hendricks",
           "slug": "taylor-hendricks",
           "espnId": "4684806",
           "status": null
         },
         {
-          "name": "Isaiah Stewart",
-          "slug": "isaiah-stewart",
-          "espnId": "4432810",
+          "name": "Jerami Grant",
+          "slug": "jerami-grant",
+          "espnId": "2991070",
+          "status": "OUT"
+        },
+        {
+          "name": "Olivier-Maxence Prosper",
+          "slug": "olivier-maxence-prosper",
+          "espnId": "4595400",
           "status": null
         }
       ]

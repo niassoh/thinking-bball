@@ -1,7 +1,7 @@
 {
   "team": "SAC",
   "season": "2026-27",
-  "generatedAt": "2026-12-08T13:06:31.606Z",
+  "generatedAt": "2026-12-09T13:03:51.173Z",
   "rows": [
     {
       "pos": "PG",
@@ -10,12 +10,6 @@
           "name": "Darius Acuff Jr.",
           "slug": "darius-acuff-jr",
           "espnId": "5142620",
-          "status": null
-        },
-        {
-          "name": "Malik Monk",
-          "slug": "malik-monk",
-          "espnId": "4066262",
           "status": null
         },
         {
@@ -29,6 +23,12 @@
           "slug": "emanuel-sharp",
           "espnId": "5106058",
           "status": null
+        },
+        {
+          "name": "Malik Monk",
+          "slug": "malik-monk",
+          "espnId": "4066262",
+          "status": null
         }
       ]
     },
@@ -36,10 +36,10 @@
       "pos": "SG",
       "players": [
         {
-          "name": "Zach LaVine",
-          "slug": "zach-lavine",
-          "espnId": "3064440",
-          "status": "OUT"
+          "name": "De'Andre Hunter",
+          "slug": "de-andre-hunter",
+          "espnId": "4065732",
+          "status": null
         },
         {
           "name": "Emanuel Sharp",
@@ -65,9 +65,9 @@
       "pos": "SF",
       "players": [
         {
-          "name": "De'Andre Hunter",
-          "slug": "de-andre-hunter",
-          "espnId": "4065732",
+          "name": "Keegan Murray",
+          "slug": "keegan-murray",
+          "espnId": "4594327",
           "status": null
         },
         {
@@ -77,15 +77,15 @@
           "status": null
         },
         {
-          "name": "Zach LaVine",
-          "slug": "zach-lavine",
-          "espnId": "3064440",
-          "status": "OUT"
+          "name": "Daeqwon Plowden",
+          "slug": "daeqwon-plowden",
+          "espnId": "4279318",
+          "status": null
         },
         {
-          "name": "Keegan Murray",
-          "slug": "keegan-murray",
-          "espnId": "4594327",
+          "name": "De'Andre Hunter",
+          "slug": "de-andre-hunter",
+          "espnId": "4065732",
           "status": null
         }
       ]
@@ -94,15 +94,15 @@
       "pos": "PF",
       "players": [
         {
-          "name": "Keegan Murray",
-          "slug": "keegan-murray",
-          "espnId": "4594327",
-          "status": null
-        },
-        {
           "name": "Precious Achiuwa",
           "slug": "precious-achiuwa",
           "espnId": "4431679",
+          "status": null
+        },
+        {
+          "name": "Keegan Murray",
+          "slug": "keegan-murray",
+          "espnId": "4594327",
           "status": null
         },
         {
@@ -112,9 +112,9 @@
           "status": null
         },
         {
-          "name": "Dylan Cardwell",
-          "slug": "dylan-cardwell",
-          "espnId": "4433174",
+          "name": "Daeqwon Plowden",
+          "slug": "daeqwon-plowden",
+          "espnId": "4279318",
           "status": null
         }
       ]
@@ -129,6 +129,12 @@
           "status": null
         },
         {
+          "name": "Maxime Raynaud",
+          "slug": "maxime-raynaud",
+          "espnId": "4898371",
+          "status": null
+        },
+        {
           "name": "Dylan Cardwell",
           "slug": "dylan-cardwell",
           "espnId": "4433174",
@@ -138,12 +144,6 @@
           "name": "Precious Achiuwa",
           "slug": "precious-achiuwa",
           "espnId": "4431679",
-          "status": null
-        },
-        {
-          "name": "Jonathan Mogbo",
-          "slug": "jonathan-mogbo",
-          "espnId": "5107897",
           "status": null
         }
       ]

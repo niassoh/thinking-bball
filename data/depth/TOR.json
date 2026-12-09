@@ -1,7 +1,7 @@
 {
   "team": "TOR",
   "season": "2026-27",
-  "generatedAt": "2026-12-08T13:06:32.301Z",
+  "generatedAt": "2026-12-09T13:03:51.884Z",
   "rows": [
     {
       "pos": "PG",
@@ -100,6 +100,12 @@
           "status": null
         },
         {
+          "name": "Jamison Battle",
+          "slug": "jamison-battle",
+          "espnId": "4431893",
+          "status": null
+        },
+        {
           "name": "Collin Murray-Boyles",
           "slug": "collin-murray-boyles",
           "espnId": "5093267",
@@ -109,12 +115,6 @@
           "name": "Allen Graves",
           "slug": "allen-graves",
           "espnId": "5149115",
-          "status": null
-        },
-        {
-          "name": "Jamison Battle",
-          "slug": "jamison-battle",
-          "espnId": "4431893",
           "status": null
         }
       ]
@@ -129,16 +129,16 @@
           "status": null
         },
         {
-          "name": "Trayce Jackson-Davis",
-          "slug": "trayce-jackson-davis",
-          "espnId": "4431684",
-          "status": "OUT"
-        },
-        {
           "name": "Collin Murray-Boyles",
           "slug": "collin-murray-boyles",
           "espnId": "5093267",
           "status": null
+        },
+        {
+          "name": "Trayce Jackson-Davis",
+          "slug": "trayce-jackson-davis",
+          "espnId": "4431684",
+          "status": "OUT"
         },
         {
           "name": "Jamison Battle",

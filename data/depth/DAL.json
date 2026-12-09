@@ -1,7 +1,7 @@
 {
   "team": "DAL",
   "season": "2026-27",
-  "generatedAt": "2026-12-07T13:03:50.795Z",
+  "generatedAt": "2026-12-09T13:03:44.064Z",
   "rows": [
     {
       "pos": "PG",
@@ -36,10 +36,10 @@
       "pos": "SG",
       "players": [
         {
-          "name": "Caleb Martin",
-          "slug": "caleb-martin",
-          "espnId": "3138160",
-          "status": "OUT"
+          "name": "Zaccharie Risacher",
+          "slug": "zaccharie-risacher",
+          "espnId": "5211175",
+          "status": null
         },
         {
           "name": "Max Christie",
@@ -48,15 +48,15 @@
           "status": null
         },
         {
-          "name": "Kyrie Irving",
-          "slug": "kyrie-irving",
-          "espnId": "6442",
-          "status": null
+          "name": "Caleb Martin",
+          "slug": "caleb-martin",
+          "espnId": "3138160",
+          "status": "OUT"
         },
         {
-          "name": "Walter Clayton Jr.",
-          "slug": "walter-clayton-jr",
-          "espnId": "4896372",
+          "name": "Jett Howard",
+          "slug": "jett-howard",
+          "espnId": "5105806",
           "status": null
         }
       ]
@@ -71,12 +71,6 @@
           "status": null
         },
         {
-          "name": "Zaccharie Risacher",
-          "slug": "zaccharie-risacher",
-          "espnId": "5211175",
-          "status": null
-        },
-        {
           "name": "Naji Marshall",
           "slug": "naji-marshall",
           "espnId": "4278594",
@@ -87,6 +81,12 @@
           "slug": "caleb-martin",
           "espnId": "3138160",
           "status": "OUT"
+        },
+        {
+          "name": "Zaccharie Risacher",
+          "slug": "zaccharie-risacher",
+          "espnId": "5211175",
+          "status": null
         }
       ]
     },
@@ -100,15 +100,15 @@
           "status": null
         },
         {
-          "name": "Naji Marshall",
-          "slug": "naji-marshall",
-          "espnId": "4278594",
-          "status": null
-        },
-        {
           "name": "Santi Aldama",
           "slug": "santi-aldama",
           "espnId": "4593125",
+          "status": null
+        },
+        {
+          "name": "Naji Marshall",
+          "slug": "naji-marshall",
+          "espnId": "4278594",
           "status": null
         },
         {
