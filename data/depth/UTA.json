@@ -1,7 +1,7 @@
 {
   "team": "UTA",
   "season": "2026-27",
-  "generatedAt": "2026-12-09T13:03:52.225Z",
+  "generatedAt": "2026-12-10T18:01:29.841Z",
   "rows": [
     {
       "pos": "PG",
@@ -65,6 +65,12 @@
       "pos": "SF",
       "players": [
         {
+          "name": "Ace Bailey",
+          "slug": "ace-bailey",
+          "espnId": "4873138",
+          "status": null
+        },
+        {
           "name": "Josh Green",
           "slug": "josh-green",
           "espnId": "4432811",
@@ -81,12 +87,6 @@
           "slug": "svi-mykhailiuk",
           "espnId": "3133602",
           "status": "OUT"
-        },
-        {
-          "name": "Josh Okogie",
-          "slug": "josh-okogie",
-          "espnId": "4065663",
-          "status": null
         }
       ]
     },
@@ -94,9 +94,15 @@
       "pos": "PF",
       "players": [
         {
-          "name": "Ace Bailey",
-          "slug": "ace-bailey",
-          "espnId": "4873138",
+          "name": "Lauri Markkanen",
+          "slug": "lauri-markkanen",
+          "espnId": "4066336",
+          "status": "OUT"
+        },
+        {
+          "name": "Kyle Filipowski",
+          "slug": "kyle-filipowski",
+          "espnId": "4684793",
           "status": null
         },
         {
@@ -109,12 +115,6 @@
           "name": "Brice Sensabaugh",
           "slug": "brice-sensabaugh",
           "espnId": "5105839",
-          "status": null
-        },
-        {
-          "name": "Kyle Filipowski",
-          "slug": "kyle-filipowski",
-          "espnId": "4684793",
           "status": null
         }
       ]

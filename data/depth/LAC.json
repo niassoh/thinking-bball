@@ -1,7 +1,7 @@
 {
   "team": "LAC",
   "season": "2026-27",
-  "generatedAt": "2026-12-10T15:26:19.314Z",
+  "generatedAt": "2026-12-10T18:01:23.379Z",
   "rows": [
     {
       "pos": "PG",
@@ -34,7 +34,32 @@
     },
     {
       "pos": "SG",
-      "players": []
+      "players": [
+        {
+          "name": "Brandon Ingram",
+          "slug": "brandon-ingram",
+          "espnId": "3913176",
+          "status": null
+        },
+        {
+          "name": "Keaton Wagler",
+          "slug": "keaton-wagler",
+          "espnId": "5254165",
+          "status": null
+        },
+        {
+          "name": "Max Strus",
+          "slug": "max-strus",
+          "espnId": "4065778",
+          "status": null
+        },
+        {
+          "name": "Kris Dunn",
+          "slug": "kris-dunn",
+          "espnId": "2991139",
+          "status": null
+        }
+      ]
     },
     {
       "pos": "SF",
