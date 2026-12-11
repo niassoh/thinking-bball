@@ -84,12 +84,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "kristaps-porzingis",
-    "status": "OUT",
-    "team": "Golden State Warriors",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "moses-moody",
     "status": "OUT",
     "team": "Golden State Warriors",
@@ -102,9 +96,9 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "johnny-furphy",
+    "slug": "kristaps-porzingis",
     "status": "OUT",
-    "team": "Indiana Pacers",
+    "team": "Golden State Warriors",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -132,12 +126,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "adou-thiero",
-    "status": "DTD",
-    "team": "Los Angeles Lakers",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "cameron-boozer",
     "status": "OUT",
     "team": "Memphis Grizzlies",
@@ -153,6 +141,12 @@
     "slug": "richie-saunders",
     "status": "OUT",
     "team": "Memphis Grizzlies",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "gary-trent-jr",
+    "status": "DTD",
+    "team": "Milwaukee Bucks",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -181,13 +175,7 @@
   },
   {
     "slug": "karlo-matkovic",
-    "status": "DTD",
-    "team": "New Orleans Pelicans",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "bennedict-mathurin",
-    "status": "DTD",
+    "status": "OUT",
     "team": "New Orleans Pelicans",
     "reason": "injured but not on a depth chart"
   },
