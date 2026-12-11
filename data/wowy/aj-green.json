@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "MIL",
-  "gp": 23,
-  "generatedAt": "2026-12-07T16:01:59.728Z",
+  "gp": 24,
+  "generatedAt": "2026-12-11T13:49:12.124Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MIL",
-      "minutes": 352,
-      "poss": 716,
-      "net": -8.8
+      "minutes": 367,
+      "poss": 744,
+      "net": -9.9
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIL",
-      "minutes": 800,
-      "poss": 1683,
-      "net": -9.8
+      "minutes": 833,
+      "poss": 1753,
+      "net": -9.4
     },
     {
       "label": "On, w/o Herro",
       "sub": "2026–27 · MIL",
-      "minutes": 244,
-      "poss": 488,
-      "net": -6.6
-    },
-    {
-      "label": "On, w/o Kuzma",
-      "sub": "2026–27 · MIL",
-      "minutes": 267,
-      "poss": 535,
-      "net": -5.2
+      "minutes": 253,
+      "poss": 505,
+      "net": -8.3
     },
     {
       "label": "On, w/o Jaquez Jr.",
       "sub": "2026–27 · MIL",
+      "minutes": 283,
+      "poss": 571,
+      "net": -3.9
+    },
+    {
+      "label": "On, w/o Kuzma",
+      "sub": "2026–27 · MIL",
       "minutes": 275,
-      "poss": 558,
-      "net": -2.7
+      "poss": 553,
+      "net": -6.9
     },
     {
       "label": "Neither Green nor Herro",
       "sub": "2026–27 · MIL",
       "minutes": 212,
-      "poss": 448,
-      "net": -10.7
+      "poss": 449,
+      "net": -11.4
     }
   ]
 }

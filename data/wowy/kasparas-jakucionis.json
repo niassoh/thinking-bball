@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "MIL",
   "gp": 19,
-  "generatedAt": "2026-12-07T15:57:11.709Z",
+  "generatedAt": "2026-12-11T13:44:12.667Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -14,9 +14,9 @@
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIL",
-      "minutes": 833,
-      "poss": 1714,
-      "net": -7.3
+      "minutes": 881,
+      "poss": 1813,
+      "net": -7.5
     },
     {
       "label": "On, w/o Herro",
@@ -26,13 +26,6 @@
       "net": -0.8
     },
     {
-      "label": "On, w/o Kuzma",
-      "sub": "2026–27 · MIL",
-      "minutes": 234,
-      "poss": 488,
-      "net": -10.1
-    },
-    {
       "label": "On, w/o Jaquez Jr.",
       "sub": "2026–27 · MIL",
       "minutes": 157,
@@ -40,11 +33,18 @@
       "net": -15.1
     },
     {
+      "label": "On, w/o Kuzma",
+      "sub": "2026–27 · MIL",
+      "minutes": 234,
+      "poss": 488,
+      "net": -10.1
+    },
+    {
       "label": "Neither Jakučionis nor Herro",
       "sub": "2026–27 · MIL",
-      "minutes": 281,
-      "poss": 561,
-      "net": -13.7
+      "minutes": 290,
+      "poss": 579,
+      "net": -15.5
     }
   ]
 }
