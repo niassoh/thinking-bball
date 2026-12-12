@@ -1,5 +1,11 @@
 [
   {
+    "slug": "mouhamed-gueye",
+    "status": "OUT",
+    "team": "Atlanta Hawks",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "asa-newell",
     "status": "OUT",
     "team": "Atlanta Hawks",
@@ -7,12 +13,6 @@
   },
   {
     "slug": "cj-mccollum",
-    "status": "OUT",
-    "team": "Atlanta Hawks",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "mouhamed-gueye",
     "status": "OUT",
     "team": "Atlanta Hawks",
     "reason": "injured but not on a depth chart"
@@ -186,12 +186,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "dalton-knecht",
-    "status": "DTD",
-    "team": "New York Knicks",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "jalen-williams",
     "status": "OUT",
     "team": "Oklahoma City Thunder",
@@ -213,6 +207,12 @@
     "slug": "chet-holmgren",
     "status": "OUT",
     "team": "Oklahoma City Thunder",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "alex-morales",
+    "status": "DTD",
+    "team": "Orlando Magic",
     "reason": "injured but not on a depth chart"
   },
   {
