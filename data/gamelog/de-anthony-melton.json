@@ -1,13 +1,25 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-11T13:43:21.491Z",
+  "generatedAt": "2026-12-13T14:18:31.662Z",
   "recent": {
-    "start": "2026-11-11",
-    "end": "2026-12-10",
+    "start": "2026-11-13",
+    "end": "2026-12-12",
     "games": 11,
-    "seasonGames": 22
+    "seasonGames": 23
   },
   "games": [
+    {
+      "date": "2026-12-12",
+      "gameId": "0022600344",
+      "opp": "CLE",
+      "home": false,
+      "result": "W",
+      "pts": 10,
+      "reb": 2,
+      "ast": 3,
+      "ts": 62.5,
+      "oppRank": 21
+    },
     {
       "date": "2026-12-07",
       "gameId": "0022601215",
@@ -54,19 +66,7 @@
       "reb": 7,
       "ast": 3,
       "ts": 60.7,
-      "oppRank": 9
-    },
-    {
-      "date": "2026-11-25",
-      "gameId": "0022600062",
-      "opp": "SAC",
-      "home": true,
-      "result": "W",
-      "pts": 24,
-      "reb": 4,
-      "ast": 7,
-      "ts": 85.7,
-      "oppRank": 30
+      "oppRank": 8
     }
   ]
 }
