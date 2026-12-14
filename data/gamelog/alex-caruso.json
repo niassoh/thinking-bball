@@ -1,13 +1,25 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-13T14:22:42.423Z",
+  "generatedAt": "2026-12-14T13:30:17.912Z",
   "recent": {
-    "start": "2026-11-13",
-    "end": "2026-12-12",
+    "start": "2026-11-14",
+    "end": "2026-12-13",
     "games": 9,
-    "seasonGames": 18
+    "seasonGames": 19
   },
   "games": [
+    {
+      "date": "2026-12-13",
+      "gameId": "0022600350",
+      "opp": "TOR",
+      "home": true,
+      "result": "W",
+      "pts": 11,
+      "reb": 7,
+      "ast": 4,
+      "ts": 45.8,
+      "oppRank": 13
+    },
     {
       "date": "2026-12-10",
       "gameId": "0022601222",
@@ -30,7 +42,7 @@
       "reb": 2,
       "ast": 5,
       "ts": 64.3,
-      "oppRank": 7
+      "oppRank": 6
     },
     {
       "date": "2026-12-02",
@@ -42,7 +54,7 @@
       "reb": 4,
       "ast": 4,
       "ts": 79.2,
-      "oppRank": 23
+      "oppRank": 26
     },
     {
       "date": "2026-11-30",
@@ -54,19 +66,7 @@
       "reb": 3,
       "ast": 0,
       "ts": 80,
-      "oppRank": 23
-    },
-    {
-      "date": "2026-11-28",
-      "gameId": "0022600300",
-      "opp": "MIL",
-      "home": false,
-      "result": "L",
-      "pts": 13,
-      "reb": 3,
-      "ast": 4,
-      "ts": 81.3,
-      "oppRank": 29
+      "oppRank": 26
     }
   ]
 }
