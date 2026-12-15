@@ -1,22 +1,16 @@
 {
   "team": "SAS",
   "season": "2026-27",
-  "generatedAt": "2026-12-14T13:04:07.757Z",
+  "generatedAt": "2026-12-15T13:04:07.417Z",
   "rows": [
     {
       "pos": "PG",
       "players": [
         {
-          "name": "De'Aaron Fox",
-          "slug": "de-aaron-fox",
-          "espnId": "4066259",
-          "status": "OUT"
-        },
-        {
           "name": "Dylan Harper",
           "slug": "dylan-harper",
           "espnId": "5037871",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Jordan McLaughlin",
@@ -28,6 +22,12 @@
           "name": "Ja'Kobi Gillespie",
           "slug": "ja-kobi-gillespie",
           "espnId": "5107968",
+          "status": null
+        },
+        {
+          "name": "David Jones Garcia",
+          "slug": "david-jones-garcia",
+          "espnId": "4713010",
           "status": null
         }
       ]
@@ -42,12 +42,6 @@
           "status": null
         },
         {
-          "name": "Keldon Johnson",
-          "slug": "keldon-johnson",
-          "espnId": "4395723",
-          "status": "OUT"
-        },
-        {
           "name": "Julian Champagnie",
           "slug": "julian-champagnie",
           "espnId": "4592479",
@@ -57,7 +51,13 @@
           "name": "Dylan Harper",
           "slug": "dylan-harper",
           "espnId": "5037871",
-          "status": "OUT"
+          "status": "DTD"
+        },
+        {
+          "name": "Jordan McLaughlin",
+          "slug": "jordan-mclaughlin",
+          "espnId": "3134916",
+          "status": null
         }
       ]
     },
@@ -65,27 +65,27 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Dylan Harper",
-          "slug": "dylan-harper",
-          "espnId": "5037871",
-          "status": "OUT"
-        },
-        {
           "name": "Julian Champagnie",
           "slug": "julian-champagnie",
           "espnId": "4592479",
           "status": null
         },
         {
-          "name": "Keldon Johnson",
-          "slug": "keldon-johnson",
-          "espnId": "4395723",
-          "status": "OUT"
-        },
-        {
           "name": "Carter Bryant",
           "slug": "carter-bryant",
           "espnId": "5061568",
+          "status": null
+        },
+        {
+          "name": "Devin Vassell",
+          "slug": "devin-vassell",
+          "espnId": "4395630",
+          "status": null
+        },
+        {
+          "name": "Harrison Barnes",
+          "slug": "harrison-barnes",
+          "espnId": "6578",
           "status": null
         }
       ]
@@ -132,7 +132,7 @@
           "name": "Luke Kornet",
           "slug": "luke-kornet",
           "espnId": "3064560",
-          "status": null
+          "status": "OUT"
         },
         {
           "name": "Tarris Reed Jr.",

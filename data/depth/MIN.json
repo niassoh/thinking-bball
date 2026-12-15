@@ -1,7 +1,7 @@
 {
   "team": "MIN",
   "season": "2026-27",
-  "generatedAt": "2026-12-14T13:04:04.501Z",
+  "generatedAt": "2026-12-15T13:04:02.493Z",
   "rows": [
     {
       "pos": "PG",
@@ -10,7 +10,7 @@
           "name": "LaMelo Ball",
           "slug": "lamelo-ball",
           "espnId": "4432816",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Terrence Shannon Jr.",
@@ -54,10 +54,10 @@
           "status": "DTD"
         },
         {
-          "name": "Cody Williams",
-          "slug": "cody-williams",
-          "espnId": "4895758",
-          "status": null
+          "name": "Jaylen Clark",
+          "slug": "jaylen-clark",
+          "espnId": "4432247",
+          "status": "OUT"
         }
       ]
     },

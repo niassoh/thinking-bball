@@ -1,7 +1,7 @@
 {
   "team": "DAL",
   "season": "2026-27",
-  "generatedAt": "2026-12-14T13:04:00.519Z",
+  "generatedAt": "2026-12-15T13:03:54.958Z",
   "rows": [
     {
       "pos": "PG",
@@ -36,6 +36,12 @@
       "pos": "SG",
       "players": [
         {
+          "name": "Caleb Martin",
+          "slug": "caleb-martin",
+          "espnId": "3138160",
+          "status": null
+        },
+        {
           "name": "Zaccharie Risacher",
           "slug": "zaccharie-risacher",
           "espnId": "5211175",
@@ -45,12 +51,6 @@
           "name": "Max Christie",
           "slug": "max-christie",
           "espnId": "4432582",
-          "status": null
-        },
-        {
-          "name": "Caleb Martin",
-          "slug": "caleb-martin",
-          "espnId": "3138160",
           "status": null
         },
         {
@@ -77,9 +77,9 @@
           "status": null
         },
         {
-          "name": "Caleb Martin",
-          "slug": "caleb-martin",
-          "espnId": "3138160",
+          "name": "Max Christie",
+          "slug": "max-christie",
+          "espnId": "4432582",
           "status": null
         },
         {
@@ -97,7 +97,7 @@
           "name": "P.J. Washington",
           "slug": "pj-washington",
           "espnId": "4278078",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Santi Aldama",
@@ -144,7 +144,7 @@
           "name": "P.J. Washington",
           "slug": "pj-washington",
           "espnId": "4278078",
-          "status": null
+          "status": "DTD"
         }
       ]
     }

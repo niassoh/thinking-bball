@@ -1,7 +1,7 @@
 {
   "team": "CLE",
   "season": "2026-27",
-  "generatedAt": "2026-12-13T13:04:37.946Z",
+  "generatedAt": "2026-12-15T13:03:54.372Z",
   "rows": [
     {
       "pos": "PG",
@@ -65,15 +65,15 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Peyton Watson",
-          "slug": "peyton-watson",
-          "espnId": "4576087",
-          "status": null
-        },
-        {
           "name": "Meleek Thomas",
           "slug": "meleek-thomas",
           "espnId": "5041951",
+          "status": null
+        },
+        {
+          "name": "Peyton Watson",
+          "slug": "peyton-watson",
+          "espnId": "4576087",
           "status": null
         },
         {
