@@ -1,16 +1,16 @@
 {
   "team": "MEM",
   "season": "2026-27",
-  "generatedAt": "2026-12-12T13:03:13.932Z",
+  "generatedAt": "2026-12-15T13:03:59.900Z",
   "rows": [
     {
       "pos": "PG",
       "players": [
         {
-          "name": "Ty Jerome",
-          "slug": "ty-jerome",
-          "espnId": "4065733",
-          "status": "OUT"
+          "name": "Cam Spencer",
+          "slug": "cam-spencer",
+          "espnId": "4433083",
+          "status": null
         },
         {
           "name": "Scotty Pippen Jr.",
@@ -19,15 +19,15 @@
           "status": null
         },
         {
-          "name": "Cam Spencer",
-          "slug": "cam-spencer",
-          "espnId": "4433083",
-          "status": null
-        },
-        {
           "name": "Javon Small",
           "slug": "javon-small",
           "espnId": "4781746",
+          "status": null
+        },
+        {
+          "name": "Jahmai Mashack",
+          "slug": "jahmai-mashack",
+          "espnId": "4683934",
           "status": null
         }
       ]
@@ -42,12 +42,6 @@
           "status": null
         },
         {
-          "name": "Cam Spencer",
-          "slug": "cam-spencer",
-          "espnId": "4433083",
-          "status": null
-        },
-        {
           "name": "Jahmai Mashack",
           "slug": "jahmai-mashack",
           "espnId": "4683934",
@@ -57,6 +51,12 @@
           "name": "Javon Small",
           "slug": "javon-small",
           "espnId": "4781746",
+          "status": null
+        },
+        {
+          "name": "Cam Spencer",
+          "slug": "cam-spencer",
+          "espnId": "4433083",
           "status": null
         }
       ]

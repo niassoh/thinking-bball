@@ -1,21 +1,21 @@
 {
   "team": "DET",
   "season": "2026-27",
-  "generatedAt": "2026-12-13T13:04:42.476Z",
+  "generatedAt": "2026-12-15T13:03:56.005Z",
   "rows": [
     {
       "pos": "PG",
       "players": [
         {
-          "name": "Cade Cunningham",
-          "slug": "cade-cunningham",
-          "espnId": "4432166",
-          "status": "OUT"
-        },
-        {
           "name": "Daniss Jenkins",
           "slug": "daniss-jenkins",
           "espnId": "5107199",
+          "status": null
+        },
+        {
+          "name": "Ebuka Okorie",
+          "slug": "ebuka-okorie",
+          "espnId": "5258459",
           "status": null
         },
         {
@@ -25,22 +25,16 @@
           "status": null
         },
         {
-          "name": "Ebuka Okorie",
-          "slug": "ebuka-okorie",
-          "espnId": "5258459",
-          "status": null
+          "name": "Cade Cunningham",
+          "slug": "cade-cunningham",
+          "espnId": "4432166",
+          "status": "OUT"
         }
       ]
     },
     {
       "pos": "SG",
       "players": [
-        {
-          "name": "Daniss Jenkins",
-          "slug": "daniss-jenkins",
-          "espnId": "5107199",
-          "status": null
-        },
         {
           "name": "Isaiah Joe",
           "slug": "isaiah-joe",
@@ -51,6 +45,12 @@
           "name": "Kevin Huerter",
           "slug": "kevin-huerter",
           "espnId": "4066372",
+          "status": null
+        },
+        {
+          "name": "Daniss Jenkins",
+          "slug": "daniss-jenkins",
+          "espnId": "5107199",
           "status": null
         },
         {
@@ -71,15 +71,15 @@
           "status": null
         },
         {
-          "name": "Kevin Huerter",
-          "slug": "kevin-huerter",
-          "espnId": "4066372",
-          "status": null
-        },
-        {
           "name": "Ronald Holland II",
           "slug": "ronald-holland-ii",
           "espnId": "4683771",
+          "status": null
+        },
+        {
+          "name": "Kevin Huerter",
+          "slug": "kevin-huerter",
+          "espnId": "4066372",
           "status": null
         },
         {
@@ -100,6 +100,12 @@
           "status": null
         },
         {
+          "name": "John Collins",
+          "slug": "john-collins",
+          "espnId": "3908845",
+          "status": null
+        },
+        {
           "name": "Ronald Holland II",
           "slug": "ronald-holland-ii",
           "espnId": "4683771",
@@ -110,12 +116,6 @@
           "slug": "javonte-green",
           "espnId": "2596112",
           "status": "OUT"
-        },
-        {
-          "name": "John Collins",
-          "slug": "john-collins",
-          "espnId": "3908845",
-          "status": null
         }
       ]
     },
@@ -123,10 +123,10 @@
       "pos": "C",
       "players": [
         {
-          "name": "John Collins",
-          "slug": "john-collins",
-          "espnId": "3908845",
-          "status": null
+          "name": "Jalen Duren",
+          "slug": "jalen-duren",
+          "espnId": "4433621",
+          "status": "OUT"
         },
         {
           "name": "Paul Reed",
@@ -135,15 +135,15 @@
           "status": "OUT"
         },
         {
-          "name": "Tolu Smith",
-          "slug": "tolu-smith",
-          "espnId": "4397882",
+          "name": "John Collins",
+          "slug": "john-collins",
+          "espnId": "3908845",
           "status": null
         },
         {
-          "name": "Ugonna Onyenso",
-          "slug": "ugonna-onyenso",
-          "espnId": "5037878",
+          "name": "Tolu Smith",
+          "slug": "tolu-smith",
+          "espnId": "4397882",
           "status": null
         }
       ]
