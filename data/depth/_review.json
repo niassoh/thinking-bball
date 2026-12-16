@@ -1,5 +1,11 @@
 [
   {
+    "slug": "cj-mccollum",
+    "status": "OUT",
+    "team": "Atlanta Hawks",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "mouhamed-gueye",
     "status": "OUT",
     "team": "Atlanta Hawks",
@@ -7,12 +13,6 @@
   },
   {
     "slug": "asa-newell",
-    "status": "OUT",
-    "team": "Atlanta Hawks",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "cj-mccollum",
     "status": "OUT",
     "team": "Atlanta Hawks",
     "reason": "injured but not on a depth chart"
@@ -90,6 +90,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "johnny-furphy",
+    "status": "OUT",
+    "team": "Indiana Pacers",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "quenton-jackson",
     "status": "OUT",
     "team": "Indiana Pacers",
@@ -115,7 +121,7 @@
   },
   {
     "slug": "karim-lopez",
-    "status": "DTD",
+    "status": "OUT",
     "team": "Memphis Grizzlies",
     "reason": "injured but not on a depth chart"
   },
@@ -192,12 +198,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "izaiyah-nelson",
-    "status": "OUT",
-    "team": "Orlando Magic",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "noah-penda",
     "status": "OUT",
     "team": "Orlando Magic",
@@ -216,6 +216,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "izaiyah-nelson",
+    "status": "OUT",
+    "team": "Orlando Magic",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "ariel-hukporti",
     "status": "OUT",
     "team": "Philadelphia 76ers",
@@ -223,7 +229,7 @@
   },
   {
     "slug": "koa-peat",
-    "status": "DTD",
+    "status": "OUT",
     "team": "Phoenix Suns",
     "reason": "injured but not on a depth chart"
   },
