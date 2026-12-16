@@ -3,12 +3,19 @@
 // player-season, 1996-97 to 2024-25, by name and Basketball-Reference team code; `season` the
 // year it ended) and its contracts table (each player's contract from 2025-26 on, by
 // Basketball-Reference id, as of the 2025-26 rosters). Matched to data/bio.json, by bref id,
-// or by name and that season's team. Run by hand when a new export comes in:
+// or by name and that season's team. Over those, Basketball-Reference's contracts page as it
+// stands today (one request; every standard contract from this season on, by bref id): the
+// export predates the 2026 draft and free agency, so it has no 2026-27 for rookies or anyone
+// who signed since (LeBron). Two-way contracts carry no salary there. Each source overwrites
+// the last run's file rather than replacing it: the page shows only this season on, and a
+// player who drops out of bio.json would lose his matched seasons. Run by hand when a new
+// export comes in, or to take in new signings:
 //   node scripts/salaries.js <historical.csv> <contracts.csv>
 const fs = require('fs')
 const path = require('path')
 
 const DATA = path.join(__dirname, '..', 'data')
+const CONTRACTS_URL = 'https://www.basketball-reference.com/contracts/players.html'
 
 // The historical table's 2020-21 to 2023-24 are in 2024-25 dollars (its source adjusted
 // them for inflation; the rest are as paid): these undo it. Each is the same for every
@@ -43,14 +50,29 @@ const csv = file => {
 const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(jr|sr|ii|iii|iv)\b/g, '').replace(/[^a-z]/g, '')
 const seasonOf = end => `${end - 1}-${String(end).slice(2)}`
 
-const main = ([historical, contracts]) => {
+// The page's contracts: [bref id, season, dollars], a season per salary cell (`csk` the
+// dollars; its column's header names the season). The fetched page is kept in data/sources/.
+const brefContracts = async () => {
+  const res = await fetch(CONTRACTS_URL, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(60000) })
+  if (!res.ok) throw new Error(`HTTP ${res.status} for ${CONTRACTS_URL}`)
+  const html = await res.text()
+  fs.mkdirSync(path.join(DATA, 'sources'), { recursive: true })
+  fs.writeFileSync(path.join(DATA, 'sources', 'bref-contracts.html'), html)
+  const seasons = Object.fromEntries([...html.matchAll(/aria-label="(\d{4}-\d{2})" data-stat="(y\d)"/g)].map(([, s, col]) => [col, s]))
+  return (html.match(/<tr[^>]*>[\s\S]*?<\/tr>/g) || []).flatMap(row => {
+    const id = (/data-append-csv="([^"]+)"/.exec(row) || [])[1]
+    return id ? [...row.matchAll(/data-stat="(y\d)" csk="(\d+)"/g)].map(([, col, v]) => [id, seasons[col], Number(v)]) : []
+  })
+}
+
+const main = async ([historical, contracts]) => {
   const bio = JSON.parse(fs.readFileSync(path.join(DATA, 'bio.json'), 'utf8'))
   const byName = new Map()
   for (const [slug, b] of Object.entries(bio)) {
     const k = fold(b.sheetName || slug)
     byName.set(k, [...(byName.get(k) || []), slug])
   }
-  const players = {}
+  const players = JSON.parse(fs.readFileSync(path.join(DATA, 'salaries.json'), 'utf8')).players
   const put = (id, season, dollars) => { (players[id] = players[id] || {})[season] = dollars }
   let missed = 0
   for (const r of csv(historical)) {
@@ -73,9 +95,11 @@ const main = ([historical, contracts]) => {
       if (m && v) put(r.player_id, `${m[1]}-${m[2]}`, Number(v))
     }
   }
+  const current = await brefContracts()
+  for (const [id, season, dollars] of current) put(id, season, dollars)
   const sorted = Object.fromEntries(Object.keys(players).sort().map(s => [s, Object.fromEntries(Object.entries(players[s]).sort())]))
   fs.writeFileSync(path.join(DATA, 'salaries.json'), JSON.stringify({ players: sorted, caps: CAPS }) + '\n')
-  console.log(`${Object.keys(sorted).length} players; ${missed} historical rows matched no player on our sheets`)
+  console.log(`${Object.keys(sorted).length} players; ${missed} historical rows matched no player on our sheets; ${current.length} salaries from today's contracts`)
 }
 
-if (require.main === module) main(process.argv.slice(2))
+if (require.main === module) main(process.argv.slice(2)).catch(err => { console.error(err); process.exit(1) })
