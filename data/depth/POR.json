@@ -1,7 +1,7 @@
 {
   "team": "POR",
   "season": "2026-27",
-  "generatedAt": "2026-12-16T13:03:57.080Z",
+  "generatedAt": "2026-12-17T18:01:30.438Z",
   "rows": [
     {
       "pos": "PG",
@@ -36,6 +36,12 @@
       "pos": "SG",
       "players": [
         {
+          "name": "Jayson Kent",
+          "slug": "jayson-kent",
+          "espnId": "4703889",
+          "status": null
+        },
+        {
           "name": "Sidy Cissoko",
           "slug": "sidy-cissoko",
           "espnId": "5081727",
@@ -52,12 +58,6 @@
           "slug": "jrue-holiday",
           "espnId": "3995",
           "status": "OUT"
-        },
-        {
-          "name": "Ja Morant",
-          "slug": "ja-morant",
-          "espnId": "4279888",
-          "status": null
         }
       ]
     },
