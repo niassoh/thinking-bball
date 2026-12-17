@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "UTA",
-  "gp": 27,
-  "generatedAt": "2026-12-15T14:17:04.858Z",
+  "gp": 28,
+  "generatedAt": "2026-12-17T16:50:11.547Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · UTA",
-      "minutes": 562,
-      "poss": 1179,
-      "net": -5
+      "minutes": 587,
+      "poss": 1231,
+      "net": -6.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · UTA",
-      "minutes": 744,
-      "poss": 1540,
-      "net": -5.5
+      "minutes": 767,
+      "poss": 1590,
+      "net": -6.1
     },
     {
       "label": "On, w/o George",
       "sub": "2026–27 · UTA",
-      "minutes": 256,
-      "poss": 541,
-      "net": -4.6
-    },
-    {
-      "label": "On, w/o Peterson",
-      "sub": "2026–27 · UTA",
-      "minutes": 259,
-      "poss": 542,
-      "net": -1.3
+      "minutes": 273,
+      "poss": 574,
+      "net": -5.9
     },
     {
       "label": "On, w/o Bailey",
       "sub": "2026–27 · UTA",
-      "minutes": 320,
-      "poss": 667,
-      "net": -6.9
+      "minutes": 331,
+      "poss": 692,
+      "net": -9
+    },
+    {
+      "label": "On, w/o Peterson",
+      "sub": "2026–27 · UTA",
+      "minutes": 284,
+      "poss": 594,
+      "net": -5.1
     },
     {
       "label": "Neither Sensabaugh nor George",
       "sub": "2026–27 · UTA",
-      "minutes": 157,
-      "poss": 331,
-      "net": 0
+      "minutes": 161,
+      "poss": 340,
+      "net": -1.2
     }
   ]
 }

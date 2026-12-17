@@ -1,7 +1,7 @@
 {
   "team": "TOR",
   "season": "2026-27",
-  "generatedAt": "2026-12-17T13:05:22.107Z",
+  "generatedAt": "2026-12-17T15:26:45.691Z",
   "rows": [
     {
       "pos": "PG",
@@ -22,7 +22,7 @@
           "name": "Scottie Barnes",
           "slug": "scottie-barnes",
           "espnId": "4433134",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Ja'Kobe Walter",
@@ -80,7 +80,7 @@
           "name": "Jamison Battle",
           "slug": "jamison-battle",
           "espnId": "4431893",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Ja'Kobe Walter",
@@ -97,13 +97,13 @@
           "name": "Scottie Barnes",
           "slug": "scottie-barnes",
           "espnId": "4433134",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Jamison Battle",
           "slug": "jamison-battle",
           "espnId": "4431893",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Collin Murray-Boyles",
@@ -144,7 +144,7 @@
           "name": "Jamison Battle",
           "slug": "jamison-battle",
           "espnId": "4431893",
-          "status": "OUT"
+          "status": "DTD"
         }
       ]
     }

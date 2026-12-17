@@ -1,11 +1,36 @@
 {
   "team": "LAC",
   "season": "2026-27",
-  "generatedAt": "2026-12-17T13:05:16.986Z",
+  "generatedAt": "2026-12-17T15:26:40.071Z",
   "rows": [
     {
       "pos": "PG",
-      "players": []
+      "players": [
+        {
+          "name": "Darius Garland",
+          "slug": "darius-garland",
+          "espnId": "4396907",
+          "status": null
+        },
+        {
+          "name": "Keaton Wagler",
+          "slug": "keaton-wagler",
+          "espnId": "5254165",
+          "status": null
+        },
+        {
+          "name": "Jalen Pickett",
+          "slug": "jalen-pickett",
+          "espnId": "4398390",
+          "status": null
+        },
+        {
+          "name": "Blake Wesley",
+          "slug": "blake-wesley",
+          "espnId": "4683935",
+          "status": null
+        }
+      ]
     },
     {
       "pos": "SG",
@@ -40,32 +65,88 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Nick Martinelli",
-          "slug": "nick-martinelli",
-          "espnId": "5105832",
+          "name": "Max Strus",
+          "slug": "max-strus",
+          "espnId": "4065778",
           "status": null
         },
         {
-          "name": "Cam Christie",
-          "slug": "cam-christie",
-          "espnId": "4845363",
+          "name": "Kobe Sanders",
+          "slug": "kobe-sanders",
+          "espnId": "4702352",
           "status": null
         },
         {
-          "name": "Jordan Miller",
-          "slug": "jordan-miller",
-          "espnId": "4396818",
-          "status": "OUT"
+          "name": "Gradey Dick",
+          "slug": "gradey-dick",
+          "espnId": "5106258",
+          "status": null
+        },
+        {
+          "name": "Brandon Ingram",
+          "slug": "brandon-ingram",
+          "espnId": "3913176",
+          "status": null
         }
       ]
     },
     {
       "pos": "PF",
-      "players": []
+      "players": [
+        {
+          "name": "Aaron Gordon",
+          "slug": "aaron-gordon",
+          "espnId": "3064290",
+          "status": null
+        },
+        {
+          "name": "Kobe Sanders",
+          "slug": "kobe-sanders",
+          "espnId": "4702352",
+          "status": null
+        },
+        {
+          "name": "Max Strus",
+          "slug": "max-strus",
+          "espnId": "4065778",
+          "status": null
+        },
+        {
+          "name": "Gradey Dick",
+          "slug": "gradey-dick",
+          "espnId": "5106258",
+          "status": null
+        }
+      ]
     },
     {
       "pos": "C",
-      "players": []
+      "players": [
+        {
+          "name": "Brook Lopez",
+          "slug": "brook-lopez",
+          "espnId": "3448",
+          "status": null
+        },
+        {
+          "name": "Isaiah Jackson",
+          "slug": "isaiah-jackson",
+          "espnId": "4432170",
+          "status": null
+        },
+        {
+          "name": "Yanic Konan Niederhauser",
+          "slug": "yanic-konan-niederhauser",
+          "espnId": "5108024",
+          "status": "OUT"
+        },
+        {
+          "name": "Baba Miller",
+          "slug": "baba-miller",
+          "espnId": "5075626",
+          "status": null
+        }
+      ]
     }
   ]
 }
