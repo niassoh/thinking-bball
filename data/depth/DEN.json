@@ -1,7 +1,7 @@
 {
   "team": "DEN",
   "season": "2026-27",
-  "generatedAt": "2026-12-10T13:03:42.978Z",
+  "generatedAt": "2026-12-17T18:01:24.270Z",
   "rows": [
     {
       "pos": "PG",
@@ -11,6 +11,12 @@
           "slug": "jamal-murray",
           "espnId": "3936299",
           "status": null
+        },
+        {
+          "name": "Kris Dunn",
+          "slug": "kris-dunn",
+          "espnId": "2991139",
+          "status": "DTD"
         },
         {
           "name": "Tyus Jones",
@@ -82,10 +88,16 @@
       "pos": "PF",
       "players": [
         {
-          "name": "Aaron Gordon",
-          "slug": "aaron-gordon",
-          "espnId": "3064290",
-          "status": null
+          "name": "Derrick Jones Jr.",
+          "slug": "derrick-jones-jr",
+          "espnId": "3936099",
+          "status": "DTD"
+        },
+        {
+          "name": "Rui Hachimura",
+          "slug": "rui-hachimura",
+          "espnId": "4066648",
+          "status": "DTD"
         },
         {
           "name": "Trevon Brazile",
@@ -97,12 +109,6 @@
           "name": "DeMar DeRozan",
           "slug": "demar-derozan",
           "espnId": "3978",
-          "status": null
-        },
-        {
-          "name": "Cameron Johnson",
-          "slug": "cameron-johnson",
-          "espnId": "3138196",
           "status": null
         }
       ]
@@ -129,9 +135,9 @@
           "status": null
         },
         {
-          "name": "Aaron Gordon",
-          "slug": "aaron-gordon",
-          "espnId": "3064290",
+          "name": "DaRon Holmes II",
+          "slug": "daron-holmes-ii",
+          "espnId": "4433607",
           "status": null
         }
       ]

@@ -1,7 +1,7 @@
 {
   "team": "CLE",
   "season": "2026-27",
-  "generatedAt": "2026-12-16T13:03:50.004Z",
+  "generatedAt": "2026-12-17T18:01:23.565Z",
   "rows": [
     {
       "pos": "PG",
@@ -42,6 +42,12 @@
           "status": null
         },
         {
+          "name": "Meleek Thomas",
+          "slug": "meleek-thomas",
+          "espnId": "5041951",
+          "status": null
+        },
+        {
           "name": "Sam Merrill",
           "slug": "sam-merrill",
           "espnId": "4066757",
@@ -52,12 +58,6 @@
           "slug": "jaylon-tyson",
           "espnId": "4683747",
           "status": null
-        },
-        {
-          "name": "Meleek Thomas",
-          "slug": "meleek-thomas",
-          "espnId": "5041951",
-          "status": null
         }
       ]
     },
@@ -65,9 +65,9 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Meleek Thomas",
-          "slug": "meleek-thomas",
-          "espnId": "5041951",
+          "name": "Sam Merrill",
+          "slug": "sam-merrill",
+          "espnId": "4066757",
           "status": null
         },
         {
@@ -77,15 +77,15 @@
           "status": null
         },
         {
-          "name": "Jaylon Tyson",
-          "slug": "jaylon-tyson",
-          "espnId": "4683747",
+          "name": "Meleek Thomas",
+          "slug": "meleek-thomas",
+          "espnId": "5041951",
           "status": null
         },
         {
-          "name": "Mario Hezonja",
-          "slug": "mario-hezonja",
-          "espnId": "2995706",
+          "name": "Jaylon Tyson",
+          "slug": "jaylon-tyson",
+          "espnId": "4683747",
           "status": null
         }
       ]

@@ -1,7 +1,7 @@
 {
   "team": "DET",
   "season": "2026-27",
-  "generatedAt": "2026-12-15T13:03:56.005Z",
+  "generatedAt": "2026-12-17T18:01:24.644Z",
   "rows": [
     {
       "pos": "PG",
@@ -36,9 +36,9 @@
       "pos": "SG",
       "players": [
         {
-          "name": "Isaiah Joe",
-          "slug": "isaiah-joe",
-          "espnId": "4395702",
+          "name": "Duncan Robinson",
+          "slug": "duncan-robinson",
+          "espnId": "3157465",
           "status": null
         },
         {
@@ -48,15 +48,15 @@
           "status": null
         },
         {
+          "name": "Isaiah Joe",
+          "slug": "isaiah-joe",
+          "espnId": "4395702",
+          "status": "DTD"
+        },
+        {
           "name": "Daniss Jenkins",
           "slug": "daniss-jenkins",
           "espnId": "5107199",
-          "status": null
-        },
-        {
-          "name": "Duncan Robinson",
-          "slug": "duncan-robinson",
-          "espnId": "3157465",
           "status": null
         }
       ]
@@ -64,6 +64,18 @@
     {
       "pos": "SF",
       "players": [
+        {
+          "name": "Ausar Thompson",
+          "slug": "ausar-thompson",
+          "espnId": "4684742",
+          "status": null
+        },
+        {
+          "name": "Isaiah Joe",
+          "slug": "isaiah-joe",
+          "espnId": "4395702",
+          "status": "DTD"
+        },
         {
           "name": "Duncan Robinson",
           "slug": "duncan-robinson",
@@ -75,18 +87,6 @@
           "slug": "ronald-holland-ii",
           "espnId": "4683771",
           "status": null
-        },
-        {
-          "name": "Kevin Huerter",
-          "slug": "kevin-huerter",
-          "espnId": "4066372",
-          "status": null
-        },
-        {
-          "name": "Isaiah Joe",
-          "slug": "isaiah-joe",
-          "espnId": "4395702",
-          "status": null
         }
       ]
     },
@@ -94,15 +94,15 @@
       "pos": "PF",
       "players": [
         {
-          "name": "Ausar Thompson",
-          "slug": "ausar-thompson",
-          "espnId": "4684742",
-          "status": null
-        },
-        {
           "name": "John Collins",
           "slug": "john-collins",
           "espnId": "3908845",
+          "status": null
+        },
+        {
+          "name": "Ausar Thompson",
+          "slug": "ausar-thompson",
+          "espnId": "4684742",
           "status": null
         },
         {
@@ -126,7 +126,7 @@
           "name": "Jalen Duren",
           "slug": "jalen-duren",
           "espnId": "4433621",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Paul Reed",
