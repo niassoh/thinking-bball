@@ -1,140 +1,34 @@
 {
   "team": "DEN",
   "season": "2026-27",
-  "generatedAt": "2026-12-10T13:03:42.978Z",
+  "generatedAt": "2026-12-17T13:05:15.248Z",
   "rows": [
     {
       "pos": "PG",
-      "players": [
-        {
-          "name": "Jamal Murray",
-          "slug": "jamal-murray",
-          "espnId": "3936299",
-          "status": null
-        },
-        {
-          "name": "Tyus Jones",
-          "slug": "tyus-jones",
-          "espnId": "3135046",
-          "status": null
-        }
-      ]
+      "players": []
     },
     {
       "pos": "SG",
-      "players": [
-        {
-          "name": "Christian Braun",
-          "slug": "christian-braun",
-          "espnId": "4431767",
-          "status": null
-        },
-        {
-          "name": "Julian Strawther",
-          "slug": "julian-strawther",
-          "espnId": "4432181",
-          "status": null
-        },
-        {
-          "name": "DeMar DeRozan",
-          "slug": "demar-derozan",
-          "espnId": "3978",
-          "status": null
-        },
-        {
-          "name": "Cameron Johnson",
-          "slug": "cameron-johnson",
-          "espnId": "3138196",
-          "status": null
-        }
-      ]
+      "players": []
     },
     {
       "pos": "SF",
       "players": [
         {
-          "name": "Cameron Johnson",
-          "slug": "cameron-johnson",
-          "espnId": "3138196",
-          "status": null
-        },
-        {
-          "name": "DeMar DeRozan",
-          "slug": "demar-derozan",
-          "espnId": "3978",
-          "status": null
-        },
-        {
-          "name": "Spencer Jones",
-          "slug": "spencer-jones",
-          "espnId": "4592427",
-          "status": "OUT"
-        },
-        {
-          "name": "Christian Braun",
-          "slug": "christian-braun",
-          "espnId": "4431767",
+          "name": "Rui Hachimura",
+          "slug": "rui-hachimura",
+          "espnId": "4066648",
           "status": null
         }
       ]
     },
     {
       "pos": "PF",
-      "players": [
-        {
-          "name": "Aaron Gordon",
-          "slug": "aaron-gordon",
-          "espnId": "3064290",
-          "status": null
-        },
-        {
-          "name": "Trevon Brazile",
-          "slug": "trevon-brazile",
-          "espnId": "4698719",
-          "status": null
-        },
-        {
-          "name": "DeMar DeRozan",
-          "slug": "demar-derozan",
-          "espnId": "3978",
-          "status": null
-        },
-        {
-          "name": "Cameron Johnson",
-          "slug": "cameron-johnson",
-          "espnId": "3138196",
-          "status": null
-        }
-      ]
+      "players": []
     },
     {
       "pos": "C",
-      "players": [
-        {
-          "name": "Nikola Jokic",
-          "slug": "nikola-jokic",
-          "espnId": "3112335",
-          "status": null
-        },
-        {
-          "name": "Marvin Bagley III",
-          "slug": "marvin-bagley-iii",
-          "espnId": "4277848",
-          "status": null
-        },
-        {
-          "name": "Trevon Brazile",
-          "slug": "trevon-brazile",
-          "espnId": "4698719",
-          "status": null
-        },
-        {
-          "name": "Aaron Gordon",
-          "slug": "aaron-gordon",
-          "espnId": "3064290",
-          "status": null
-        }
-      ]
+      "players": []
     }
   ]
 }
