@@ -10,6 +10,7 @@ var timeout = require('connect-timeout');
 const fs = require('fs');
 const path = require('path');
 const profile = require('./lib/profile');
+const { glossaryDoc } = require('./lib/glossary');
 const { teamboard } = require('./lib/teamboard');
 
 const port = process.env.PORT || 8080;
@@ -351,6 +352,14 @@ app.get('/api/playoffs/leaderboard/delta/:season', (req, res) => {
     return res.status(404).json({ message: 'No such season' });
   }
   res.json(doc);
+});
+
+// The Glossary page: every stat's meaning and where the league sits on it (lib/glossary.js),
+// built once (a minute: every season's board).
+let glossary = null;
+app.get('/api/glossary', (req, res) => {
+  glossary = glossary || glossaryDoc();
+  res.json(glossary);
 });
 
 // The last 30 days of the latest season (regular season only).
