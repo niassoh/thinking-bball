@@ -140,10 +140,12 @@ test('profile: a past rotation places players without a profile by their listed 
   assert.deepStrictEqual(rows.map(r => [r.pos, r.players[0].name]), [['PG', 'Gary Payton'], ['SG', 'Hersey Hawkins'], ['SF', 'Detlef Schrempf'], ['PF', 'Shawn Kemp'], ['C', 'Jim McIlvaine']])
   const stewart = rows.flatMap(r => r.players).find(p => p.name === 'Larry Stewart')
   assert.ok(stewart && stewart.hasProfile)
-  // Ruben Nembhard, off Ben's Format export, has none, placed by his listed SG.
-  const utah = buildProfile('karl-malone').seasons.find(s => s.season === '1996-97').card.rotation.rows
-  const nembhard = utah.find(r => r.pos === 'SG').players.find(p => p.name === 'Ruben Nembhard')
-  assert.ok(nembhard && !nembhard.hasProfile)
+  // The Spurs' Charles Smith (not bio.json's charles-smith, a later one) has none, placed by
+  // his listed PF. (Ruben Nembhard was the case until Ben's 2026-12 export, which has every
+  // player from 0 minutes up, so him too.)
+  const spurs = buildProfile('david-robinson').seasons.find(s => s.season === '1996-97').card.rotation.rows
+  const smith = spurs.find(r => r.pos === 'PF').players.find(p => p.name === 'Charles Smith')
+  assert.ok(smith && !smith.hasProfile)
 })
 
 test('units view: each player carries his position that season, as the rotation sets it', () => {
@@ -429,6 +431,15 @@ test('playoffs profile: his runs in the regular profile\'s shape, percentiles fr
   assert.deepStrictEqual(p.playoffs, r.playoffs)
 })
 
+test('a stat\'s decimals follow the sheet\'s rounding row, never past its values\'', () => {
+  // Shooting+ is "0" (Ben's export writes it 142.2), BPM has none set.
+  const d = leaderboard('2025-26')
+  assert.strictEqual(d.stats['Shooting+'].dec, 0)
+  assert.strictEqual(d.stats.BPM.dec, 1)
+  // Good:Bad Pass is "1.00", but its values carry one place.
+  assert.strictEqual(d.stats['Good:Bad Pass'].dec, 1)
+})
+
 test('multi-year stats say how many seasons they span in the regular season only', () => {
   const r = buildProfile('nikola-jokic')
   const p = buildProfile('nikola-jokic', { type: 'playoffs' })
@@ -597,7 +608,7 @@ test("footprint: teammates' stats leave his own shots out (Giannis's teammates s
 
 test('leaderboard: a season\'s players with each stat as their profiles show it, and Footprint\'s swings in the regular season', () => {
   const d = leaderboard('2025-26')
-  assert.deepStrictEqual(d.groups.map(g => g.id), ['impact', 'fit', 'creation', 'offense', 'rim', 'shooting', 'adv-shooting', 'defense', 'man-defense', 'team', 'footprint', 'lonestar', 'lonestar-duo'])
+  assert.deepStrictEqual(d.groups.map(g => g.id), ['impact', 'creation', 'offense', 'rim', 'shooting', 'adv-shooting', 'defense', 'man-defense', 'team', 'transition', 'half-court', 'footprint', 'lonestar', 'lonestar-duo'])
   // Every group's stats and their sides (Lonestar's on and off), then the hidden
   // single-season rim-defense columns and Footprint's span weights (in no group).
   const hidden = d.labels.filter(l => !d.groups.some(g => g.stats.some(x => x === l || (d.stats[x].sub || []).includes(l))))
@@ -735,7 +746,7 @@ test('leaderboard recent: the last 30 days as the sheet scoped them, with the st
     assert.ok(doc.players.every(p => p.v[top] === null || (p.p[top] >= 0 && p.p[top] <= 100)))
   }
   // Ben's DEV-only categories too: the window is the production sheet's.
-  assert.deepStrictEqual(doc.groups.filter(g => g.na).map(g => g.id), ['fit', 'adv-shooting', 'man-defense', 'team', 'footprint', 'lonestar'])
+  assert.deepStrictEqual(doc.groups.filter(g => g.na).map(g => g.id), ['adv-shooting', 'man-defense', 'team', 'transition', 'half-court', 'footprint', 'lonestar'])
   assert.strictEqual(doc.stats.LIFT.na, true)
   assert.ok(!doc.stats.BPM.na)
 })
