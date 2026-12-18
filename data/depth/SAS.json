@@ -1,7 +1,7 @@
 {
   "team": "SAS",
   "season": "2026-27",
-  "generatedAt": "2026-12-17T15:26:45.344Z",
+  "generatedAt": "2026-12-18T13:04:40.770Z",
   "rows": [
     {
       "pos": "PG",
@@ -42,6 +42,12 @@
           "status": null
         },
         {
+          "name": "Harrison Barnes",
+          "slug": "harrison-barnes",
+          "espnId": "6578",
+          "status": null
+        },
+        {
           "name": "Julian Champagnie",
           "slug": "julian-champagnie",
           "espnId": "4592479",
@@ -51,12 +57,6 @@
           "name": "Dylan Harper",
           "slug": "dylan-harper",
           "espnId": "5037871",
-          "status": null
-        },
-        {
-          "name": "Jordan McLaughlin",
-          "slug": "jordan-mclaughlin",
-          "espnId": "3134916",
           "status": null
         }
       ]
@@ -77,15 +77,15 @@
           "status": null
         },
         {
-          "name": "Devin Vassell",
-          "slug": "devin-vassell",
-          "espnId": "4395630",
-          "status": null
-        },
-        {
           "name": "Harrison Barnes",
           "slug": "harrison-barnes",
           "espnId": "6578",
+          "status": null
+        },
+        {
+          "name": "Devin Vassell",
+          "slug": "devin-vassell",
+          "espnId": "4395630",
           "status": null
         }
       ]
@@ -103,12 +103,12 @@
           "name": "Tobias Harris",
           "slug": "tobias-harris",
           "espnId": "6440",
-          "status": "DTD"
+          "status": null
         },
         {
-          "name": "Julian Champagnie",
-          "slug": "julian-champagnie",
-          "espnId": "4592479",
+          "name": "Harrison Barnes",
+          "slug": "harrison-barnes",
+          "espnId": "6578",
           "status": null
         },
         {
@@ -132,7 +132,7 @@
           "name": "Luke Kornet",
           "slug": "luke-kornet",
           "espnId": "3064560",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Tarris Reed Jr.",
