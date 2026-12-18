@@ -1,7 +1,7 @@
 {
   "team": "LAC",
   "season": "2026-27",
-  "generatedAt": "2026-12-17T18:01:26.097Z",
+  "generatedAt": "2026-12-18T13:04:34.342Z",
   "rows": [
     {
       "pos": "PG",
@@ -48,15 +48,15 @@
           "status": null
         },
         {
-          "name": "Max Strus",
-          "slug": "max-strus",
-          "espnId": "4065778",
-          "status": null
-        },
-        {
           "name": "Kobe Sanders",
           "slug": "kobe-sanders",
           "espnId": "4702352",
+          "status": null
+        },
+        {
+          "name": "Gradey Dick",
+          "slug": "gradey-dick",
+          "espnId": "5106258",
           "status": null
         }
       ]
@@ -97,7 +97,7 @@
           "name": "Aaron Gordon",
           "slug": "aaron-gordon",
           "espnId": "3064290",
-          "status": "DTD"
+          "status": "OUT"
         },
         {
           "name": "Kobe Sanders",
@@ -106,15 +106,15 @@
           "status": null
         },
         {
-          "name": "Max Strus",
-          "slug": "max-strus",
-          "espnId": "4065778",
-          "status": null
-        },
-        {
           "name": "Gradey Dick",
           "slug": "gradey-dick",
           "espnId": "5106258",
+          "status": null
+        },
+        {
+          "name": "Baba Miller",
+          "slug": "baba-miller",
+          "espnId": "5075626",
           "status": null
         }
       ]
@@ -138,7 +138,7 @@
           "name": "Yanic Konan Niederhauser",
           "slug": "yanic-konan-niederhauser",
           "espnId": "5108024",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Baba Miller",

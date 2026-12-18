@@ -1,7 +1,7 @@
 {
   "team": "OKC",
   "season": "2026-27",
-  "generatedAt": "2026-12-17T15:26:43.127Z",
+  "generatedAt": "2026-12-18T13:04:37.461Z",
   "rows": [
     {
       "pos": "PG",
@@ -10,6 +10,12 @@
           "name": "Shai Gilgeous-Alexander",
           "slug": "shai-gilgeous-alexander",
           "espnId": "4278073",
+          "status": null
+        },
+        {
+          "name": "Bennett Stirtz",
+          "slug": "bennett-stirtz",
+          "espnId": "5241364",
           "status": null
         },
         {
@@ -22,12 +28,6 @@
           "name": "Ajay Mitchell",
           "slug": "ajay-mitchell",
           "espnId": "4900671",
-          "status": null
-        },
-        {
-          "name": "Bennett Stirtz",
-          "slug": "bennett-stirtz",
-          "espnId": "5241364",
           "status": null
         }
       ]
@@ -42,21 +42,21 @@
           "status": null
         },
         {
+          "name": "Nique Clifford",
+          "slug": "nique-clifford",
+          "espnId": "4702384",
+          "status": null
+        },
+        {
           "name": "Bennett Stirtz",
           "slug": "bennett-stirtz",
           "espnId": "5241364",
           "status": null
         },
         {
-          "name": "Alex Caruso",
-          "slug": "alex-caruso",
-          "espnId": "2991350",
-          "status": "DTD"
-        },
-        {
-          "name": "Ajay Mitchell",
-          "slug": "ajay-mitchell",
-          "espnId": "4900671",
+          "name": "Nikola Topic",
+          "slug": "nikola-topic",
+          "espnId": "5159925",
           "status": null
         }
       ]
@@ -77,16 +77,16 @@
           "status": null
         },
         {
-          "name": "Alex Caruso",
-          "slug": "alex-caruso",
-          "espnId": "2991350",
-          "status": "DTD"
-        },
-        {
           "name": "Nique Clifford",
           "slug": "nique-clifford",
           "espnId": "4702384",
           "status": null
+        },
+        {
+          "name": "Alex Caruso",
+          "slug": "alex-caruso",
+          "espnId": "2991350",
+          "status": "OUT"
         }
       ]
     },
@@ -97,7 +97,7 @@
           "name": "Alex Caruso",
           "slug": "alex-caruso",
           "espnId": "2991350",
-          "status": "DTD"
+          "status": "OUT"
         },
         {
           "name": "Aday Mara",
@@ -106,9 +106,9 @@
           "status": null
         },
         {
-          "name": "Micah Peavy",
-          "slug": "micah-peavy",
-          "espnId": "4432185",
+          "name": "Jaylin Williams",
+          "slug": "jaylin-williams",
+          "espnId": "4432823",
           "status": null
         },
         {
@@ -126,7 +126,7 @@
           "name": "Isaiah Hartenstein",
           "slug": "isaiah-hartenstein",
           "espnId": "4222252",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Aday Mara",

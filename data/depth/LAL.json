@@ -1,7 +1,7 @@
 {
   "team": "LAL",
   "season": "2026-27",
-  "generatedAt": "2026-12-17T15:26:40.490Z",
+  "generatedAt": "2026-12-18T13:04:34.685Z",
   "rows": [
     {
       "pos": "PG",
@@ -10,7 +10,7 @@
           "name": "Luka Doncic",
           "slug": "luka-doncic",
           "espnId": "3945274",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Collin Sexton",
@@ -28,7 +28,7 @@
           "name": "Bronny James",
           "slug": "bronny-james",
           "espnId": "4683774",
-          "status": "DTD"
+          "status": "OUT"
         }
       ]
     },
@@ -100,6 +100,12 @@
           "status": null
         },
         {
+          "name": "Adou Thiero",
+          "slug": "adou-thiero",
+          "espnId": "5060631",
+          "status": null
+        },
+        {
           "name": "Jarred Vanderbilt",
           "slug": "jarred-vanderbilt",
           "espnId": "4278077",
@@ -109,12 +115,6 @@
           "name": "Ziaire Williams",
           "slug": "ziaire-williams",
           "espnId": "4433137",
-          "status": null
-        },
-        {
-          "name": "Matisse Thybulle",
-          "slug": "matisse-thybulle",
-          "espnId": "3907498",
           "status": null
         }
       ]

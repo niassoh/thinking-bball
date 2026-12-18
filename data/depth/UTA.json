@@ -1,7 +1,7 @@
 {
   "team": "UTA",
   "season": "2026-27",
-  "generatedAt": "2026-12-15T18:01:45.006Z",
+  "generatedAt": "2026-12-18T13:04:41.452Z",
   "rows": [
     {
       "pos": "PG",
@@ -77,15 +77,15 @@
           "status": null
         },
         {
-          "name": "Josh Green",
-          "slug": "josh-green",
-          "espnId": "4432811",
-          "status": "OUT"
-        },
-        {
           "name": "Brice Sensabaugh",
           "slug": "brice-sensabaugh",
           "espnId": "5105839",
+          "status": null
+        },
+        {
+          "name": "Svi Mykhailiuk",
+          "slug": "svi-mykhailiuk",
+          "espnId": "3133602",
           "status": null
         }
       ]
@@ -100,6 +100,12 @@
           "status": null
         },
         {
+          "name": "Brice Sensabaugh",
+          "slug": "brice-sensabaugh",
+          "espnId": "5105839",
+          "status": null
+        },
+        {
           "name": "Kyle Filipowski",
           "slug": "kyle-filipowski",
           "espnId": "4684793",
@@ -109,12 +115,6 @@
           "name": "Lauri Markkanen",
           "slug": "lauri-markkanen",
           "espnId": "4066336",
-          "status": null
-        },
-        {
-          "name": "Josh Okogie",
-          "slug": "josh-okogie",
-          "espnId": "4065663",
           "status": null
         }
       ]

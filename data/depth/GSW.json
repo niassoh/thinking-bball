@@ -1,7 +1,7 @@
 {
   "team": "GSW",
   "season": "2026-27",
-  "generatedAt": "2026-12-17T15:26:38.878Z",
+  "generatedAt": "2026-12-18T13:04:31.622Z",
   "rows": [
     {
       "pos": "PG",
@@ -77,15 +77,15 @@
           "status": null
         },
         {
-          "name": "Yaxel Lendeborg",
-          "slug": "yaxel-lendeborg",
-          "espnId": "5175737",
-          "status": null
-        },
-        {
           "name": "Gary Payton II",
           "slug": "gary-payton-ii",
           "espnId": "3134903",
+          "status": null
+        },
+        {
+          "name": "Georges Niang",
+          "slug": "georges-niang",
+          "espnId": "2990969",
           "status": null
         }
       ]
@@ -106,16 +106,16 @@
           "status": null
         },
         {
-          "name": "Draymond Green",
-          "slug": "draymond-green",
-          "espnId": "6589",
+          "name": "Al Horford",
+          "slug": "al-horford",
+          "espnId": "3213",
           "status": null
         },
         {
-          "name": "Gui Santos",
-          "slug": "gui-santos",
-          "espnId": "4997536",
-          "status": null
+          "name": "Draymond Green",
+          "slug": "draymond-green",
+          "espnId": "6589",
+          "status": "DTD"
         }
       ]
     },
@@ -126,7 +126,7 @@
           "name": "Draymond Green",
           "slug": "draymond-green",
           "espnId": "6589",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Charles Bassey",

@@ -1,7 +1,7 @@
 {
   "team": "PHI",
   "season": "2026-27",
-  "generatedAt": "2026-12-15T13:04:05.034Z",
+  "generatedAt": "2026-12-18T13:04:38.182Z",
   "rows": [
     {
       "pos": "PG",
@@ -57,7 +57,7 @@
           "name": "Jaylen Brown",
           "slug": "jaylen-brown",
           "espnId": "3917376",
-          "status": "OUT"
+          "status": null
         }
       ]
     },
@@ -68,25 +68,25 @@
           "name": "Jaylen Brown",
           "slug": "jaylen-brown",
           "espnId": "3917376",
-          "status": "OUT"
-        },
-        {
-          "name": "Jabari Walker",
-          "slug": "jabari-walker",
-          "espnId": "4432446",
           "status": null
         },
         {
           "name": "Dean Wade",
           "slug": "dean-wade",
           "espnId": "3912848",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Kentavious Caldwell-Pope",
           "slug": "kentavious-caldwell-pope",
           "espnId": "2581018",
           "status": null
+        },
+        {
+          "name": "Jabari Walker",
+          "slug": "jabari-walker",
+          "espnId": "4432446",
+          "status": "DTD"
         }
       ]
     },
@@ -100,22 +100,22 @@
           "status": null
         },
         {
-          "name": "Dean Wade",
-          "slug": "dean-wade",
-          "espnId": "3912848",
-          "status": "OUT"
-        },
-        {
           "name": "Dominick Barlow",
           "slug": "dominick-barlow",
           "espnId": "4870562",
           "status": null
         },
         {
+          "name": "Dean Wade",
+          "slug": "dean-wade",
+          "espnId": "3912848",
+          "status": null
+        },
+        {
           "name": "Jabari Walker",
           "slug": "jabari-walker",
           "espnId": "4432446",
-          "status": null
+          "status": "DTD"
         }
       ]
     },
@@ -144,7 +144,7 @@
           "name": "Jabari Walker",
           "slug": "jabari-walker",
           "espnId": "4432446",
-          "status": null
+          "status": "DTD"
         }
       ]
     }

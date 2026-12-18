@@ -72,6 +72,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "spencer-jones",
+    "status": "OUT",
+    "team": "Denver Nuggets",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "taurean-prince",
     "status": "OUT",
     "team": "Detroit Pistons",
@@ -115,7 +121,7 @@
   },
   {
     "slug": "zeke-nnaji",
-    "status": "DTD",
+    "status": "OUT",
     "team": "LA Clippers",
     "reason": "injured but not on a depth chart"
   },
@@ -129,12 +135,6 @@
     "slug": "jordan-miller",
     "status": "OUT",
     "team": "LA Clippers",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "cameron-carr",
-    "status": "DTD",
-    "team": "Los Angeles Lakers",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -192,6 +192,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "aj-johnson",
+    "status": "DTD",
+    "team": "New Orleans Pelicans",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "jalen-williams",
     "status": "OUT",
     "team": "Oklahoma City Thunder",
@@ -240,12 +246,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "labaron-philon-jr",
-    "status": "DTD",
-    "team": "Philadelphia 76ers",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "ariel-hukporti",
     "status": "OUT",
     "team": "Philadelphia 76ers",
@@ -253,7 +253,7 @@
   },
   {
     "slug": "koa-peat",
-    "status": "DTD",
+    "status": "OUT",
     "team": "Phoenix Suns",
     "reason": "injured but not on a depth chart"
   },
@@ -294,15 +294,21 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "kawhi-leonard",
+    "status": "OUT",
+    "team": "Toronto Raptors",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "kevin-mccullar-jr",
     "status": "DTD",
     "team": "Toronto Raptors",
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "kawhi-leonard",
+    "slug": "josh-green",
     "status": "OUT",
-    "team": "Toronto Raptors",
+    "team": "Utah Jazz",
     "reason": "injured but not on a depth chart"
   },
   {
