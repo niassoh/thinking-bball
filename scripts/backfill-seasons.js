@@ -238,10 +238,13 @@ const changed = async (sheets, before) => {
 }
 
 // Same cleaning and percentile ranking as sheets-catmulti.js pullSheet, so the
-// backfilled keys are indistinguishable from the ones it writes.
+// backfilled keys are indistinguishable from the ones it writes, but for the glossary row:
+// it's prose, and stripping a % for the values ate one from its notes ("%of time a player
+// is on ball").
 const toCache = data => {
   const json = { ...data, values: data.values.filter(j => (j[0] || '').length) }
   for (let i = 0; i < json.values.length; i++) {
+    if (i === 1) continue
     for (let j = 0; j < json.values[i].length; j++) {
       const v = json.values[i][j]
       if (v === '#N/A' || v.includes('!') || (isNaN(parseInt(v)) && !v.length)) json.values[i][j] = ''
