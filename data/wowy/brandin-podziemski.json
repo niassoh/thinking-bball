@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "GSW",
-  "gp": 24,
-  "generatedAt": "2026-12-17T16:39:14.042Z",
+  "gp": 25,
+  "generatedAt": "2026-12-19T16:47:11.218Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · GSW",
-      "minutes": 789,
-      "poss": 1626,
-      "net": 1
+      "minutes": 826,
+      "poss": 1697,
+      "net": 0.9
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · GSW",
-      "minutes": 463,
-      "poss": 941,
+      "minutes": 474,
+      "poss": 962,
       "net": -2.9
     },
     {
       "label": "On, w/o Lendeborg",
       "sub": "2026–27 · GSW",
-      "minutes": 214,
-      "poss": 433,
-      "net": 18.5
+      "minutes": 232,
+      "poss": 468,
+      "net": 20.1
     },
     {
       "label": "On, w/o Melton",
       "sub": "2026–27 · GSW",
-      "minutes": 489,
-      "poss": 1015,
-      "net": 3.3
+      "minutes": 525,
+      "poss": 1086,
+      "net": 2.9
     },
     {
       "label": "On, w/o Green",
       "sub": "2026–27 · GSW",
-      "minutes": 397,
-      "poss": 817,
-      "net": 10.5
+      "minutes": 433,
+      "poss": 888,
+      "net": 9.5
     },
     {
       "label": "Neither Podziemski nor Lendeborg",
       "sub": "2026–27 · GSW",
       "minutes": 209,
-      "poss": 431,
-      "net": 9.3
+      "poss": 432,
+      "net": 10
     }
   ]
 }
