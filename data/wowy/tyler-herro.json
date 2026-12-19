@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "MIL",
   "gp": 26,
-  "generatedAt": "2026-12-17T16:40:00.189Z",
+  "generatedAt": "2026-12-19T14:34:05.849Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -19,13 +19,6 @@
       "net": -9.5
     },
     {
-      "label": "On, w/o Jaquez Jr.",
-      "sub": "2026–27 · MIL",
-      "minutes": 328,
-      "poss": 668,
-      "net": -11.2
-    },
-    {
       "label": "On, w/o Burries",
       "sub": "2026–27 · MIL",
       "minutes": 495,
@@ -40,11 +33,18 @@
       "net": -19.8
     },
     {
-      "label": "Neither Herro nor Jaquez Jr.",
+      "label": "On, w/o Jaquez Jr.",
       "sub": "2026–27 · MIL",
-      "minutes": 352,
-      "poss": 716,
-      "net": -10.6
+      "minutes": 328,
+      "poss": 668,
+      "net": -11.2
+    },
+    {
+      "label": "Neither Herro nor Burries",
+      "sub": "2026–27 · MIL",
+      "minutes": 188,
+      "poss": 383,
+      "net": -4.7
     }
   ]
 }
