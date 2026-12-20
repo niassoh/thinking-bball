@@ -10,7 +10,7 @@ var timeout = require('connect-timeout');
 const fs = require('fs');
 const path = require('path');
 const profile = require('./lib/profile');
-const { glossaryDoc } = require('./lib/glossary');
+const { glossaryDoc, carryoverDoc } = require('./lib/glossary');
 const { teamboard } = require('./lib/teamboard');
 
 const port = process.env.PORT || 8080;
@@ -360,6 +360,13 @@ let glossary = null;
 app.get('/api/glossary', (req, res) => {
   glossary = glossary || glossaryDoc();
   res.json(glossary);
+});
+
+// The LIFT page's carryover chart: each player's LIFT and BPM one season against the next.
+let carryover = null;
+app.get('/api/carryover', (req, res) => {
+  carryover = carryover || carryoverDoc();
+  res.json(carryover);
 });
 
 // The last 30 days of the latest season (regular season only).

@@ -19,3 +19,14 @@ test('the glossary: every category\'s stats, and no 1-for-1 shooting record', ()
     assert.ok(runs.every(r => 'headshot' in r))
   }
 })
+
+test('the carryover pairs: two seasons in a row, both with the minutes, each stat\'s two values', () => {
+  const { carryoverDoc } = require('../lib/glossary')
+  const d = carryoverDoc()
+  assert.deepStrictEqual(d.stats, ['LIFT', 'Off LIFT', 'Def LIFT', 'BPM'])
+  assert.ok(d.pairs.every(p => p.length === 4 + 2 * d.stats.length && p[2] >= d.minMinutes && p[3] >= d.minMinutes && p[1] + 1 < d.seasons.length))
+  // Ben's example: Durant's LIFT from 2008-09 (about -1) to 2009-10 (about +5).
+  const kd = d.players.findIndex(([slug]) => slug === 'kevin-durant')
+  const pair = d.pairs.find(p => p[0] === kd && d.seasons[p[1]] === '2008-09')
+  assert.ok(pair[4] < 0 && pair[5] > 4, `${pair[4]} -> ${pair[5]}`)
+})

@@ -14,6 +14,8 @@
 //   <out>/api/shots/<slug>.json        his every regular-season shot by season, packed, for the
 //                                      bio card's career view (lib/profile.js shotDotsOf)
 //   <out>/api/distribution/<key>.json  each stat with data (key = statKey(label))
+//   <out>/api/carryover.json           every player's LIFT and BPM one season against the
+//                                      next (the LIFT page's chart, lib/glossary.js)
 //   <out>/api/playoffs/{profile/<slug>.json, distribution/<key>.json, lineups-league-<season>.json, leaderboard/}
 //                                      the same for playoffs mode (lib/profile.js types)
 //   <out>/assets/players/{webp,nba,jersey/base}/<slug>-{100,400}.webp  the headshot sizes
@@ -27,7 +29,7 @@ const fs = require('fs')
 const path = require('path')
 const { teamboard, SEASONS: TEAMBOARD_SEASONS } = require('../lib/teamboard')
 const { teamUnitsDoc, unitsDoc, buildProfile, shotDotsOf, footprintDoc, lonestarDoc, leaderboard, leaderboardDelta, leaderboardRecent, leaderboardSeasons, playerIndex, teamList, distribution, lineupLeague, lineupSeasons, aliasSlugs } = require('../lib/profile')
-const { glossaryDoc } = require('../lib/glossary')
+const { glossaryDoc, carryoverDoc } = require('../lib/glossary')
 const { ALL_STATS, statKey } = require('../lib/stats')
 
 const ASSETS = path.join(__dirname, '..', 'assets', 'players')
@@ -91,7 +93,10 @@ const exportStatic = out => {
     for (const season of boards) write(`${pre}leaderboard/${season}.json`, leaderboard(season, { type }))
     const recent = type === 'regular' && leaderboardRecent()
     if (recent) write('leaderboard/recent.json', recent)
-    if (type === 'regular') write('glossary.json', glossaryDoc())
+    if (type === 'regular') {
+      write('glossary.json', glossaryDoc())
+      write('carryover.json', carryoverDoc())
+    }
     if (type === 'playoffs') {
       fs.mkdirSync(path.join(api, pre, 'leaderboard', 'delta'), { recursive: true })
       for (const season of boards) {
