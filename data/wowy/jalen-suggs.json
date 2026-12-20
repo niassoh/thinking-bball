@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "ORL",
-  "gp": 18,
-  "generatedAt": "2026-12-19T14:14:04.936Z",
+  "gp": 19,
+  "generatedAt": "2026-12-20T16:15:41.445Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · ORL",
-      "minutes": 478,
-      "poss": 964,
-      "net": 0.7
+      "minutes": 545,
+      "poss": 1098,
+      "net": 0.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · ORL",
-      "minutes": 727,
-      "poss": 1446,
-      "net": -0.8
+      "minutes": 756,
+      "poss": 1499,
+      "net": -0.9
     },
     {
       "label": "On, w/o Bane",
       "sub": "2026–27 · ORL",
-      "minutes": 103,
-      "poss": 212,
+      "minutes": 113,
+      "poss": 228,
       "net": -17.5
-    },
-    {
-      "label": "On, w/o Wagner",
-      "sub": "2026–27 · ORL",
-      "minutes": 157,
-      "poss": 320,
-      "net": -5
     },
     {
       "label": "On, w/o Carter Jr.",
       "sub": "2026–27 · ORL",
-      "minutes": 110,
-      "poss": 225,
-      "net": -2.7
+      "minutes": 153,
+      "poss": 310,
+      "net": -1
+    },
+    {
+      "label": "On, w/o Wagner",
+      "sub": "2026–27 · ORL",
+      "minutes": 225,
+      "poss": 453,
+      "net": -4
     },
     {
       "label": "Neither Suggs nor Bane",
       "sub": "2026–27 · ORL",
-      "minutes": 283,
-      "poss": 573,
-      "net": 1.4
+      "minutes": 297,
+      "poss": 599,
+      "net": 2
     }
   ]
 }

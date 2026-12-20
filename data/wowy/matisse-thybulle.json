@@ -2,49 +2,49 @@
   "season": "2026-27",
   "team": "LAL",
   "gp": 27,
-  "generatedAt": "2026-12-19T14:39:09.623Z",
+  "generatedAt": "2026-12-20T16:48:14.118Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAL",
-      "minutes": 630,
-      "poss": 1282,
-      "net": 4.6
+      "minutes": 636,
+      "poss": 1297,
+      "net": 4.3
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAL",
-      "minutes": 623,
-      "poss": 1303,
-      "net": 6.2
-    },
-    {
-      "label": "On, w/o Dončić",
-      "sub": "2026–27 · LAL",
-      "minutes": 255,
-      "poss": 515,
-      "net": -2.9
+      "minutes": 713,
+      "poss": 1485,
+      "net": 7.2
     },
     {
       "label": "On, w/o Kessler",
       "sub": "2026–27 · LAL",
-      "minutes": 105,
-      "poss": 234,
-      "net": -13.7
+      "minutes": 108,
+      "poss": 241,
+      "net": -16.2
+    },
+    {
+      "label": "On, w/o Dončić",
+      "sub": "2026–27 · LAL",
+      "minutes": 256,
+      "poss": 517,
+      "net": -2.9
     },
     {
       "label": "On, w/o Reaves",
       "sub": "2026–27 · LAL",
       "minutes": 204,
-      "poss": 411,
+      "poss": 412,
       "net": 3.2
     },
     {
-      "label": "Neither Thybulle nor Dončić",
+      "label": "Neither Thybulle nor Kessler",
       "sub": "2026–27 · LAL",
-      "minutes": 197,
-      "poss": 403,
-      "net": -13.4
+      "minutes": 377,
+      "poss": 806,
+      "net": 0.7
     }
   ]
 }
