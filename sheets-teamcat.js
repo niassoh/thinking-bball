@@ -10,11 +10,14 @@ const auth = new google.auth.GoogleAuth({
 // Reads of the team sheet, 15 seconds apart, before it's left as it was (see short below).
 const total = 24
 
-// node sheets-teamcat.js --season=2026-27 caches the team sheet as teamcat-27. --sheet=<id>
-// reads another copy of it instead of the production sheet: the backfill of past seasons
-// uses one so the production sheet stays on the season being played.
+// node sheets-teamcat.js --season=2026-27 caches the team sheet (Ben's TBNet Team stats DEV)
+// as teamcat-27. --sheet=<id> reads another copy of it instead.
 const season = (process.argv.find(a => a.startsWith('--season=')) || '').slice('--season='.length)
-const SHEET = (process.argv.find(a => a.startsWith('--sheet=')) || '').slice('--sheet='.length) || '1_MOhMxiijKUt31qscH08z2aCMnb0uE18pJLEp6NWJIg'
+const SHEET = (process.argv.find(a => a.startsWith('--sheet=')) || '').slice('--sheet='.length) || '11JdznMRAicSvnMW2aMeDoTK9SpkSseoj7HPTmiaAi0w'
+// --csv=<file>: the season's rows of Ben's export of Format over every season (its first
+// column the season) in place of a read of the sheet, which holds one season at a time: how
+// past seasons are filled. Nothing is written to the sheet.
+const CSV = (process.argv.find(a => a.startsWith('--csv=')) || '').slice('--csv='.length)
 // --settle (the backfill): read only once every import has loaded (see settle below).
 const SETTLE = process.argv.includes('--settle')
 // --no-nudge: read the sheet as it stands, for a sheet already loaded (the nudge refetches
@@ -241,6 +244,12 @@ const pullSheet = attempt => {
   const sheetName = 'Format'
   const sheets = google.sheets('v4')
 
+  if (CSV) {
+    const rows = require('papaparse').parse(fs.readFileSync(CSV, 'utf8').replace(/^\uFEFF/, '')).data
+    const values = rows.filter((r, i) => i < 5 || r[0] === season).map(r => r.slice(1))
+    if (values.length < 6) throw new Error(`${CSV} has no rows for ${season}`)
+    return onRead(null, { data: { values } })
+  }
   if (attempt > total) {
     process.exitCode = 1
     if (!partial) return console.error(`Team sheet still short after ${total} reads (${lacking.join(', ')}); ${KEY} not updated`)
@@ -267,7 +276,7 @@ const pullSheet = attempt => {
           typeof json === 'undefined' ||
           json.values[7][0] === '#N/A' ||
           !json.values[7][0].length ||
-          (!kept && (lacking = short(json.values)).length)
+          (!kept && !CSV && (lacking = short(json.values)).length)
         ) {
           // Only columns short (the checks above passed): keep it in case nothing better comes.
           if (json && json.values[7][0] !== '#N/A' && json.values[7][0].length && !lacking.includes('records 0-0') && dataStore[KEY]) partial = { json, lacking }
@@ -314,7 +323,7 @@ const pullSheet = attempt => {
 
           newR.shift()
           for (let i = 0; i < col.length; i++) {
-            glossO[col[i]] = gloss[i]
+            glossO[col[i]] = gloss[i] || '' // the API drops a row's empty cells at its end
             roundO[col[i]] = roundy[i] ? roundy[i] : ''
             sortO[col[i]] = sorty[i] ? sorty[i] : ''
           }
@@ -385,6 +394,7 @@ const pullSheet = attempt => {
 
           json.values = final;
           json.glossy = glossO;
+          json.rounding = roundO;
           cacheSheet(JSON.stringify(compress(json)), attempt)
           return json
         }
@@ -422,16 +432,18 @@ const nudge = async () => {
 }
 
 // The win pace is mostly SRS this early, and SRS comes from an IMPORTHTML of
-// Basketball-Reference's standings ('BBR standings', East at A37, West at A54), which Google
+// Basketball-Reference's standings ('BBR standings', East at A44, West at A65), which Google
 // refetches only now and then (the A13 nudge doesn't touch them): unattended, they can hold
 // SRS from before the season. When their games trail Format's, the imports are entered again
 // (the same formulas) to refetch them, waiting until they catch up; still behind, the sheet
 // is read as it is.
 const standings = async (sheets, spreadsheetId) => {
-  const IMPORTS = ["'BBR standings'!A37", "'BBR standings'!A54"]
+  const IMPORTS = ["'BBR standings'!A44", "'BBR standings'!A65"]
   const get = (range, valueRenderOption) => sheets.spreadsheets.values.get({ spreadsheetId, range, valueRenderOption }).then(r => r.data.values || [])
   const games = rows => rows.reduce((n, r) => n + (+r[0] || 0) + (+r[1] || 0), 0)
-  const played = games(await get('Format!G6:H35'))
+  // Format's columns follow Ben's checklist, so its record is found by name.
+  const [head, ...teams] = await get('Format!A5:CZ35')
+  const played = games(teams.map(r => [r[head.indexOf('Wins')], r[head.indexOf('Losses')]]))
   const behind = async () => games(await get("'BBR standings'!Q3:R34")) < played
   if (!(await behind())) return
   for (const range of IMPORTS) {
@@ -485,7 +497,7 @@ const settle = async () => {
   throw new Error(`Team sheet still loading after 10 minutes (${[...new Set(pending(await read()))].join(', ')}); ${KEY} not updated`)
 }
 
-(NUDGE ? nudge() : Promise.resolve()).catch(e => console.error('Team sheet nudge failed:', e.message))
+(NUDGE && !CSV ? nudge() : Promise.resolve()).catch(e => console.error('Team sheet nudge failed:', e.message))
   .then(() => SETTLE && settle())
   .then(() => pullSheet(1), e => {
     console.error(e.message)

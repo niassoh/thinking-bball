@@ -1,8 +1,8 @@
 #!/bin/zsh
 # The test site's daily data (https://niassoh.github.io/tbball-test/): brings master's nightly
 # data into this branch, pulls the season being played through Ben's DEV sheet (DEV_SHEET:
-# the regular season's every column comes from it here), and redeploys the test site, once
-# a day. launchd
+# the regular season's every column comes from it here) and his team sheet (sheets-teamcat.js's
+# own), and redeploys the test site, once a day. launchd
 # (com.thinkingbball.test) runs it at 11 am Pacific: the nightly lands by 7-8 am and the
 # Mac's last retry (scripts/mac-supervise.js, 10 am) is done by then; a Mac asleep at 11 runs
 # it on waking. It doesn't run the nightly itself: a second run would read the stats and
@@ -60,6 +60,12 @@ if node scripts/backfill-seasons.js --sheet=$DEV_SHEET $SEASON; then
 else
   osascript -e "display notification \"test refresh: the DEV sheet pull failed, yesterday's $SEASON kept\" with title \"thinking-bball test\""
 fi
+# Its team stats through Ben's team sheet (it writes Instructions!A13 there and restores it).
+# A pull that fails outright keeps yesterday's; one that comes back short still caches, with
+# the short columns kept from yesterday, so whatever it cached is committed either way.
+node sheets-teamcat.js --season=$SEASON || osascript -e "display notification \"test refresh: the team sheet pull failed or came back short\" with title \"thinking-bball test\""
+git add data/cached-data.json
+git diff --cached --quiet || git commit -q -m "Data: $SEASON from the team sheet $(date +%F)"
 if [[ -z "$(git log origin/$BRANCH..HEAD)" ]]; then
   print "nothing new"
   exit 0
