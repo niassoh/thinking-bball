@@ -2,49 +2,49 @@
   "season": "2026-27",
   "team": "LAL",
   "gp": 27,
-  "generatedAt": "2026-12-20T14:40:22.444Z",
+  "generatedAt": "2026-12-20T16:17:08.218Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAL",
-      "minutes": 452,
-      "poss": 908,
-      "net": -2.3
+      "minutes": 475,
+      "poss": 956,
+      "net": -1.9
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAL",
-      "minutes": 849,
-      "poss": 1774,
+      "minutes": 874,
+      "poss": 1825,
       "net": 9.9
-    },
-    {
-      "label": "On, w/o Dončić",
-      "sub": "2026–27 · LAL",
-      "minutes": 306,
-      "poss": 601,
-      "net": 0.2
     },
     {
       "label": "On, w/o Kessler",
       "sub": "2026–27 · LAL",
-      "minutes": 177,
-      "poss": 374,
-      "net": -6.2
+      "minutes": 189,
+      "poss": 400,
+      "net": -7
+    },
+    {
+      "label": "On, w/o Dončić",
+      "sub": "2026–27 · LAL",
+      "minutes": 330,
+      "poss": 650,
+      "net": 0.6
     },
     {
       "label": "On, w/o Reaves",
       "sub": "2026–27 · LAL",
-      "minutes": 252,
-      "poss": 512,
-      "net": -3.9
+      "minutes": 264,
+      "poss": 536,
+      "net": -3
     },
     {
-      "label": "Neither Sexton nor Dončić",
+      "label": "Neither Sexton nor Kessler",
       "sub": "2026–27 · LAL",
-      "minutes": 158,
-      "poss": 340,
-      "net": -16.5
+      "minutes": 296,
+      "poss": 647,
+      "net": -0.8
     }
   ]
 }

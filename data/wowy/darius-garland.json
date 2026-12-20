@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "LAC",
   "gp": 26,
-  "generatedAt": "2026-12-20T14:38:03.288Z",
+  "generatedAt": "2026-12-20T16:16:27.694Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -19,20 +19,6 @@
       "net": -0.9
     },
     {
-      "label": "On, w/o Jones Jr.",
-      "sub": "2026–27 · LAC",
-      "minutes": 213,
-      "poss": 438,
-      "net": -19.4
-    },
-    {
-      "label": "On, w/o Hachimura",
-      "sub": "2026–27 · LAC",
-      "minutes": 248,
-      "poss": 510,
-      "net": -9.2
-    },
-    {
       "label": "On, w/o Lopez",
       "sub": "2026–27 · LAC",
       "minutes": 350,
@@ -40,11 +26,25 @@
       "net": -15.8
     },
     {
-      "label": "Neither Garland nor Jones Jr.",
+      "label": "On, w/o Wagler",
       "sub": "2026–27 · LAC",
-      "minutes": 377,
-      "poss": 780,
-      "net": 0.3
+      "minutes": 680,
+      "poss": 1386,
+      "net": -7.1
+    },
+    {
+      "label": "On, w/o Strus",
+      "sub": "2026–27 · LAC",
+      "minutes": 560,
+      "poss": 1139,
+      "net": -7.6
+    },
+    {
+      "label": "Neither Garland nor Lopez",
+      "sub": "2026–27 · LAC",
+      "minutes": 284,
+      "poss": 583,
+      "net": 0.9
     }
   ]
 }
