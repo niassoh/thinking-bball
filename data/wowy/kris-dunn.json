@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
-  "team": "LAC",
-  "gp": 25,
-  "generatedAt": "2026-12-17T16:36:43.791Z",
+  "team": "DEN",
+  "gp": 26,
+  "generatedAt": "2026-12-20T14:44:40.544Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2026–27 · LAC",
-      "minutes": 592,
-      "poss": 1228,
-      "net": -7.2
+      "sub": "2026–27 · DEN",
+      "minutes": 0,
+      "poss": 0,
+      "net": null
     },
     {
       "label": "Team, he’s off",
-      "sub": "2026–27 · LAC",
-      "minutes": 618,
-      "poss": 1251,
-      "net": -6.2
+      "sub": "2026–27 · DEN",
+      "minutes": 1210,
+      "poss": 2488,
+      "net": -0.7
     },
     {
-      "label": "On, w/o Garland",
-      "sub": "2026–27 · LAC",
-      "minutes": 248,
-      "poss": 522,
-      "net": -4.2
+      "label": "On, w/o Jokić",
+      "sub": "2026–27 · DEN",
+      "minutes": 0,
+      "poss": 0,
+      "net": null
     },
     {
-      "label": "On, w/o Jones Jr.",
-      "sub": "2026–27 · LAC",
-      "minutes": 320,
-      "poss": 667,
-      "net": -8
+      "label": "On, w/o Murray",
+      "sub": "2026–27 · DEN",
+      "minutes": 0,
+      "poss": 0,
+      "net": null
     },
     {
-      "label": "On, w/o Hachimura",
-      "sub": "2026–27 · LAC",
-      "minutes": 273,
-      "poss": 576,
-      "net": -11.8
+      "label": "On, w/o Braun",
+      "sub": "2026–27 · DEN",
+      "minutes": 0,
+      "poss": 0,
+      "net": null
     },
     {
-      "label": "Neither Dunn nor Garland",
-      "sub": "2026–27 · LAC",
-      "minutes": 156,
-      "poss": 314,
-      "net": 6.4
+      "label": "Neither Dunn nor Jokić",
+      "sub": "2026–27 · DEN",
+      "minutes": 301,
+      "poss": 589,
+      "net": -12.7
     }
   ]
 }
