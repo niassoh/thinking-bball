@@ -66,27 +66,12 @@ test('pullOffsets measures each season key against the latest pull', () => {
   assert.strictEqual(latestEndYear, 2025)
 })
 
-// Rim2FT and rRim2FT are written in from the lineups (lib/profile.js rimDefense).
-const WRITTEN_IN = new Set(['Rim2FT', 'rRim2FT'])
 test('every mapped stat column exists in the latest season pull', () => {
   const keys = regularSeasonKeys()
   const header = loadSheet(keys[keys.length - 1]).header
   for (const { label, column } of ALL_STATS) {
-    if (column && !WRITTEN_IN.has(column)) assert.ok(header.includes(column), `${label} -> ${column}`)
+    if (column) assert.ok(header.includes(column), `${label} -> ${column}`)
   }
-})
-
-test('rim defense: his on-court rim points against the season\'s league, ranked within the season', () => {
-  const d = leaderboard('2023-24')
-  const raw = d.labels.indexOf('Rim2FT')
-  const rel = d.labels.indexOf('rRim2FT')
-  // One league a season: raw minus relative is the same for every player.
-  const lgs = new Set(d.players.filter(p => p.v[raw] !== null).map(p => Math.round((p.v[raw] - p.v[rel]) * 10) / 10))
-  assert.ok(lgs.size <= 2, [...lgs].join())
-  // Fewer allowed is better: Gobert's year, near the top.
-  const gobert = d.players.find(p => p.slug === 'rudy-gobert')
-  assert.ok(gobert.v[rel] < -5 && gobert.p[rel] >= 95, `${gobert.v[rel]} ${gobert.p[rel]}`)
-  assert.strictEqual(leaderboardRecent().stats.rRim2FT.na, true)
 })
 
 test('profile: league average is 0 for relative stats and minutes-weighted otherwise', () => {

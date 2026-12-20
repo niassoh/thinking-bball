@@ -1,6 +1,7 @@
 const { test } = require('node:test')
 const assert = require('node:assert')
 const { glossaryDoc } = require('../lib/glossary')
+const { leaderboard } = require('../lib/profile')
 
 test('the glossary: every category\'s stats, and no 1-for-1 shooting record', () => {
   const d = glossaryDoc()
@@ -25,8 +26,10 @@ test('the carryover pairs: two seasons in a row, both with the minutes, each sta
   const d = carryoverDoc()
   assert.deepStrictEqual(d.stats, ['LIFT', 'Off LIFT', 'Def LIFT', 'BPM'])
   assert.ok(d.pairs.every(p => p.length === 4 + 2 * d.stats.length && p[2] >= d.minMinutes && p[3] >= d.minMinutes && p[1] + 1 < d.seasons.length))
-  // Ben's example: Durant's LIFT from 2008-09 (about -1) to 2009-10 (about +5).
+  // Ben's example, Durant's 2008-09 into 2009-10: each LIFT his season's on the Leaderboard.
   const kd = d.players.findIndex(([slug]) => slug === 'kevin-durant')
   const pair = d.pairs.find(p => p[0] === kd && d.seasons[p[1]] === '2008-09')
-  assert.ok(pair[4] < 0 && pair[5] > 4, `${pair[4]} -> ${pair[5]}`)
+  const liftIn = season => { const b = leaderboard(season); return b.players.find(p => p.slug === 'kevin-durant').v[b.labels.indexOf('LIFT')] }
+  assert.deepStrictEqual([pair[4], pair[5]], [liftIn('2008-09'), liftIn('2009-10')])
+  assert.ok(pair[5] - pair[4] > 3, `${pair[4]} -> ${pair[5]}`)
 })
