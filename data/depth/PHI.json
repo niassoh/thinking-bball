@@ -1,7 +1,7 @@
 {
   "team": "PHI",
   "season": "2026-27",
-  "generatedAt": "2026-12-18T13:04:38.182Z",
+  "generatedAt": "2026-12-21T13:04:35.737Z",
   "rows": [
     {
       "pos": "PG",
@@ -86,7 +86,7 @@
           "name": "Jabari Walker",
           "slug": "jabari-walker",
           "espnId": "4432446",
-          "status": "DTD"
+          "status": null
         }
       ]
     },
@@ -103,7 +103,7 @@
           "name": "Dominick Barlow",
           "slug": "dominick-barlow",
           "espnId": "4870562",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Dean Wade",
@@ -115,7 +115,7 @@
           "name": "Jabari Walker",
           "slug": "jabari-walker",
           "espnId": "4432446",
-          "status": "DTD"
+          "status": null
         }
       ]
     },
@@ -126,7 +126,7 @@
           "name": "Joel Embiid",
           "slug": "joel-embiid",
           "espnId": "3059318",
-          "status": null
+          "status": "OUT"
         },
         {
           "name": "Adem Bona",
@@ -138,13 +138,13 @@
           "name": "Dominick Barlow",
           "slug": "dominick-barlow",
           "espnId": "4870562",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Jabari Walker",
           "slug": "jabari-walker",
           "espnId": "4432446",
-          "status": "DTD"
+          "status": null
         }
       ]
     }
