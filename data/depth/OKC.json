@@ -1,7 +1,7 @@
 {
   "team": "OKC",
   "season": "2026-27",
-  "generatedAt": "2026-12-20T13:05:03.745Z",
+  "generatedAt": "2026-12-21T13:04:35.036Z",
   "rows": [
     {
       "pos": "PG",
@@ -25,10 +25,10 @@
           "status": null
         },
         {
-          "name": "Ajay Mitchell",
-          "slug": "ajay-mitchell",
-          "espnId": "4900671",
-          "status": "OUT"
+          "name": "Nikola Topic",
+          "slug": "nikola-topic",
+          "espnId": "5159925",
+          "status": null
         }
       ]
     },
@@ -65,12 +65,6 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Ajay Mitchell",
-          "slug": "ajay-mitchell",
-          "espnId": "4900671",
-          "status": "OUT"
-        },
-        {
           "name": "Kenrich Williams",
           "slug": "kenrich-williams",
           "espnId": "3133626",
@@ -87,6 +81,12 @@
           "slug": "alex-caruso",
           "espnId": "2991350",
           "status": "OUT"
+        },
+        {
+          "name": "Micah Peavy",
+          "slug": "micah-peavy",
+          "espnId": "4432185",
+          "status": null
         }
       ]
     },
@@ -109,7 +109,7 @@
           "name": "Jaylin Williams",
           "slug": "jaylin-williams",
           "espnId": "4432823",
-          "status": "DTD"
+          "status": "OUT"
         },
         {
           "name": "Kenrich Williams",
@@ -138,7 +138,7 @@
           "name": "Jaylin Williams",
           "slug": "jaylin-williams",
           "espnId": "4432823",
-          "status": "DTD"
+          "status": "OUT"
         },
         {
           "name": "Kenrich Williams",
