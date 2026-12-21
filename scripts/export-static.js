@@ -5,7 +5,7 @@
 //                                      and the history's: profiles show past seasons)
 //   <out>/api/profile/<slug>.json      every player, plus old slug spellings
 //   <out>/api/leaderboard/{index,<season>}.json  the Leaderboard page's seasons, and each one
-//   <out>/api/teamboard/{index,<season>}.json  the Team board's seasons, and every team's season in each (lib/teamboard.js)
+//   <out>/api/teamboard/{index,<season>}.json  the Team board's seasons (and `units`, those with units), and every team's season in each (lib/teamboard.js)
 //   <out>/api/teamunits/<season>.json  each team's most-played and best units (the team card)
 //   <out>/api/units/<season>/<TEAM>.json  a team's units as counts (the Team board's units view)
 //   <out>/api/playoffs/leaderboard/delta/<season>.json  playoffs minus regular season
@@ -27,7 +27,7 @@
 // Usage: npm run export:static -- --out ../thinking-bball-profile/public
 const fs = require('fs')
 const path = require('path')
-const { teamboard, SEASONS: TEAMBOARD_SEASONS } = require('../lib/teamboard')
+const { teamboard, SEASONS: TEAMBOARD_SEASONS, UNIT_SEASONS } = require('../lib/teamboard')
 const { teamUnitsDoc, unitsDoc, buildProfile, shotDotsOf, footprintDoc, lonestarDoc, leaderboard, leaderboardDelta, leaderboardRecent, leaderboardSeasons, playerIndex, teamList, distribution, lineupLeague, lineupSeasons, aliasSlugs } = require('../lib/profile')
 const { glossaryDoc, carryoverDoc } = require('../lib/glossary')
 const { ALL_STATS, statKey } = require('../lib/stats')
@@ -55,14 +55,18 @@ const exportStatic = out => {
   fs.mkdirSync(path.join(api, 'teamboard'), { recursive: true })
   fs.mkdirSync(path.join(api, 'teamunits'), { recursive: true })
   const boards = []
+  const unitSeasons = []
   for (const season of TEAMBOARD_SEASONS) {
     const board = teamboard(season)
     if (board) {
       write(`teamboard/${season}.json`, board)
       boards.push(season)
     }
-    const units = teamUnitsDoc(season)
-    if (units) write(`teamunits/${season}.json`, units)
+    const units = UNIT_SEASONS.includes(season) && teamUnitsDoc(season)
+    if (units) {
+      write(`teamunits/${season}.json`, units)
+      unitSeasons.push(season)
+    }
     for (const team of units ? Object.keys(units.teams) : []) {
       const doc = unitsDoc(season, team)
       if (!doc) continue
@@ -70,7 +74,7 @@ const exportStatic = out => {
       write(`units/${season}/${team}.json`, doc)
     }
   }
-  write('teamboard/index.json', { seasons: boards })
+  write('teamboard/index.json', { seasons: boards, units: unitSeasons })
 
   const keys = new Map()
   for (const { label } of ALL_STATS) {

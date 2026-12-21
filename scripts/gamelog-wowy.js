@@ -17,14 +17,17 @@ const { writeArtifact, loadBio, latestSeasonRows } = require('../lib/artifacts')
 const { recentWindow } = require('../lib/window')
 const { sum } = require('../lib/lineups')
 const { mergeLineups } = require('../lib/stints')
+const { SEASONS } = require('../lib/teamboard')
 
 const DATA_DIR = path.join(__dirname, '..', 'data')
 const TYPE = process.argv.includes('--playoffs') ? 'playoffs' : 'regular'
 const dir = d => (TYPE === 'playoffs' ? path.join('playoffs', d) : d)
 
+// By the board's seasons, not the keys' order: teamcat-97 (1996-97) sorts after teamcat-27.
 const latestTeamcat = () => {
-  const keys = Object.keys(loadCache()).filter(k => /^teamcat-\d+$/.test(k)).sort()
-  return loadSheet(keys[keys.length - 1]).rows.filter(r => r.Tm && r.Tm !== 'League Average')
+  const cache = loadCache()
+  const season = SEASONS.filter(s => cache[`teamcat-${s.slice(5)}`]).pop()
+  return loadSheet(`teamcat-${season.slice(5)}`).rows.filter(r => r.Tm && r.Tm !== 'League Average')
 }
 
 const lastName = name => name.split(' ').slice(1).join(' ') || name
