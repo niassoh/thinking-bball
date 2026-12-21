@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
   "team": "PHX",
-  "gp": 27,
-  "generatedAt": "2026-12-20T16:48:29.474Z",
+  "gp": 28,
+  "generatedAt": "2026-12-21T16:57:42.847Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -19,18 +19,18 @@
       "net": 15
     },
     {
-      "label": "On, w/o Brooks",
-      "sub": "2026–27 · PHX",
-      "minutes": 294,
-      "poss": 614,
-      "net": -2.4
-    },
-    {
       "label": "On, w/o Bridges",
       "sub": "2026–27 · PHX",
       "minutes": 354,
       "poss": 726,
       "net": -4.7
+    },
+    {
+      "label": "On, w/o Brooks",
+      "sub": "2026–27 · PHX",
+      "minutes": 294,
+      "poss": 614,
+      "net": -2.4
     },
     {
       "label": "On, w/o Gillespie",
@@ -40,11 +40,11 @@
       "net": -12.9
     },
     {
-      "label": "Neither Booker nor Brooks",
+      "label": "Neither Booker nor Bridges",
       "sub": "2026–27 · PHX",
-      "minutes": 220,
-      "poss": 441,
-      "net": 11.8
+      "minutes": 160,
+      "poss": 312,
+      "net": 17.3
     }
   ]
 }
