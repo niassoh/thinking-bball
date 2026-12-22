@@ -1,7 +1,7 @@
 {
   "team": "MEM",
   "season": "2026-27",
-  "generatedAt": "2026-12-20T13:05:01.397Z",
+  "generatedAt": "2026-12-22T13:04:31.251Z",
   "rows": [
     {
       "pos": "PG",
@@ -68,7 +68,7 @@
           "name": "Jaylen Wells",
           "slug": "jaylen-wells",
           "espnId": "5112087",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Jerami Grant",
@@ -94,6 +94,12 @@
       "pos": "PF",
       "players": [
         {
+          "name": "Cameron Boozer",
+          "slug": "cameron-boozer",
+          "espnId": "5041935",
+          "status": null
+        },
+        {
           "name": "Kris Murray",
           "slug": "kris-murray",
           "espnId": "4594326",
@@ -109,12 +115,6 @@
           "name": "Jerami Grant",
           "slug": "jerami-grant",
           "espnId": "2991070",
-          "status": null
-        },
-        {
-          "name": "Olivier-Maxence Prosper",
-          "slug": "olivier-maxence-prosper",
-          "espnId": "4595400",
           "status": null
         }
       ]
@@ -135,16 +135,16 @@
           "status": null
         },
         {
-          "name": "Lawson Lovering",
-          "slug": "lawson-lovering",
-          "espnId": "4596528",
-          "status": "DTD"
-        },
-        {
           "name": "Quinten Post",
           "slug": "quinten-post",
           "espnId": "4593016",
           "status": "OUT"
+        },
+        {
+          "name": "Taylor Hendricks",
+          "slug": "taylor-hendricks",
+          "espnId": "4684806",
+          "status": null
         }
       ]
     }

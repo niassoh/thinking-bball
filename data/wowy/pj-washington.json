@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "DAL",
   "gp": 22,
-  "generatedAt": "2026-12-18T16:37:47.202Z",
+  "generatedAt": "2026-12-22T16:54:11.753Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -14,9 +14,9 @@
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DAL",
-      "minutes": 578,
-      "poss": 1175,
-      "net": 3.1
+      "minutes": 626,
+      "poss": 1275,
+      "net": 4.5
     },
     {
       "label": "On, w/o Flagg",
@@ -26,13 +26,6 @@
       "net": -8
     },
     {
-      "label": "On, w/o Gafford",
-      "sub": "2026–27 · DAL",
-      "minutes": 295,
-      "poss": 614,
-      "net": -3.6
-    },
-    {
       "label": "On, w/o Risacher",
       "sub": "2026–27 · DAL",
       "minutes": 422,
@@ -40,11 +33,18 @@
       "net": 4.4
     },
     {
+      "label": "On, w/o Gafford",
+      "sub": "2026–27 · DAL",
+      "minutes": 295,
+      "poss": 614,
+      "net": -3.6
+    },
+    {
       "label": "Neither Washington nor Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 190,
-      "poss": 383,
-      "net": -6.3
+      "minutes": 204,
+      "poss": 410,
+      "net": -8.3
     }
   ]
 }

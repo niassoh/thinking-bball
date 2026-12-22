@@ -48,12 +48,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "dereck-lively-ii",
-    "status": "OUT",
-    "team": "Dallas Mavericks",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "sergio-de-larrea",
     "status": "OUT",
     "team": "Dallas Mavericks",
@@ -61,6 +55,18 @@
   },
   {
     "slug": "tarik-biberovic",
+    "status": "OUT",
+    "team": "Dallas Mavericks",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "dereck-lively-ii",
+    "status": "OUT",
+    "team": "Dallas Mavericks",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "pj-washington",
     "status": "OUT",
     "team": "Dallas Mavericks",
     "reason": "injured but not on a depth chart"
@@ -90,6 +96,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "tyrese-haliburton",
+    "status": "OUT",
+    "team": "Indiana Pacers",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "quenton-jackson",
     "status": "OUT",
     "team": "Indiana Pacers",
@@ -108,14 +120,14 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "cameron-boozer",
+    "slug": "karim-lopez",
     "status": "OUT",
     "team": "Memphis Grizzlies",
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "karim-lopez",
-    "status": "OUT",
+    "slug": "lawson-lovering",
+    "status": "DTD",
     "team": "Memphis Grizzlies",
     "reason": "injured but not on a depth chart"
   },
@@ -162,12 +174,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "aj-johnson",
-    "status": "DTD",
-    "team": "New Orleans Pelicans",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "ajay-mitchell",
     "status": "OUT",
     "team": "Oklahoma City Thunder",
@@ -198,6 +204,18 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "paolo-banchero",
+    "status": "OUT",
+    "team": "Orlando Magic",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "goga-bitadze",
+    "status": "OUT",
+    "team": "Orlando Magic",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "noah-penda",
     "status": "OUT",
     "team": "Orlando Magic",
@@ -210,20 +228,8 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "paolo-banchero",
-    "status": "OUT",
-    "team": "Orlando Magic",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "izaiyah-nelson",
-    "status": "OUT",
-    "team": "Orlando Magic",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "rayan-rupert",
-    "status": "DTD",
+    "status": "OUT",
     "team": "Philadelphia 76ers",
     "reason": "injured but not on a depth chart"
   },
@@ -273,6 +279,12 @@
     "slug": "keldon-johnson",
     "status": "OUT",
     "team": "San Antonio Spurs",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "scottie-barnes",
+    "status": "OUT",
+    "team": "Toronto Raptors",
     "reason": "injured but not on a depth chart"
   },
   {

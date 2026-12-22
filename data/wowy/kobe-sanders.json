@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "LAC",
-  "gp": 26,
-  "generatedAt": "2026-12-21T16:59:50.982Z",
+  "gp": 27,
+  "generatedAt": "2026-12-22T16:44:32.159Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAC",
-      "minutes": 470,
-      "poss": 972,
-      "net": -4.6
+      "minutes": 518,
+      "poss": 1075,
+      "net": -6.9
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAC",
-      "minutes": 788,
-      "poss": 1609,
-      "net": -8.1
+      "minutes": 836,
+      "poss": 1708,
+      "net": -8.7
     },
     {
       "label": "On, w/o Garland",
       "sub": "2026–27 · LAC",
-      "minutes": 275,
-      "poss": 569,
-      "net": -4.6
+      "minutes": 297,
+      "poss": 617,
+      "net": -8.4
+    },
+    {
+      "label": "On, w/o Gordon",
+      "sub": "2026–27 · LAC",
+      "minutes": 505,
+      "poss": 1049,
+      "net": -5.4
     },
     {
       "label": "On, w/o Lopez",
       "sub": "2026–27 · LAC",
-      "minutes": 259,
-      "poss": 531,
-      "net": -15.1
-    },
-    {
-      "label": "On, w/o Wagler",
-      "sub": "2026–27 · LAC",
-      "minutes": 139,
-      "poss": 290,
-      "net": -9
+      "minutes": 274,
+      "poss": 566,
+      "net": -16.1
     },
     {
       "label": "Neither Sanders nor Garland",
       "sub": "2026–27 · LAC",
-      "minutes": 150,
-      "poss": 311,
-      "net": 5.8
+      "minutes": 187,
+      "poss": 389,
+      "net": 1.3
     }
   ]
 }
