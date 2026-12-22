@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "PHX",
-  "gp": 26,
-  "generatedAt": "2026-12-17T16:50:44.786Z",
+  "gp": 29,
+  "generatedAt": "2026-12-22T16:50:19.650Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · PHX",
-      "minutes": 409,
-      "poss": 827,
-      "net": 4.8
+      "minutes": 471,
+      "poss": 951,
+      "net": 3.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · PHX",
-      "minutes": 844,
-      "poss": 1711,
-      "net": -4.6
+      "minutes": 926,
+      "poss": 1881,
+      "net": -2.8
     },
     {
       "label": "On, w/o Booker",
       "sub": "2026–27 · PHX",
-      "minutes": 182,
-      "poss": 362,
-      "net": 12.2
-    },
-    {
-      "label": "On, w/o Brooks",
-      "sub": "2026–27 · PHX",
-      "minutes": 297,
-      "poss": 602,
-      "net": 0.7
+      "minutes": 183,
+      "poss": 365,
+      "net": 13.7
     },
     {
       "label": "On, w/o Bridges",
       "sub": "2026–27 · PHX",
-      "minutes": 293,
-      "poss": 595,
-      "net": 5
+      "minutes": 315,
+      "poss": 643,
+      "net": 5.3
+    },
+    {
+      "label": "On, w/o Brooks",
+      "sub": "2026–27 · PHX",
+      "minutes": 357,
+      "poss": 720,
+      "net": -0.1
     },
     {
       "label": "Neither Dunn nor Booker",
       "sub": "2026–27 · PHX",
-      "minutes": 160,
-      "poss": 315,
-      "net": 14.9
+      "minutes": 190,
+      "poss": 378,
+      "net": 10.3
     }
   ]
 }

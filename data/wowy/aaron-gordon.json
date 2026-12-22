@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
-  "team": "DEN",
-  "gp": 23,
-  "generatedAt": "2026-12-18T16:33:56.078Z",
+  "team": "LAC",
+  "gp": 24,
+  "generatedAt": "2026-12-22T16:52:53.609Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2026–27 · DEN",
-      "minutes": 649,
-      "poss": 1346,
-      "net": 4.6
+      "sub": "2026–27 · LAC",
+      "minutes": 23,
+      "poss": 48,
+      "net": -58.9
     },
     {
       "label": "Team, he’s off",
-      "sub": "2026–27 · DEN",
-      "minutes": 561,
-      "poss": 1142,
-      "net": -6.9
+      "sub": "2026–27 · LAC",
+      "minutes": 1331,
+      "poss": 2736,
+      "net": -7.1
     },
     {
-      "label": "On, w/o Jokić",
-      "sub": "2026–27 · DEN",
-      "minutes": 93,
-      "poss": 180,
-      "net": -1.7
+      "label": "On, w/o Garland",
+      "sub": "2026–27 · LAC",
+      "minutes": 23,
+      "poss": 48,
+      "net": -58.9
     },
     {
-      "label": "On, w/o Murray",
-      "sub": "2026–27 · DEN",
-      "minutes": 57,
-      "poss": 118,
-      "net": -33.1
+      "label": "On, w/o Lopez",
+      "sub": "2026–27 · LAC",
+      "minutes": 4,
+      "poss": 8,
+      "net": -160
     },
     {
-      "label": "On, w/o Braun",
-      "sub": "2026–27 · DEN",
-      "minutes": 72,
-      "poss": 146,
-      "net": -19.9
+      "label": "On, w/o Wagler",
+      "sub": "2026–27 · LAC",
+      "minutes": 1,
+      "poss": 2,
+      "net": -200
     },
     {
-      "label": "Neither Gordon nor Jokić",
-      "sub": "2026–27 · DEN",
-      "minutes": 208,
-      "poss": 409,
-      "net": -17.6
+      "label": "Neither Gordon nor Garland",
+      "sub": "2026–27 · LAC",
+      "minutes": 460,
+      "poss": 959,
+      "net": -2
     }
   ]
 }

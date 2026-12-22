@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "ORL",
-  "gp": 23,
-  "generatedAt": "2026-12-17T16:50:25.164Z",
+  "gp": 26,
+  "generatedAt": "2026-12-22T16:49:47.545Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · ORL",
-      "minutes": 682,
-      "poss": 1361,
-      "net": 1
+      "minutes": 782,
+      "poss": 1562,
+      "net": 1.2
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · ORL",
-      "minutes": 523,
-      "poss": 1049,
-      "net": -1.7
+      "minutes": 567,
+      "poss": 1136,
+      "net": 0.5
     },
     {
       "label": "On, w/o Bane",
       "sub": "2026–27 · ORL",
-      "minutes": 258,
-      "poss": 523,
-      "net": -6.1
-    },
-    {
-      "label": "On, w/o Wagner",
-      "sub": "2026–27 · ORL",
-      "minutes": 278,
-      "poss": 548,
-      "net": -5.8
+      "minutes": 294,
+      "poss": 592,
+      "net": -5.6
     },
     {
       "label": "On, w/o Carter Jr.",
       "sub": "2026–27 · ORL",
-      "minutes": 271,
-      "poss": 537,
-      "net": -3.2
+      "minutes": 327,
+      "poss": 647,
+      "net": -2.9
+    },
+    {
+      "label": "On, w/o Wagner",
+      "sub": "2026–27 · ORL",
+      "minutes": 378,
+      "poss": 749,
+      "net": -3.6
     },
     {
       "label": "Neither da Silva nor Bane",
       "sub": "2026–27 · ORL",
-      "minutes": 128,
-      "poss": 262,
-      "net": 1.1
+      "minutes": 137,
+      "poss": 278,
+      "net": 2.2
     }
   ]
 }

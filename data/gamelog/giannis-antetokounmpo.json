@@ -1,13 +1,49 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-18T16:33:59.303Z",
+  "generatedAt": "2026-12-22T16:52:55.077Z",
   "recent": {
-    "start": "2026-11-18",
-    "end": "2026-12-17",
-    "games": 10,
-    "seasonGames": 24
+    "start": "2026-11-22",
+    "end": "2026-12-21",
+    "games": 12,
+    "seasonGames": 27
   },
   "games": [
+    {
+      "date": "2026-12-21",
+      "gameId": "0022600414",
+      "opp": "CHI",
+      "home": true,
+      "result": "W",
+      "pts": 24,
+      "reb": 9,
+      "ast": 4,
+      "ts": 52.2,
+      "oppRank": 22
+    },
+    {
+      "date": "2026-12-20",
+      "gameId": "0022600404",
+      "opp": "SAC",
+      "home": true,
+      "result": "W",
+      "pts": 33,
+      "reb": 10,
+      "ast": 6,
+      "ts": 71.7,
+      "oppRank": 30
+    },
+    {
+      "date": "2026-12-18",
+      "gameId": "0022600385",
+      "opp": "LAC",
+      "home": true,
+      "result": "W",
+      "pts": 30,
+      "reb": 14,
+      "ast": 6,
+      "ts": 65.2,
+      "oppRank": 28
+    },
     {
       "date": "2026-12-16",
       "gameId": "0022600376",
@@ -18,7 +54,7 @@
       "reb": 20,
       "ast": 3,
       "ts": 46.2,
-      "oppRank": 5
+      "oppRank": 6
     },
     {
       "date": "2026-12-14",
@@ -31,42 +67,6 @@
       "ast": 10,
       "ts": 63.6,
       "oppRank": 22
-    },
-    {
-      "date": "2026-12-12",
-      "gameId": "0022600345",
-      "opp": "NYK",
-      "home": true,
-      "result": "W",
-      "pts": 23,
-      "reb": 16,
-      "ast": 7,
-      "ts": 54.8,
-      "oppRank": 8
-    },
-    {
-      "date": "2026-12-10",
-      "gameId": "0022601220",
-      "opp": "CLE",
-      "home": true,
-      "result": "W",
-      "pts": 21,
-      "reb": 4,
-      "ast": 7,
-      "ts": 61.8,
-      "oppRank": 21
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "0022600337",
-      "opp": "WAS",
-      "home": true,
-      "result": "W",
-      "pts": 29,
-      "reb": 13,
-      "ast": 3,
-      "ts": 65.9,
-      "oppRank": 28
     }
   ]
 }
