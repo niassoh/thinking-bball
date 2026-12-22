@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "GSW",
   "gp": 25,
-  "generatedAt": "2026-12-22T16:41:42.625Z",
+  "generatedAt": "2026-12-22T19:31:11.890Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · GSW",
       "minutes": 452,
       "poss": 926,
-      "net": -5
+      "net": -3.3,
+      "ortg": 114.9,
+      "drtg": 118.2
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · GSW",
       "minutes": 897,
       "poss": 1832,
-      "net": 2.6
+      "net": 2.1,
+      "ortg": 115.1,
+      "drtg": 113
     },
     {
       "label": "On, w/o Lendeborg",
       "sub": "2026–27 · GSW",
       "minutes": 185,
       "poss": 388,
-      "net": 22.7
+      "net": 23.6,
+      "ortg": 126.9,
+      "drtg": 103.3
     },
     {
       "label": "On, w/o Podziemski",
       "sub": "2026–27 · GSW",
       "minutes": 231,
       "poss": 473,
-      "net": -3.6
+      "net": 1,
+      "ortg": 120.7,
+      "drtg": 119.7
     },
     {
       "label": "On, w/o Melton",
       "sub": "2026–27 · GSW",
       "minutes": 325,
       "poss": 663,
-      "net": 0
+      "net": 1.3,
+      "ortg": 119.3,
+      "drtg": 118
     },
     {
       "label": "Neither Richard nor Lendeborg",
       "sub": "2026–27 · GSW",
       "minutes": 270,
       "poss": 541,
-      "net": 7.8
+      "net": 8,
+      "ortg": 114.8,
+      "drtg": 106.8
     }
   ]
 }

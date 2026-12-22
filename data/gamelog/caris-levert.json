@@ -1,72 +1,72 @@
 {
-  "season": "2025-26",
-  "generatedAt": "2026-10-02T04:07:17.744Z",
+  "season": "2026-27",
+  "generatedAt": "2026-12-22T19:45:51.461Z",
   "recent": {
-    "start": "2026-03-14",
-    "end": "2026-04-12",
-    "games": 14,
-    "seasonGames": 60
+    "start": "2026-11-22",
+    "end": "2026-12-21",
+    "games": 8,
+    "seasonGames": 11
   },
   "games": [
     {
-      "date": "2026-04-12",
-      "gameId": "0022501188",
-      "opp": "IND",
+      "date": "2026-12-16",
+      "gameId": "0022600379",
+      "opp": "HOU",
       "home": false,
-      "result": "W",
-      "pts": 6,
+      "result": "L",
+      "pts": 5,
+      "reb": 3,
+      "ast": 1,
+      "ts": 31.3,
+      "oppRank": 2
+    },
+    {
+      "date": "2026-12-14",
+      "gameId": "0022600360",
+      "opp": "DAL",
+      "home": false,
+      "result": "L",
+      "pts": 3,
+      "reb": 3,
+      "ast": 2,
+      "ts": 37.5,
+      "oppRank": 11
+    },
+    {
+      "date": "2026-12-12",
+      "gameId": "0022600341",
+      "opp": "MEM",
+      "home": false,
+      "result": "L",
+      "pts": 0,
+      "reb": 0,
+      "ast": 1,
+      "ts": null,
+      "oppRank": 6
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "0022601206",
+      "opp": "UTA",
+      "home": false,
+      "result": "L",
+      "pts": 0,
       "reb": 0,
       "ast": 0,
-      "ts": 60,
+      "ts": null,
       "oppRank": 26
     },
     {
-      "date": "2026-04-10",
-      "gameId": "0022501171",
-      "opp": "CHA",
-      "home": false,
+      "date": "2026-11-30",
+      "gameId": "0022600317",
+      "opp": "SAS",
+      "home": true,
       "result": "W",
       "pts": 6,
-      "reb": 2,
-      "ast": 3,
-      "ts": 37.5,
-      "oppRank": 8
-    },
-    {
-      "date": "2026-04-08",
-      "gameId": "0022501160",
-      "opp": "MIL",
-      "home": true,
-      "result": "W",
-      "pts": 7,
-      "reb": 3,
-      "ast": 4,
-      "ts": 70,
-      "oppRank": 25
-    },
-    {
-      "date": "2026-04-04",
-      "gameId": "0022501131",
-      "opp": "PHI",
-      "home": false,
-      "result": "W",
-      "pts": 7,
-      "reb": 2,
-      "ast": 3,
-      "ts": 58.3,
-      "oppRank": 18
-    },
-    {
-      "date": "2026-04-02",
-      "gameId": "0022501115",
-      "opp": "MIN",
-      "home": true,
-      "result": "W",
-      "pts": 7,
-      "reb": 2,
-      "ast": 0,
-      "ts": 43.8,
-      "oppRank": 10
+      "reb": 1,
+      "ast": 1,
+      "ts": 100,
+      "oppRank": 1
     }
   ]
 }

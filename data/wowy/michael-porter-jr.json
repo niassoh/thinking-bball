@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "NOP",
   "gp": 28,
-  "generatedAt": "2026-12-22T16:50:30.333Z",
+  "generatedAt": "2026-12-22T19:28:56.534Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · NOP",
       "minutes": 190,
       "poss": 400,
-      "net": -6
+      "net": -6.9,
+      "ortg": 112,
+      "drtg": 118.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · NOP",
       "minutes": 1323,
       "poss": 2749,
-      "net": -6.1
+      "net": -6,
+      "ortg": 110.9,
+      "drtg": 117
     },
     {
       "label": "On, w/o Fears",
       "sub": "2026–27 · NOP",
       "minutes": 42,
       "poss": 90,
-      "net": -11.2
+      "net": -7.8,
+      "ortg": 96.6,
+      "drtg": 104.4
     },
     {
       "label": "On, w/o Williamson",
       "sub": "2026–27 · NOP",
       "minutes": 28,
       "poss": 61,
-      "net": -21.5
+      "net": -23.3,
+      "ortg": 96.7,
+      "drtg": 120
     },
     {
       "label": "On, w/o Bey",
       "sub": "2026–27 · NOP",
       "minutes": 154,
       "poss": 317,
-      "net": -11.7
+      "net": -10.9,
+      "ortg": 113.3,
+      "drtg": 124.2
     },
     {
       "label": "Neither Porter Jr. nor Fears",
       "sub": "2026–27 · NOP",
       "minutes": 513,
       "poss": 1057,
-      "net": -4.1
+      "net": -1.7,
+      "ortg": 110.8,
+      "drtg": 112.5
     }
   ]
 }

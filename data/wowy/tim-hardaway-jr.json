@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "MIA",
-  "gp": 11,
-  "generatedAt": "2026-11-23T14:05:26.035Z",
+  "gp": 15,
+  "generatedAt": "2026-12-22T19:34:40.465Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MIA",
-      "minutes": 167,
-      "poss": 349,
-      "net": -5.7
+      "minutes": 215,
+      "poss": 448,
+      "net": -2.9,
+      "ortg": 113.5,
+      "drtg": 116.4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIA",
-      "minutes": 606,
-      "poss": 1284,
-      "net": 3.1
+      "minutes": 1182,
+      "poss": 2484,
+      "net": 4,
+      "ortg": 118.3,
+      "drtg": 114.3
     },
     {
       "label": "On, w/o Mitchell",
       "sub": "2026–27 · MIA",
-      "minutes": 87,
-      "poss": 188,
-      "net": -13.3
+      "minutes": 122,
+      "poss": 260,
+      "net": -5.2,
+      "ortg": 104.7,
+      "drtg": 109.9
     },
     {
       "label": "On, w/o Adebayo",
       "sub": "2026–27 · MIA",
-      "minutes": 103,
-      "poss": 221,
-      "net": -13.1
+      "minutes": 117,
+      "poss": 252,
+      "net": -9.8,
+      "ortg": 107.6,
+      "drtg": 117.4
     },
     {
       "label": "On, w/o Antetokounmpo",
       "sub": "2026–27 · MIA",
-      "minutes": 50,
-      "poss": 103,
-      "net": 6.8
+      "minutes": 84,
+      "poss": 171,
+      "net": 5.7,
+      "ortg": 118.5,
+      "drtg": 112.7
     },
     {
       "label": "Neither Hardaway Jr. nor Mitchell",
       "sub": "2026–27 · MIA",
-      "minutes": 118,
-      "poss": 250,
-      "net": 3.6
+      "minutes": 289,
+      "poss": 620,
+      "net": 4.1,
+      "ortg": 116.2,
+      "drtg": 112.1
     }
   ]
 }

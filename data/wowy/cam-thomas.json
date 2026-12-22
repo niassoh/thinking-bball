@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
-  "team": "MIL",
-  "gp": 42,
-  "generatedAt": "2026-10-02T03:33:29.084Z",
+  "season": "2026-27",
+  "team": "UTA",
+  "gp": 9,
+  "generatedAt": "2026-12-22T19:48:18.511Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · MIL",
-      "minutes": 299,
-      "poss": 591,
-      "net": -13.536379018612521
+      "sub": "2026–27 · UTA",
+      "minutes": 140,
+      "poss": 298,
+      "net": -2.5,
+      "ortg": 116.6,
+      "drtg": 119.1
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · MIL",
-      "minutes": 3652,
-      "poss": 7444,
-      "net": -5.76303062869425
+      "sub": "2026–27 · UTA",
+      "minutes": 1310,
+      "poss": 2729,
+      "net": -6.9,
+      "ortg": 109.2,
+      "drtg": 116.1
     },
     {
-      "label": "On, w/o Rollins",
-      "sub": "2025–26 · MIL",
-      "minutes": 173,
-      "poss": 339.5,
-      "net": -9.425625920471282
+      "label": "On, w/o George",
+      "sub": "2026–27 · UTA",
+      "minutes": 87,
+      "poss": 186,
+      "net": 6.4,
+      "ortg": 115.6,
+      "drtg": 109.2
     },
     {
-      "label": "On, w/o Green",
-      "sub": "2025–26 · MIL",
-      "minutes": 212,
-      "poss": 424.5,
-      "net": -17.6678445229682
+      "label": "On, w/o Bailey",
+      "sub": "2026–27 · UTA",
+      "minutes": 81,
+      "poss": 176,
+      "net": -14.1,
+      "ortg": 100.6,
+      "drtg": 114.7
     },
     {
-      "label": "On, w/o Turner",
-      "sub": "2025–26 · MIL",
-      "minutes": 240,
-      "poss": 476.5,
-      "net": -14.060860440713535
+      "label": "On, w/o Peterson",
+      "sub": "2026–27 · UTA",
+      "minutes": 96,
+      "poss": 206,
+      "net": -12.5,
+      "ortg": 115.3,
+      "drtg": 127.8
     },
     {
-      "label": "Neither Thomas nor Rollins",
-      "sub": "2025–26 · MIL",
-      "minutes": 1403,
-      "poss": 2851,
-      "net": -10.592774465099964
+      "label": "Neither Thomas nor George",
+      "sub": "2026–27 · UTA",
+      "minutes": 381,
+      "poss": 801,
+      "net": -6.1,
+      "ortg": 107.4,
+      "drtg": 113.5
     }
   ]
 }

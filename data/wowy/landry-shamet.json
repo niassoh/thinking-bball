@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "NYK",
   "gp": 27,
-  "generatedAt": "2026-12-22T16:43:07.540Z",
+  "generatedAt": "2026-12-22T19:31:49.183Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · NYK",
       "minutes": 767,
       "poss": 1537,
-      "net": 9.5
+      "net": 9.5,
+      "ortg": 117.8,
+      "drtg": 108.3
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · NYK",
       "minutes": 630,
       "poss": 1230,
-      "net": -6.1
+      "net": -6.3,
+      "ortg": 109.8,
+      "drtg": 116.1
     },
     {
       "label": "On, w/o Brunson",
       "sub": "2026–27 · NYK",
       "minutes": 190,
       "poss": 380,
-      "net": 7.1
+      "net": 11.7,
+      "ortg": 120.7,
+      "drtg": 109
     },
     {
       "label": "On, w/o Towns",
       "sub": "2026–27 · NYK",
       "minutes": 323,
       "poss": 650,
-      "net": -0.2
+      "net": 0.2,
+      "ortg": 106.6,
+      "drtg": 106.5
     },
     {
       "label": "On, w/o Bridges",
       "sub": "2026–27 · NYK",
       "minutes": 407,
       "poss": 793,
-      "net": 12.1
+      "net": 10.7,
+      "ortg": 119.8,
+      "drtg": 109.1
     },
     {
       "label": "Neither Shamet nor Brunson",
       "sub": "2026–27 · NYK",
       "minutes": 219,
       "poss": 425,
-      "net": 0.2
+      "net": 0,
+      "ortg": 110.6,
+      "drtg": 110.6
     }
   ]
 }

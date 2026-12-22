@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "CHA",
   "gp": 25,
-  "generatedAt": "2026-12-22T16:51:47.097Z",
+  "generatedAt": "2026-12-22T19:42:31.667Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · CHA",
       "minutes": 741,
       "poss": 1428,
-      "net": -8.7
+      "net": -7.8,
+      "ortg": 106,
+      "drtg": 113.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · CHA",
       "minutes": 613,
       "poss": 1217,
-      "net": -0.2
+      "net": -1.3,
+      "ortg": 114.7,
+      "drtg": 116
     },
     {
       "label": "On, w/o Reid",
       "sub": "2026–27 · CHA",
       "minutes": 181,
       "poss": 344,
-      "net": -10.5
+      "net": -7.8,
+      "ortg": 109.1,
+      "drtg": 117
     },
     {
       "label": "On, w/o Miller",
       "sub": "2026–27 · CHA",
       "minutes": 220,
       "poss": 429,
-      "net": -13.5
+      "net": -11.7,
+      "ortg": 103.5,
+      "drtg": 115.3
     },
     {
       "label": "On, w/o Allen",
       "sub": "2026–27 · CHA",
       "minutes": 379,
       "poss": 728,
-      "net": -6.9
+      "net": -4.7,
+      "ortg": 103.8,
+      "drtg": 108.4
     },
     {
       "label": "Neither Diabaté nor Reid",
       "sub": "2026–27 · CHA",
       "minutes": 243,
       "poss": 472,
-      "net": -5.3
+      "net": -4.8,
+      "ortg": 110,
+      "drtg": 114.8
     }
   ]
 }

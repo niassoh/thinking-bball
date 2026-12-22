@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "SAC",
-  "gp": 74,
-  "generatedAt": "2026-10-02T05:20:47.994Z",
+  "gp": 8,
+  "generatedAt": "2026-12-22T19:50:27.724Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · SAC",
-      "minutes": 1964,
-      "poss": 4081,
-      "net": -11.296250918892428
+      "sub": "2026–27 · SAC",
+      "minutes": 135,
+      "poss": 283,
+      "net": -17.7,
+      "ortg": 96.5,
+      "drtg": 114.1
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · SAC",
-      "minutes": 1987,
-      "poss": 4102.5,
-      "net": -8.75076173065204
+      "sub": "2026–27 · SAC",
+      "minutes": 1209,
+      "poss": 2501,
+      "net": -11.4,
+      "ortg": 108.6,
+      "drtg": 120
     },
     {
-      "label": "On, w/o DeRozan",
-      "sub": "2025–26 · SAC",
-      "minutes": 750,
-      "poss": 1551.5,
-      "net": -9.216886883660973
+      "label": "On, w/o Acuff Jr.",
+      "sub": "2026–27 · SAC",
+      "minutes": 74,
+      "poss": 153,
+      "net": -8.6,
+      "ortg": 100,
+      "drtg": 108.6
     },
     {
-      "label": "On, w/o Clifford",
-      "sub": "2025–26 · SAC",
-      "minutes": 1015,
-      "poss": 2099,
-      "net": -12.91090995712244
+      "label": "On, w/o Hunter",
+      "sub": "2026–27 · SAC",
+      "minutes": 76,
+      "poss": 157,
+      "net": -10.3,
+      "ortg": 101.3,
+      "drtg": 111.5
     },
     {
-      "label": "On, w/o Westbrook",
-      "sub": "2025–26 · SAC",
-      "minutes": 1003,
-      "poss": 2055,
-      "net": -11.046228710462287
+      "label": "On, w/o Sabonis",
+      "sub": "2026–27 · SAC",
+      "minutes": 135,
+      "poss": 283,
+      "net": -17.7,
+      "ortg": 96.5,
+      "drtg": 114.1
     },
     {
-      "label": "Neither Raynaud nor DeRozan",
-      "sub": "2025–26 · SAC",
-      "minutes": 796,
-      "poss": 1643,
-      "net": -5.4169202678028
+      "label": "Neither Raynaud nor Acuff Jr.",
+      "sub": "2026–27 · SAC",
+      "minutes": 249,
+      "poss": 501,
+      "net": -12.6,
+      "ortg": 103.9,
+      "drtg": 116.5
     }
   ]
 }

@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "IND",
   "gp": 26,
-  "generatedAt": "2026-12-22T16:52:24.899Z",
+  "generatedAt": "2026-12-22T19:37:06.185Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · IND",
       "minutes": 525,
       "poss": 1110,
-      "net": 0.2
+      "net": 0.1,
+      "ortg": 114.9,
+      "drtg": 114.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · IND",
       "minutes": 867,
       "poss": 1783,
-      "net": 0.1
+      "net": 0.6,
+      "ortg": 113.9,
+      "drtg": 113.4
     },
     {
       "label": "On, w/o Siakam",
       "sub": "2026–27 · IND",
       "minutes": 401,
       "poss": 847,
-      "net": -1.7
+      "net": -1.1,
+      "ortg": 113.4,
+      "drtg": 114.5
     },
     {
       "label": "On, w/o Nembhard",
       "sub": "2026–27 · IND",
       "minutes": 296,
       "poss": 633,
-      "net": -5.4
+      "net": -5,
+      "ortg": 108.4,
+      "drtg": 113.4
     },
     {
       "label": "On, w/o Nesmith",
       "sub": "2026–27 · IND",
       "minutes": 319,
       "poss": 683,
-      "net": 5.9
+      "net": 6.7,
+      "ortg": 117.8,
+      "drtg": 111.1
     },
     {
       "label": "Neither Toppin nor Siakam",
       "sub": "2026–27 · IND",
       "minutes": 104,
       "poss": 219,
-      "net": -2.3
+      "net": 1.5,
+      "ortg": 103.7,
+      "drtg": 102.2
     }
   ]
 }

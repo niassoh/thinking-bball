@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "LAL",
-  "gp": 65,
-  "generatedAt": "2026-10-02T04:48:31.348Z",
+  "gp": 21,
+  "generatedAt": "2026-12-22T19:50:16.190Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · LAL",
-      "minutes": 1128,
-      "poss": 2302,
-      "net": 0.26064291920069504
+      "sub": "2026–27 · LAL",
+      "minutes": 223,
+      "poss": 470,
+      "net": -1.5,
+      "ortg": 109.5,
+      "drtg": 110.9
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · LAL",
-      "minutes": 2813,
-      "poss": 5791,
-      "net": 2.3830081160421344
+      "sub": "2026–27 · LAL",
+      "minutes": 1174,
+      "poss": 2408,
+      "net": 7.3,
+      "ortg": 120.1,
+      "drtg": 112.9
+    },
+    {
+      "label": "On, w/o Kessler",
+      "sub": "2026–27 · LAL",
+      "minutes": 222,
+      "poss": 468,
+      "net": -1.3,
+      "ortg": 109.7,
+      "drtg": 111
     },
     {
       "label": "On, w/o Dončić",
-      "sub": "2025–26 · LAL",
-      "minutes": 724,
-      "poss": 1461,
-      "net": 1.9849418206707734
+      "sub": "2026–27 · LAL",
+      "minutes": 76,
+      "poss": 165,
+      "net": -13.3,
+      "ortg": 93.8,
+      "drtg": 107.1
     },
     {
-      "label": "On, w/o LaRavia",
-      "sub": "2025–26 · LAL",
-      "minutes": 577,
-      "poss": 1167.5,
-      "net": 6.081370449678801
+      "label": "On, w/o Reaves",
+      "sub": "2026–27 · LAL",
+      "minutes": 173,
+      "poss": 366,
+      "net": 0.7,
+      "ortg": 109.1,
+      "drtg": 108.4
     },
     {
-      "label": "On, w/o James",
-      "sub": "2025–26 · LAL",
-      "minutes": 676,
-      "poss": 1405,
-      "net": -5.05338078291815
-    },
-    {
-      "label": "Neither Vanderbilt nor Dončić",
-      "sub": "2025–26 · LAL",
-      "minutes": 928,
-      "poss": 1874.5,
-      "net": -3.841024273139504
+      "label": "Neither Vanderbilt nor Kessler",
+      "sub": "2026–27 · LAL",
+      "minutes": 277,
+      "poss": 607,
+      "net": -3.7,
+      "ortg": 113.8,
+      "drtg": 117.5
     }
   ]
 }

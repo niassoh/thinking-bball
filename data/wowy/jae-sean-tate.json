@@ -1,0 +1,62 @@
+{
+  "season": "2026-27",
+  "team": "HOU",
+  "gp": 16,
+  "generatedAt": "2026-12-22T19:27:03.879Z",
+  "rows": [
+    {
+      "label": "Team, he’s on",
+      "sub": "2026–27 · HOU",
+      "minutes": 59,
+      "poss": 121,
+      "net": -19.4,
+      "ortg": 100,
+      "drtg": 119.4
+    },
+    {
+      "label": "Team, he’s off",
+      "sub": "2026–27 · HOU",
+      "minutes": 1342,
+      "poss": 2699,
+      "net": 10.5,
+      "ortg": 122.6,
+      "drtg": 112.1
+    },
+    {
+      "label": "On, w/o Durant",
+      "sub": "2026–27 · HOU",
+      "minutes": 57,
+      "poss": 118,
+      "net": -19,
+      "ortg": 100,
+      "drtg": 119
+    },
+    {
+      "label": "On, w/o Smith Jr.",
+      "sub": "2026–27 · HOU",
+      "minutes": 55,
+      "poss": 111,
+      "net": -12.8,
+      "ortg": 107.4,
+      "drtg": 120.2
+    },
+    {
+      "label": "On, w/o Thompson",
+      "sub": "2026–27 · HOU",
+      "minutes": 52,
+      "poss": 107,
+      "net": -26.9,
+      "ortg": 97.2,
+      "drtg": 124.1
+    },
+    {
+      "label": "Neither Tate nor Durant",
+      "sub": "2026–27 · HOU",
+      "minutes": 371,
+      "poss": 732,
+      "net": 5.8,
+      "ortg": 119.8,
+      "drtg": 114
+    }
+  ]
+}

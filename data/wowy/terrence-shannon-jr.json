@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "MIN",
-  "gp": 22,
-  "generatedAt": "2026-12-17T16:57:18.899Z",
+  "gp": 23,
+  "generatedAt": "2026-12-22T19:40:31.170Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MIN",
-      "minutes": 545,
-      "poss": 1142,
-      "net": 2.1
+      "minutes": 570,
+      "poss": 1193,
+      "net": 3.5,
+      "ortg": 115.1,
+      "drtg": 111.6
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIN",
-      "minutes": 804,
-      "poss": 1663,
-      "net": 12.6
+      "minutes": 875,
+      "poss": 1808,
+      "net": 9.2,
+      "ortg": 116.3,
+      "drtg": 107.1
     },
     {
       "label": "On, w/o Dosunmu",
       "sub": "2026–27 · MIN",
-      "minutes": 226,
-      "poss": 470,
-      "net": 0.2
+      "minutes": 247,
+      "poss": 514,
+      "net": 3,
+      "ortg": 118.8,
+      "drtg": 115.7
     },
     {
       "label": "On, w/o McDaniels",
       "sub": "2026–27 · MIN",
-      "minutes": 258,
-      "poss": 536,
-      "net": 0.9
+      "minutes": 268,
+      "poss": 560,
+      "net": 1.6,
+      "ortg": 113.8,
+      "drtg": 112.1
     },
     {
       "label": "On, w/o Kuminga",
       "sub": "2026–27 · MIN",
-      "minutes": 278,
-      "poss": 598,
-      "net": 0.3
+      "minutes": 294,
+      "poss": 631,
+      "net": -0.3,
+      "ortg": 114.6,
+      "drtg": 115
     },
     {
       "label": "Neither Shannon Jr nor Dosunmu",
       "sub": "2026–27 · MIN",
-      "minutes": 195,
-      "poss": 401,
-      "net": 11.5
+      "minutes": 207,
+      "poss": 426,
+      "net": 10.7,
+      "ortg": 119.7,
+      "drtg": 109
     }
   ]
 }

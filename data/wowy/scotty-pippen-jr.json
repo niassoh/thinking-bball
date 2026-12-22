@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "MEM",
-  "gp": 5,
-  "generatedAt": "2026-11-05T15:18:21.477Z",
+  "gp": 12,
+  "generatedAt": "2026-12-22T19:29:51.409Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MEM",
-      "minutes": 80,
-      "poss": 167,
-      "net": 2.4
+      "minutes": 184,
+      "poss": 375,
+      "net": -3.7,
+      "ortg": 107.7,
+      "drtg": 111.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MEM",
-      "minutes": 309,
-      "poss": 647,
-      "net": 12.4
+      "minutes": 1309,
+      "poss": 2660,
+      "net": 7.2,
+      "ortg": 118.4,
+      "drtg": 111.2
     },
     {
-      "label": "On, w/o Boozer",
+      "label": "On, w/o Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 55,
-      "poss": 114,
-      "net": -3.5
+      "minutes": 160,
+      "poss": 323,
+      "net": -5,
+      "ortg": 108.7,
+      "drtg": 113.7
+    },
+    {
+      "label": "On, w/o Spencer",
+      "sub": "2026–27 · MEM",
+      "minutes": 96,
+      "poss": 193,
+      "net": -4.8,
+      "ortg": 108.8,
+      "drtg": 113.6
     },
     {
       "label": "On, w/o Wells",
       "sub": "2026–27 · MEM",
-      "minutes": 60,
-      "poss": 123,
-      "net": -4.1
+      "minutes": 133,
+      "poss": 270,
+      "net": -4.7,
+      "ortg": 106,
+      "drtg": 110.7
     },
     {
-      "label": "On, w/o Jerome",
+      "label": "Neither Pippen Jr. nor Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 40,
-      "poss": 86,
-      "net": -4.7
-    },
-    {
-      "label": "Neither Pippen Jr. nor Boozer",
-      "sub": "2026–27 · MEM",
-      "minutes": 77,
-      "poss": 165,
-      "net": 29.8
+      "minutes": 443,
+      "poss": 878,
+      "net": 4.7,
+      "ortg": 113.6,
+      "drtg": 108.9
     }
   ]
 }

@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "MIA",
   "gp": 28,
-  "generatedAt": "2026-12-22T16:44:09.132Z",
+  "generatedAt": "2026-12-22T19:36:14.545Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MIA",
       "minutes": 697,
       "poss": 1464,
-      "net": 8.7
+      "net": 8,
+      "ortg": 121.5,
+      "drtg": 113.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIA",
       "minutes": 700,
       "poss": 1468,
-      "net": -2.9
+      "net": -2.1,
+      "ortg": 113.6,
+      "drtg": 115.7
     },
     {
       "label": "On, w/o Mitchell",
       "sub": "2026–27 · MIA",
       "minutes": 147,
       "poss": 310,
-      "net": 13.6
+      "net": 14,
+      "ortg": 127.2,
+      "drtg": 113.2
     },
     {
       "label": "On, w/o Adebayo",
       "sub": "2026–27 · MIA",
       "minutes": 146,
       "poss": 302,
-      "net": 13.9
+      "net": 17.4,
+      "ortg": 126.3,
+      "drtg": 108.8
     },
     {
       "label": "On, w/o Antetokounmpo",
       "sub": "2026–27 · MIA",
       "minutes": 126,
       "poss": 271,
-      "net": -10.4
+      "net": -10.8,
+      "ortg": 112.9,
+      "drtg": 123.7
     },
     {
       "label": "Neither Thompson nor Mitchell",
       "sub": "2026–27 · MIA",
       "minutes": 264,
       "poss": 571,
-      "net": -7.2
+      "net": -5.5,
+      "ortg": 104.9,
+      "drtg": 110.4
     }
   ]
 }

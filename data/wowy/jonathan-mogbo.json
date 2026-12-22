@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "SAC",
-  "gp": 4,
-  "generatedAt": "2026-11-03T19:08:55.979Z",
+  "gp": 5,
+  "generatedAt": "2026-12-22T19:37:32.641Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · SAC",
-      "minutes": 69,
-      "poss": 148,
-      "net": -2
+      "minutes": 72,
+      "poss": 152,
+      "net": -7,
+      "ortg": 111.7,
+      "drtg": 118.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · SAC",
-      "minutes": 267,
-      "poss": 572,
-      "net": -16.8
+      "minutes": 1272,
+      "poss": 2632,
+      "net": -12.3,
+      "ortg": 107.1,
+      "drtg": 119.4
     },
     {
       "label": "On, w/o Acuff Jr.",
       "sub": "2026–27 · SAC",
       "minutes": 30,
       "poss": 68,
-      "net": -26.5
+      "net": -23.3,
+      "ortg": 95.5,
+      "drtg": 118.8
+    },
+    {
+      "label": "On, w/o Hunter",
+      "sub": "2026–27 · SAC",
+      "minutes": 42,
+      "poss": 90,
+      "net": -45.9,
+      "ortg": 91.2,
+      "drtg": 137.1
     },
     {
       "label": "On, w/o Sabonis",
       "sub": "2026–27 · SAC",
-      "minutes": 37,
-      "poss": 80,
-      "net": -36.2
-    },
-    {
-      "label": "On, w/o LaVine",
-      "sub": "2026–27 · SAC",
-      "minutes": 46,
-      "poss": 97,
-      "net": -1
+      "minutes": 39,
+      "poss": 85,
+      "net": -39.3,
+      "ortg": 101.2,
+      "drtg": 140.5
     },
     {
       "label": "Neither Mogbo nor Acuff Jr.",
       "sub": "2026–27 · SAC",
-      "minutes": 50,
-      "poss": 105,
-      "net": -19
+      "minutes": 293,
+      "poss": 586,
+      "net": -10.4,
+      "ortg": 103.8,
+      "drtg": 114.2
     }
   ]
 }

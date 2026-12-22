@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "NOP",
-  "gp": 42,
-  "generatedAt": "2026-10-02T03:31:18.644Z",
+  "gp": 17,
+  "generatedAt": "2026-12-22T19:32:20.901Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · NOP",
-      "minutes": 880,
-      "poss": 1862,
-      "net": -3.866809881847476
+      "sub": "2026–27 · NOP",
+      "minutes": 254,
+      "poss": 517,
+      "net": -1.7,
+      "ortg": 113.4,
+      "drtg": 115.1
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · NOP",
-      "minutes": 3081,
-      "poss": 6450.5,
-      "net": -4.604294240756531
-    },
-    {
-      "label": "On, w/o Murphy III",
-      "sub": "2025–26 · NOP",
-      "minutes": 558,
-      "poss": 1171,
-      "net": -4.526046114432109
-    },
-    {
-      "label": "On, w/o Bey",
-      "sub": "2025–26 · NOP",
-      "minutes": 490,
-      "poss": 1026.5,
-      "net": 2.143205065757428
+      "sub": "2026–27 · NOP",
+      "minutes": 1259,
+      "poss": 2632,
+      "net": -7,
+      "ortg": 110.6,
+      "drtg": 117.6
     },
     {
       "label": "On, w/o Fears",
-      "sub": "2025–26 · NOP",
-      "minutes": 366,
-      "poss": 767.5,
-      "net": -5.081433224755701
+      "sub": "2026–27 · NOP",
+      "minutes": 154,
+      "poss": 312,
+      "net": -6.2,
+      "ortg": 110.7,
+      "drtg": 116.9
     },
     {
-      "label": "Neither McGowens nor Murphy III",
-      "sub": "2025–26 · NOP",
-      "minutes": 1062,
-      "poss": 2245.5,
-      "net": -6.5464261857047426
+      "label": "On, w/o Williamson",
+      "sub": "2026–27 · NOP",
+      "minutes": 121,
+      "poss": 245,
+      "net": -11.4,
+      "ortg": 105.3,
+      "drtg": 116.7
+    },
+    {
+      "label": "On, w/o Bey",
+      "sub": "2026–27 · NOP",
+      "minutes": 118,
+      "poss": 242,
+      "net": 7.8,
+      "ortg": 117.8,
+      "drtg": 110
+    },
+    {
+      "label": "Neither McGowens nor Fears",
+      "sub": "2026–27 · NOP",
+      "minutes": 400,
+      "poss": 835,
+      "net": -0.7,
+      "ortg": 109.3,
+      "drtg": 110.1
     }
   ]
 }

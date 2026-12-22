@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "MEM",
-  "gp": 8,
-  "generatedAt": "2026-11-10T15:53:21.645Z",
+  "gp": 17,
+  "generatedAt": "2026-12-22T19:28:00.955Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MEM",
-      "minutes": 103,
-      "poss": 216,
-      "net": -6
+      "minutes": 166,
+      "poss": 345,
+      "net": -12,
+      "ortg": 99.7,
+      "drtg": 111.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MEM",
-      "minutes": 381,
-      "poss": 794,
-      "net": 10.3
+      "minutes": 1327,
+      "poss": 2690,
+      "net": 8.2,
+      "ortg": 119.4,
+      "drtg": 111.2
     },
     {
-      "label": "On, w/o Boozer",
+      "label": "On, w/o Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 72,
-      "poss": 148,
-      "net": -2.7
+      "minutes": 96,
+      "poss": 203,
+      "net": -15.6,
+      "ortg": 98.5,
+      "drtg": 114.1
+    },
+    {
+      "label": "On, w/o Spencer",
+      "sub": "2026–27 · MEM",
+      "minutes": 77,
+      "poss": 158,
+      "net": -21.2,
+      "ortg": 98.1,
+      "drtg": 119.4
     },
     {
       "label": "On, w/o Wells",
       "sub": "2026–27 · MEM",
-      "minutes": 68,
-      "poss": 142,
-      "net": 2.1
+      "minutes": 107,
+      "poss": 225,
+      "net": -8.2,
+      "ortg": 102.6,
+      "drtg": 110.8
     },
     {
-      "label": "On, w/o Jerome",
+      "label": "Neither Post nor Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 57,
-      "poss": 119,
-      "net": -5.1
-    },
-    {
-      "label": "Neither Post nor Boozer",
-      "sub": "2026–27 · MEM",
-      "minutes": 91,
-      "poss": 191,
-      "net": 24.6
+      "minutes": 506,
+      "poss": 997,
+      "net": 5.7,
+      "ortg": 115.1,
+      "drtg": 109.4
     }
   ]
 }

@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "DEN",
   "gp": 25,
-  "generatedAt": "2026-12-22T16:51:45.601Z",
+  "generatedAt": "2026-12-22T19:27:05.695Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · DEN",
       "minutes": 450,
       "poss": 933,
-      "net": -4
+      "net": -3.4,
+      "ortg": 112.7,
+      "drtg": 116
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DEN",
       "minutes": 856,
       "poss": 1760,
-      "net": 2.8
+      "net": 2.6,
+      "ortg": 117.6,
+      "drtg": 115
     },
     {
       "label": "On, w/o Jokić",
       "sub": "2026–27 · DEN",
       "minutes": 141,
       "poss": 283,
-      "net": -19.5
+      "net": -17.3,
+      "ortg": 111.4,
+      "drtg": 128.8
     },
     {
       "label": "On, w/o Murray",
       "sub": "2026–27 · DEN",
       "minutes": 199,
       "poss": 417,
-      "net": -12.5
+      "net": -13,
+      "ortg": 108.9,
+      "drtg": 121.9
     },
     {
       "label": "On, w/o Braun",
       "sub": "2026–27 · DEN",
       "minutes": 256,
       "poss": 522,
-      "net": -11.7
+      "net": -11.5,
+      "ortg": 110.2,
+      "drtg": 121.6
     },
     {
       "label": "Neither Brazile nor Jokić",
       "sub": "2026–27 · DEN",
       "minutes": 189,
       "poss": 372,
-      "net": -8.3
+      "net": -6.1,
+      "ortg": 114.1,
+      "drtg": 120.3
     }
   ]
 }

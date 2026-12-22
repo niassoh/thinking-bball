@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "WAS",
-  "gp": 22,
-  "generatedAt": "2026-12-15T14:28:02.457Z",
+  "gp": 23,
+  "generatedAt": "2026-12-22T19:36:31.964Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · WAS",
-      "minutes": 273,
-      "poss": 544,
-      "net": -14.4
+      "minutes": 292,
+      "poss": 583,
+      "net": -11.4,
+      "ortg": 107.8,
+      "drtg": 119.1
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · WAS",
-      "minutes": 985,
-      "poss": 2016,
-      "net": -5.1
+      "minutes": 1110,
+      "poss": 2274,
+      "net": -5.4,
+      "ortg": 111,
+      "drtg": 116.4
     },
     {
       "label": "On, w/o Young",
       "sub": "2026–27 · WAS",
-      "minutes": 62,
-      "poss": 123,
-      "net": -9.8
+      "minutes": 72,
+      "poss": 144,
+      "net": -0.7,
+      "ortg": 113.6,
+      "drtg": 114.3
     },
     {
       "label": "On, w/o George",
       "sub": "2026–27 · WAS",
-      "minutes": 126,
-      "poss": 254,
-      "net": -13.4
+      "minutes": 137,
+      "poss": 276,
+      "net": -11.6,
+      "ortg": 102.9,
+      "drtg": 114.5
     },
     {
       "label": "On, w/o Davis",
       "sub": "2026–27 · WAS",
-      "minutes": 208,
-      "poss": 415,
-      "net": -14.7
+      "minutes": 228,
+      "poss": 455,
+      "net": -12.1,
+      "ortg": 108.4,
+      "drtg": 120.4
     },
     {
       "label": "Neither Ayton nor Young",
       "sub": "2026–27 · WAS",
-      "minutes": 312,
-      "poss": 626,
-      "net": -15.2
+      "minutes": 339,
+      "poss": 681,
+      "net": -10,
+      "ortg": 109.1,
+      "drtg": 119.1
     }
   ]
 }

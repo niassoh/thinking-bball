@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "WAS",
-  "gp": 74,
-  "generatedAt": "2026-10-02T05:18:37.642Z",
+  "gp": 26,
+  "generatedAt": "2026-12-22T19:28:58.808Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · WAS",
-      "minutes": 1632,
-      "poss": 3449,
-      "net": -14.03305305885764
+      "sub": "2026–27 · WAS",
+      "minutes": 320,
+      "poss": 636,
+      "net": -11.1,
+      "ortg": 104.9,
+      "drtg": 115.9
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · WAS",
-      "minutes": 2319,
-      "poss": 4940.5,
-      "net": -10.100192288229938
+      "sub": "2026–27 · WAS",
+      "minutes": 1082,
+      "poss": 2221,
+      "net": -5.4,
+      "ortg": 111.9,
+      "drtg": 117.3
     },
     {
-      "label": "On, w/o Coulibaly",
-      "sub": "2025–26 · WAS",
-      "minutes": 1260,
-      "poss": 2642.5,
-      "net": -11.428571428571429
+      "label": "On, w/o Young",
+      "sub": "2026–27 · WAS",
+      "minutes": 167,
+      "poss": 329,
+      "net": -10.2,
+      "ortg": 106.3,
+      "drtg": 116.6
     },
     {
       "label": "On, w/o George",
-      "sub": "2025–26 · WAS",
-      "minutes": 1446,
-      "poss": 3063.5,
-      "net": -13.416027419618084
+      "sub": "2026–27 · WAS",
+      "minutes": 174,
+      "poss": 348,
+      "net": -9.8,
+      "ortg": 104,
+      "drtg": 113.8
     },
     {
-      "label": "On, w/o Champagnie",
-      "sub": "2025–26 · WAS",
-      "minutes": 995,
-      "poss": 2091.5,
-      "net": -15.15658618216591
+      "label": "On, w/o Davis",
+      "sub": "2026–27 · WAS",
+      "minutes": 176,
+      "poss": 349,
+      "net": -12.3,
+      "ortg": 101.4,
+      "drtg": 113.8
     },
     {
-      "label": "Neither Riley nor Coulibaly",
-      "sub": "2025–26 · WAS",
-      "minutes": 1224,
-      "poss": 2604,
-      "net": -10.253456221198157
+      "label": "Neither Riley nor Young",
+      "sub": "2026–27 · WAS",
+      "minutes": 245,
+      "poss": 496,
+      "net": -7,
+      "ortg": 112.3,
+      "drtg": 119.3
     }
   ]
 }

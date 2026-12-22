@@ -1,24 +1,72 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-10-22T10:23:52.785Z",
+  "generatedAt": "2026-12-22T19:37:34.155Z",
   "recent": {
-    "start": "2026-09-22",
-    "end": "2026-10-21",
-    "games": 1,
-    "seasonGames": 1
+    "start": "2026-11-22",
+    "end": "2026-12-21",
+    "games": 10,
+    "seasonGames": 18
   },
   "games": [
     {
-      "date": "2026-10-21",
-      "gameId": "0022600092",
-      "opp": "PHX",
-      "home": true,
-      "result": "W",
+      "date": "2026-12-21",
+      "gameId": "0022600413",
+      "opp": "BKN",
+      "home": false,
+      "result": "L",
       "pts": 4,
-      "reb": 3,
+      "reb": 2,
       "ast": 0,
-      "ts": 66.7,
-      "oppRank": 28
+      "ts": 100,
+      "oppRank": 23
+    },
+    {
+      "date": "2026-12-15",
+      "gameId": "0022600367",
+      "opp": "DEN",
+      "home": true,
+      "result": "L",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "ts": null,
+      "oppRank": 15
+    },
+    {
+      "date": "2026-12-12",
+      "gameId": "0022600348",
+      "opp": "ATL",
+      "home": true,
+      "result": "L",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "ts": 75,
+      "oppRank": 13
+    },
+    {
+      "date": "2026-12-10",
+      "gameId": "0022601228",
+      "opp": "DAL",
+      "home": false,
+      "result": "L",
+      "pts": 2,
+      "reb": 5,
+      "ast": 2,
+      "ts": 25,
+      "oppRank": 11
+    },
+    {
+      "date": "2026-12-05",
+      "gameId": "0022601204",
+      "opp": "MEM",
+      "home": true,
+      "result": "L",
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "ts": null,
+      "oppRank": 6
     }
   ]
 }

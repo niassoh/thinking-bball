@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "OKC",
   "gp": 25,
-  "generatedAt": "2026-12-22T16:41:53.657Z",
+  "generatedAt": "2026-12-22T19:45:09.808Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · OKC",
       "minutes": 723,
       "poss": 1458,
-      "net": 5.1
+      "net": 4.5,
+      "ortg": 118.5,
+      "drtg": 114
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · OKC",
       "minutes": 621,
       "poss": 1275,
-      "net": -0.2
+      "net": -0.1,
+      "ortg": 113,
+      "drtg": 113.1
     },
     {
       "label": "On, w/o Gilgeous-Alexander",
       "sub": "2026–27 · OKC",
       "minutes": 291,
       "poss": 574,
-      "net": 2.6
+      "net": 2.8,
+      "ortg": 113.1,
+      "drtg": 110.3
     },
     {
       "label": "On, w/o McCain",
       "sub": "2026–27 · OKC",
       "minutes": 238,
       "poss": 490,
-      "net": 6.7
+      "net": 9.3,
+      "ortg": 116.9,
+      "drtg": 107.7
     },
     {
       "label": "On, w/o Hartenstein",
       "sub": "2026–27 · OKC",
       "minutes": 283,
       "poss": 588,
-      "net": 8.8
+      "net": 8.5,
+      "ortg": 117.3,
+      "drtg": 108.9
     },
     {
       "label": "Neither Mitchell nor Gilgeous-Alexander",
       "sub": "2026–27 · OKC",
       "minutes": 126,
       "poss": 254,
-      "net": -8.7
+      "net": -6.7,
+      "ortg": 98,
+      "drtg": 104.7
     }
   ]
 }

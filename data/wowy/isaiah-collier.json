@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "UTA",
   "gp": 20,
-  "generatedAt": "2026-12-22T16:18:42.215Z",
+  "generatedAt": "2026-12-22T19:47:02.136Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · UTA",
       "minutes": 315,
       "poss": 664,
-      "net": -0.9
+      "net": -1.2,
+      "ortg": 108.3,
+      "drtg": 109.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · UTA",
       "minutes": 1135,
       "poss": 2362,
-      "net": -8.1
+      "net": -7.9,
+      "ortg": 110.4,
+      "drtg": 118.3
     },
     {
       "label": "On, w/o George",
       "sub": "2026–27 · UTA",
       "minutes": 220,
       "poss": 472,
-      "net": 0.4
+      "net": 0.7,
+      "ortg": 107.9,
+      "drtg": 107.2
     },
     {
       "label": "On, w/o Bailey",
       "sub": "2026–27 · UTA",
       "minutes": 163,
       "poss": 347,
-      "net": -8.7
+      "net": -10.8,
+      "ortg": 101.1,
+      "drtg": 112
     },
     {
       "label": "On, w/o Peterson",
       "sub": "2026–27 · UTA",
       "minutes": 250,
       "poss": 529,
-      "net": -1.1
+      "net": -1.1,
+      "ortg": 108.7,
+      "drtg": 109.8
     },
     {
       "label": "Neither Collier nor George",
       "sub": "2026–27 · UTA",
       "minutes": 248,
       "poss": 515,
-      "net": -7.8
+      "net": -7.8,
+      "ortg": 109.9,
+      "drtg": 117.7
     }
   ]
 }

@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "WAS",
-  "gp": 13,
-  "generatedAt": "2026-12-02T15:11:34.319Z",
+  "gp": 21,
+  "generatedAt": "2026-12-22T19:36:48.714Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · WAS",
-      "minutes": 191,
-      "poss": 380,
-      "net": -16.1
+      "minutes": 307,
+      "poss": 620,
+      "net": -8.7,
+      "ortg": 107.7,
+      "drtg": 116.4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · WAS",
-      "minutes": 779,
-      "poss": 1603,
-      "net": -4.4
+      "minutes": 1095,
+      "poss": 2237,
+      "net": -6.1,
+      "ortg": 111.1,
+      "drtg": 117.2
     },
     {
       "label": "On, w/o Young",
       "sub": "2026–27 · WAS",
-      "minutes": 71,
-      "poss": 137,
-      "net": -19
+      "minutes": 94,
+      "poss": 186,
+      "net": -22,
+      "ortg": 105.5,
+      "drtg": 127.5
     },
     {
       "label": "On, w/o George",
       "sub": "2026–27 · WAS",
-      "minutes": 103,
-      "poss": 211,
-      "net": -11.9
+      "minutes": 142,
+      "poss": 293,
+      "net": -11,
+      "ortg": 110.9,
+      "drtg": 121.9
     },
     {
       "label": "On, w/o Davis",
       "sub": "2026–27 · WAS",
-      "minutes": 88,
-      "poss": 174,
-      "net": -15.5
+      "minutes": 169,
+      "poss": 337,
+      "net": -1.4,
+      "ortg": 111.6,
+      "drtg": 113.1
     },
     {
       "label": "Neither Middleton nor Young",
       "sub": "2026–27 · WAS",
-      "minutes": 209,
-      "poss": 423,
-      "net": -3.8
+      "minutes": 318,
+      "poss": 639,
+      "net": -4.4,
+      "ortg": 111.1,
+      "drtg": 115.6
     }
   ]
 }

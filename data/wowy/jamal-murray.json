@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "DEN",
   "gp": 26,
-  "generatedAt": "2026-12-22T16:35:18.068Z",
+  "generatedAt": "2026-12-22T19:46:39.756Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · DEN",
       "minutes": 935,
       "poss": 1915,
-      "net": 6.4
+      "net": 6.5,
+      "ortg": 120.5,
+      "drtg": 114
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DEN",
       "minutes": 371,
       "poss": 777,
-      "net": -14
+      "net": -14,
+      "ortg": 104.5,
+      "drtg": 118.5
     },
     {
       "label": "On, w/o Jokić",
       "sub": "2026–27 · DEN",
       "minutes": 147,
       "poss": 281,
-      "net": -12.1
+      "net": -8.6,
+      "ortg": 118.8,
+      "drtg": 127.4
     },
     {
       "label": "On, w/o Braun",
       "sub": "2026–27 · DEN",
       "minutes": 153,
       "poss": 307,
-      "net": -8.8
+      "net": -8.8,
+      "ortg": 115,
+      "drtg": 123.8
     },
     {
       "label": "On, w/o Hachimura",
       "sub": "2026–27 · DEN",
       "minutes": 879,
       "poss": 1802,
-      "net": 5.6
+      "net": 5.8,
+      "ortg": 120.3,
+      "drtg": 114.5
     },
     {
       "label": "Neither Murray nor Jokić",
       "sub": "2026–27 · DEN",
       "minutes": 184,
       "poss": 373,
-      "net": -13.9
+      "net": -12.7,
+      "ortg": 108.6,
+      "drtg": 121.3
     }
   ]
 }

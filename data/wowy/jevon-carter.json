@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "ORL",
-  "gp": 15,
-  "generatedAt": "2026-12-03T13:23:32.124Z",
+  "gp": 22,
+  "generatedAt": "2026-12-22T19:37:46.609Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · ORL",
-      "minutes": 224,
-      "poss": 438,
-      "net": -5.3
+      "minutes": 301,
+      "poss": 586,
+      "net": 3.4,
+      "ortg": 113.2,
+      "drtg": 109.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · ORL",
-      "minutes": 741,
-      "poss": 1496,
-      "net": -1.4
-    },
-    {
-      "label": "On, w/o Wagner",
-      "sub": "2026–27 · ORL",
-      "minutes": 95,
-      "poss": 187,
-      "net": -29.4
+      "minutes": 1048,
+      "poss": 2112,
+      "net": 0.5,
+      "ortg": 113.8,
+      "drtg": 113.3
     },
     {
       "label": "On, w/o Bane",
       "sub": "2026–27 · ORL",
-      "minutes": 124,
-      "poss": 249,
-      "net": -6.8
+      "minutes": 185,
+      "poss": 367,
+      "net": 4.2,
+      "ortg": 113.2,
+      "drtg": 109
     },
     {
       "label": "On, w/o Carter Jr.",
       "sub": "2026–27 · ORL",
-      "minutes": 111,
-      "poss": 217,
-      "net": -8.3
+      "minutes": 165,
+      "poss": 319,
+      "net": 0.9,
+      "ortg": 112.2,
+      "drtg": 111.3
     },
     {
-      "label": "Neither Carter nor Wagner",
+      "label": "On, w/o Wagner",
       "sub": "2026–27 · ORL",
-      "minutes": 145,
-      "poss": 292,
-      "net": -8.6
+      "minutes": 168,
+      "poss": 327,
+      "net": -3.9,
+      "ortg": 109,
+      "drtg": 113
+    },
+    {
+      "label": "Neither Carter nor Bane",
+      "sub": "2026–27 · ORL",
+      "minutes": 246,
+      "poss": 503,
+      "net": -8,
+      "ortg": 108,
+      "drtg": 115.9
     }
   ]
 }

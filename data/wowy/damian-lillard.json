@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "POR",
   "gp": 18,
-  "generatedAt": "2026-12-22T16:28:20.759Z",
+  "generatedAt": "2026-12-22T19:45:28.382Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · POR",
       "minutes": 538,
       "poss": 1104,
-      "net": 13.4
+      "net": 10.4,
+      "ortg": 120.2,
+      "drtg": 109.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · POR",
       "minutes": 859,
       "poss": 1772,
-      "net": -4
+      "net": -2.7,
+      "ortg": 110,
+      "drtg": 112.7
     },
     {
       "label": "On, w/o Camara",
       "sub": "2026–27 · POR",
       "minutes": 124,
       "poss": 256,
-      "net": 22.3
+      "net": 19,
+      "ortg": 130.1,
+      "drtg": 111.1
     },
     {
       "label": "On, w/o Avdija",
       "sub": "2026–27 · POR",
       "minutes": 155,
       "poss": 321,
-      "net": 15.9
+      "net": 14.2,
+      "ortg": 117.6,
+      "drtg": 103.5
     },
     {
       "label": "On, w/o Clingan",
       "sub": "2026–27 · POR",
       "minutes": 177,
       "poss": 372,
-      "net": 11.3
+      "net": 5.4,
+      "ortg": 118.9,
+      "drtg": 113.5
     },
     {
       "label": "Neither Lillard nor Camara",
       "sub": "2026–27 · POR",
       "minutes": 349,
       "poss": 725,
-      "net": -9.2
+      "net": -8.5,
+      "ortg": 104.4,
+      "drtg": 112.9
     }
   ]
 }

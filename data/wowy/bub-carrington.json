@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "WAS",
   "gp": 23,
-  "generatedAt": "2026-12-22T16:28:27.768Z",
+  "generatedAt": "2026-12-22T19:39:29.935Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · WAS",
       "minutes": 343,
       "poss": 708,
-      "net": -8.8
+      "net": -9.4,
+      "ortg": 109.3,
+      "drtg": 118.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · WAS",
       "minutes": 1059,
       "poss": 2149,
-      "net": -5.7
+      "net": -5.7,
+      "ortg": 110.7,
+      "drtg": 116.4
     },
     {
       "label": "On, w/o Young",
       "sub": "2026–27 · WAS",
       "minutes": 181,
       "poss": 368,
-      "net": -8.4
+      "net": -7.8,
+      "ortg": 105.7,
+      "drtg": 113.6
     },
     {
       "label": "On, w/o George",
       "sub": "2026–27 · WAS",
       "minutes": 190,
       "poss": 399,
-      "net": -12.3
+      "net": -12.6,
+      "ortg": 103.3,
+      "drtg": 115.8
     },
     {
       "label": "On, w/o Davis",
       "sub": "2026–27 · WAS",
       "minutes": 196,
       "poss": 396,
-      "net": -14.4
+      "net": -14.1,
+      "ortg": 104.6,
+      "drtg": 118.7
     },
     {
       "label": "Neither Carrington nor Young",
       "sub": "2026–27 · WAS",
       "minutes": 230,
       "poss": 457,
-      "net": -15.1
+      "net": -8.7,
+      "ortg": 113.3,
+      "drtg": 122
     }
   ]
 }

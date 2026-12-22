@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "UTA",
   "gp": 26,
-  "generatedAt": "2026-12-22T16:55:16.353Z",
+  "generatedAt": "2026-12-22T19:39:57.100Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · UTA",
       "minutes": 604,
       "poss": 1254,
-      "net": -11.4
+      "net": -11.5,
+      "ortg": 105.7,
+      "drtg": 117.2
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · UTA",
       "minutes": 846,
       "poss": 1773,
-      "net": -3.1
+      "net": -2.9,
+      "ortg": 112.9,
+      "drtg": 115.8
     },
     {
       "label": "On, w/o George",
       "sub": "2026–27 · UTA",
       "minutes": 178,
       "poss": 370,
-      "net": -14.9
+      "net": -14.9,
+      "ortg": 106.5,
+      "drtg": 121.4
     },
     {
       "label": "On, w/o Bailey",
       "sub": "2026–27 · UTA",
       "minutes": 237,
       "poss": 484,
-      "net": -17
+      "net": -15.8,
+      "ortg": 102.3,
+      "drtg": 118.1
     },
     {
       "label": "On, w/o Peterson",
       "sub": "2026–27 · UTA",
       "minutes": 250,
       "poss": 509,
-      "net": -14.3
+      "net": -13,
+      "ortg": 107.5,
+      "drtg": 120.5
     },
     {
       "label": "Neither Hayes nor George",
       "sub": "2026–27 · UTA",
       "minutes": 290,
       "poss": 617,
-      "net": 2.8
+      "net": 2.9,
+      "ortg": 110.4,
+      "drtg": 107.5
     }
   ]
 }

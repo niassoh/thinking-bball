@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "IND",
   "gp": 26,
-  "generatedAt": "2026-12-22T16:53:15.262Z",
+  "generatedAt": "2026-12-22T19:30:50.155Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · IND",
       "minutes": 318,
       "poss": 665,
-      "net": 3.3
+      "net": 5.6,
+      "ortg": 114,
+      "drtg": 108.3
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · IND",
       "minutes": 1074,
       "poss": 2228,
-      "net": -0.9
+      "net": -1.2,
+      "ortg": 114.4,
+      "drtg": 115.6
     },
     {
       "label": "On, w/o Siakam",
       "sub": "2026–27 · IND",
       "minutes": 165,
       "poss": 349,
-      "net": 2.6
+      "net": 4.4,
+      "ortg": 110.7,
+      "drtg": 106.3
     },
     {
       "label": "On, w/o Nembhard",
       "sub": "2026–27 · IND",
       "minutes": 164,
       "poss": 345,
-      "net": -1.7
+      "net": 0.5,
+      "ortg": 108.5,
+      "drtg": 108
     },
     {
       "label": "On, w/o Nesmith",
       "sub": "2026–27 · IND",
       "minutes": 174,
       "poss": 366,
-      "net": 10.7
+      "net": 13.6,
+      "ortg": 116.1,
+      "drtg": 102.4
     },
     {
       "label": "Neither Nance Jr. nor Siakam",
       "sub": "2026–27 · IND",
       "minutes": 340,
       "poss": 717,
-      "net": -3.9
+      "net": -3,
+      "ortg": 111.8,
+      "drtg": 114.7
     }
   ]
 }

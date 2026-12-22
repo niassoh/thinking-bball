@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "DET",
   "gp": 22,
-  "generatedAt": "2026-12-22T16:52:21.496Z",
+  "generatedAt": "2026-12-22T19:39:11.947Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · DET",
       "minutes": 547,
       "poss": 1101,
-      "net": 11.1
+      "net": 11,
+      "ortg": 115.7,
+      "drtg": 104.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DET",
       "minutes": 807,
       "poss": 1622,
-      "net": -1
+      "net": -1,
+      "ortg": 113.2,
+      "drtg": 114.2
     },
     {
       "label": "On, w/o Jenkins",
       "sub": "2026–27 · DET",
       "minutes": 239,
       "poss": 478,
-      "net": -1.3
+      "net": 0.6,
+      "ortg": 108.2,
+      "drtg": 107.7
     },
     {
       "label": "On, w/o Thompson",
       "sub": "2026–27 · DET",
       "minutes": 272,
       "poss": 556,
-      "net": 19.1
+      "net": 16.3,
+      "ortg": 116.2,
+      "drtg": 99.8
     },
     {
-      "label": "On, w/o Huerter",
+      "label": "On, w/o Collins",
       "sub": "2026–27 · DET",
-      "minutes": 268,
-      "poss": 526,
-      "net": 1
+      "minutes": 428,
+      "poss": 863,
+      "net": 16.9,
+      "ortg": 118.4,
+      "drtg": 101.5
     },
     {
       "label": "Neither Reed nor Jenkins",
       "sub": "2026–27 · DET",
       "minutes": 230,
       "poss": 472,
-      "net": 3.8
+      "net": 3.8,
+      "ortg": 115.5,
+      "drtg": 111.7
     }
   ]
 }

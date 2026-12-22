@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "IND",
-  "gp": 6,
-  "generatedAt": "2026-11-05T15:31:42.883Z",
+  "gp": 10,
+  "generatedAt": "2026-12-22T19:30:13.554Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · IND",
-      "minutes": 82,
-      "poss": 172,
-      "net": -4.1
+      "minutes": 95,
+      "poss": 199,
+      "net": 5.3,
+      "ortg": 114.2,
+      "drtg": 109
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · IND",
-      "minutes": 350,
-      "poss": 740,
-      "net": -2.7
+      "minutes": 1298,
+      "poss": 2694,
+      "net": 0,
+      "ortg": 114.3,
+      "drtg": 114.3
     },
     {
       "label": "On, w/o Siakam",
       "sub": "2026–27 · IND",
-      "minutes": 62,
-      "poss": 132,
-      "net": -4.5
+      "minutes": 65,
+      "poss": 140,
+      "net": 1.5,
+      "ortg": 103.6,
+      "drtg": 102.1
     },
     {
       "label": "On, w/o Nembhard",
       "sub": "2026–27 · IND",
-      "minutes": 55,
-      "poss": 119,
-      "net": 3.4
+      "minutes": 62,
+      "poss": 134,
+      "net": 12.8,
+      "ortg": 107.6,
+      "drtg": 94.8
     },
     {
-      "label": "On, w/o Walker",
+      "label": "On, w/o Nesmith",
       "sub": "2026–27 · IND",
-      "minutes": 28,
-      "poss": 55,
-      "net": -7.3
+      "minutes": 88,
+      "poss": 186,
+      "net": 13.6,
+      "ortg": 117.4,
+      "drtg": 103.7
     },
     {
       "label": "Neither Brown nor Siakam",
       "sub": "2026–27 · IND",
-      "minutes": 115,
-      "poss": 242,
-      "net": -3.7
+      "minutes": 440,
+      "poss": 927,
+      "net": -0.8,
+      "ortg": 112.6,
+      "drtg": 113.4
     }
   ]
 }

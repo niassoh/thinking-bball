@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "PHX",
   "gp": 16,
-  "generatedAt": "2026-12-22T16:37:33.331Z",
+  "generatedAt": "2026-12-22T19:43:14.591Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · PHX",
       "minutes": 170,
       "poss": 348,
-      "net": -1.4
+      "net": -0.4,
+      "ortg": 114.7,
+      "drtg": 115.2
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · PHX",
       "minutes": 1227,
       "poss": 2484,
-      "net": -0.5
+      "net": -0.8,
+      "ortg": 115.9,
+      "drtg": 116.7
     },
     {
       "label": "On, w/o Booker",
       "sub": "2026–27 · PHX",
       "minutes": 20,
       "poss": 42,
-      "net": -9.6
+      "net": -6.8,
+      "ortg": 114.6,
+      "drtg": 121.4
     },
     {
       "label": "On, w/o Bridges",
       "sub": "2026–27 · PHX",
       "minutes": 64,
       "poss": 136,
-      "net": -1.5
+      "net": -0.7,
+      "ortg": 108.1,
+      "drtg": 108.8
     },
     {
       "label": "On, w/o Brooks",
       "sub": "2026–27 · PHX",
       "minutes": 117,
       "poss": 242,
-      "net": -1.2
+      "net": -0.3,
+      "ortg": 111.6,
+      "drtg": 111.9
     },
     {
       "label": "Neither Murray nor Booker",
       "sub": "2026–27 · PHX",
       "minutes": 354,
       "poss": 701,
-      "net": 13.3
+      "net": 12.6,
+      "ortg": 119.5,
+      "drtg": 106.9
     }
   ]
 }

@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "MIN",
   "gp": 30,
-  "generatedAt": "2026-12-22T16:52:41.672Z",
+  "generatedAt": "2026-12-22T19:33:59.202Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MIN",
       "minutes": 622,
       "poss": 1294,
-      "net": 9
+      "net": 8,
+      "ortg": 119,
+      "drtg": 111
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIN",
       "minutes": 823,
       "poss": 1707,
-      "net": 5.6
+      "net": 6.1,
+      "ortg": 113.4,
+      "drtg": 107.3
     },
     {
       "label": "On, w/o Dosunmu",
       "sub": "2026–27 · MIN",
       "minutes": 225,
       "poss": 468,
-      "net": 8.8
+      "net": 7.2,
+      "ortg": 122.7,
+      "drtg": 115.5
     },
     {
       "label": "On, w/o McDaniels",
       "sub": "2026–27 · MIN",
       "minutes": 318,
       "poss": 654,
-      "net": 5.7
+      "net": 5.7,
+      "ortg": 116.5,
+      "drtg": 110.9
     },
     {
       "label": "On, w/o Kuminga",
       "sub": "2026–27 · MIN",
       "minutes": 408,
       "poss": 850,
-      "net": 9.3
+      "net": 7.3,
+      "ortg": 119.6,
+      "drtg": 112.4
     },
     {
       "label": "Neither Lyles nor Dosunmu",
       "sub": "2026–27 · MIN",
       "minutes": 229,
       "poss": 471,
-      "net": 4.2
+      "net": 5.7,
+      "ortg": 115.6,
+      "drtg": 109.9
     }
   ]
 }

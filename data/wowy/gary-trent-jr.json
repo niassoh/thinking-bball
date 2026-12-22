@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "MIL",
-  "gp": 65,
-  "generatedAt": "2026-10-02T03:48:53.142Z",
+  "gp": 14,
+  "generatedAt": "2026-12-22T19:27:19.257Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · MIL",
-      "minutes": 1377,
-      "poss": 2803.5,
-      "net": -12.413055109684324
+      "sub": "2026–27 · MIL",
+      "minutes": 201,
+      "poss": 425,
+      "net": -7.7,
+      "ortg": 108.3,
+      "drtg": 116
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · MIL",
-      "minutes": 2574,
-      "poss": 5231.5,
-      "net": -3.077511230048743
+      "sub": "2026–27 · MIL",
+      "minutes": 1287,
+      "poss": 2666,
+      "net": -11.1,
+      "ortg": 110.3,
+      "drtg": 121.4
+    },
+    {
+      "label": "On, w/o Herro",
+      "sub": "2026–27 · MIL",
+      "minutes": 186,
+      "poss": 393,
+      "net": -5.1,
+      "ortg": 109.2,
+      "drtg": 114.2
+    },
+    {
+      "label": "On, w/o Burries",
+      "sub": "2026–27 · MIL",
+      "minutes": 99,
+      "poss": 208,
+      "net": -9,
+      "ortg": 107.2,
+      "drtg": 116.3
     },
     {
       "label": "On, w/o Rollins",
-      "sub": "2025–26 · MIL",
-      "minutes": 607,
-      "poss": 1228.5,
-      "net": -17.175417175417177
+      "sub": "2026–27 · MIL",
+      "minutes": 129,
+      "poss": 275,
+      "net": -3.5,
+      "ortg": 111.4,
+      "drtg": 114.9
     },
     {
-      "label": "On, w/o Green",
-      "sub": "2025–26 · MIL",
-      "minutes": 782,
-      "poss": 1584.5,
-      "net": -11.04449353108236
-    },
-    {
-      "label": "On, w/o Turner",
-      "sub": "2025–26 · MIL",
-      "minutes": 687,
-      "poss": 1369,
-      "net": -18.115412710007305
-    },
-    {
-      "label": "Neither Trent Jr. nor Rollins",
-      "sub": "2025–26 · MIL",
-      "minutes": 969,
-      "poss": 1962,
-      "net": -6.269113149847094
+      "label": "Neither Trent Jr. nor Herro",
+      "sub": "2026–27 · MIL",
+      "minutes": 481,
+      "poss": 977,
+      "net": -11.2,
+      "ortg": 107.5,
+      "drtg": 118.7
     }
   ]
 }

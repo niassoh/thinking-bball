@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
-  "team": "MEM",
-  "gp": 43,
-  "generatedAt": "2026-10-02T04:44:06.287Z",
+  "season": "2026-27",
+  "team": "DAL",
+  "gp": 18,
+  "generatedAt": "2026-12-22T19:37:10.319Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · MEM",
-      "minutes": 1198,
-      "poss": 2538.5,
-      "net": -1.9302737837305497
+      "sub": "2026–27 · DAL",
+      "minutes": 297,
+      "poss": 591,
+      "net": 7.2,
+      "ortg": 121.6,
+      "drtg": 114.4
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · MEM",
-      "minutes": 2748,
-      "poss": 5765.5,
-      "net": -7.700979967045356
+      "sub": "2026–27 · DAL",
+      "minutes": 1000,
+      "poss": 2071,
+      "net": 1,
+      "ortg": 113.8,
+      "drtg": 112.8
     },
     {
-      "label": "On, w/o Wells",
-      "sub": "2025–26 · MEM",
-      "minutes": 537,
-      "poss": 1139,
-      "net": 1.8437225636523267
+      "label": "On, w/o Flagg",
+      "sub": "2026–27 · DAL",
+      "minutes": 124,
+      "poss": 244,
+      "net": -0.7,
+      "ortg": 114.6,
+      "drtg": 115.3
     },
     {
-      "label": "On, w/o Spencer",
-      "sub": "2025–26 · MEM",
-      "minutes": 613,
-      "poss": 1323.5,
-      "net": -6.800151114469211
+      "label": "On, w/o Washington",
+      "sub": "2026–27 · DAL",
+      "minutes": 210,
+      "poss": 415,
+      "net": 2.3,
+      "ortg": 119.6,
+      "drtg": 117.3
     },
     {
-      "label": "On, w/o Coward",
-      "sub": "2025–26 · MEM",
-      "minutes": 602,
-      "poss": 1256.5,
-      "net": -4.218066056506168
+      "label": "On, w/o Risacher",
+      "sub": "2026–27 · DAL",
+      "minutes": 209,
+      "poss": 407,
+      "net": 12.3,
+      "ortg": 124.7,
+      "drtg": 112.4
     },
     {
-      "label": "Neither Aldama nor Wells",
-      "sub": "2025–26 · MEM",
-      "minutes": 1588,
-      "poss": 3369.5,
-      "net": -9.942127912153138
+      "label": "Neither Aldama nor Flagg",
+      "sub": "2026–27 · DAL",
+      "minutes": 262,
+      "poss": 539,
+      "net": -11.6,
+      "ortg": 107.4,
+      "drtg": 119
     }
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "season": "2026-27",
+  "team": "HOU",
+  "gp": 11,
+  "generatedAt": "2026-12-22T19:41:42.069Z",
+  "rows": [
+    {
+      "label": "Team, he’s on",
+      "sub": "2026–27 · HOU",
+      "minutes": 147,
+      "poss": 287,
+      "net": 9.8,
+      "ortg": 119.9,
+      "drtg": 110.1
+    },
+    {
+      "label": "Team, he’s off",
+      "sub": "2026–27 · HOU",
+      "minutes": 1255,
+      "poss": 2533,
+      "net": 9.2,
+      "ortg": 121.8,
+      "drtg": 112.7
+    },
+    {
+      "label": "On, w/o Durant",
+      "sub": "2026–27 · HOU",
+      "minutes": 42,
+      "poss": 80,
+      "net": -6.6,
+      "ortg": 120.5,
+      "drtg": 127.2
+    },
+    {
+      "label": "On, w/o Smith Jr.",
+      "sub": "2026–27 · HOU",
+      "minutes": 100,
+      "poss": 198,
+      "net": 16.2,
+      "ortg": 116.7,
+      "drtg": 100.5
+    },
+    {
+      "label": "On, w/o Thompson",
+      "sub": "2026–27 · HOU",
+      "minutes": 62,
+      "poss": 128,
+      "net": 9.7,
+      "ortg": 119.2,
+      "drtg": 109.5
+    },
+    {
+      "label": "Neither Adams nor Durant",
+      "sub": "2026–27 · HOU",
+      "minutes": 387,
+      "poss": 770,
+      "net": 3.3,
+      "ortg": 116.8,
+      "drtg": 113.4
+    }
+  ]
+}

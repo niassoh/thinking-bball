@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "CHA",
   "gp": 17,
-  "generatedAt": "2026-12-22T16:28:29.944Z",
+  "generatedAt": "2026-12-22T19:44:28.915Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · CHA",
       "minutes": 409,
       "poss": 798,
-      "net": 0.3
+      "net": -1,
+      "ortg": 110.2,
+      "drtg": 111.2
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · CHA",
       "minutes": 945,
       "poss": 1847,
-      "net": -7
+      "net": -6.4,
+      "ortg": 110,
+      "drtg": 116.4
     },
     {
       "label": "On, w/o Reid",
       "sub": "2026–27 · CHA",
       "minutes": 141,
       "poss": 260,
-      "net": -0.4
+      "net": -0.8,
+      "ortg": 117.7,
+      "drtg": 118.5
     },
     {
       "label": "On, w/o Miller",
       "sub": "2026–27 · CHA",
       "minutes": 121,
       "poss": 241,
-      "net": -0.4
+      "net": 1.5,
+      "ortg": 114.6,
+      "drtg": 113.2
     },
     {
       "label": "On, w/o Diabaté",
       "sub": "2026–27 · CHA",
       "minutes": 176,
       "poss": 348,
-      "net": 23.6
+      "net": 22.2,
+      "ortg": 127.1,
+      "drtg": 104.9
     },
     {
       "label": "Neither Schröder nor Reid",
       "sub": "2026–27 · CHA",
       "minutes": 284,
       "poss": 557,
-      "net": -10.8
+      "net": -8.6,
+      "ortg": 105.8,
+      "drtg": 114.4
     }
   ]
 }

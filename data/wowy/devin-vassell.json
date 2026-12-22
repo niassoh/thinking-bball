@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "SAS",
   "gp": 28,
-  "generatedAt": "2026-12-22T16:42:05.382Z",
+  "generatedAt": "2026-12-22T19:39:31.803Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · SAS",
       "minutes": 882,
       "poss": 1808,
-      "net": 13.4
+      "net": 12.6,
+      "ortg": 118.1,
+      "drtg": 105.4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · SAS",
       "minutes": 626,
       "poss": 1256,
-      "net": 5.7
+      "net": 6.7,
+      "ortg": 117,
+      "drtg": 110.2
     },
     {
       "label": "On, w/o Castle",
       "sub": "2026–27 · SAS",
       "minutes": 213,
       "poss": 435,
-      "net": 10.1
+      "net": 9.9,
+      "ortg": 117.9,
+      "drtg": 108.1
     },
     {
       "label": "On, w/o Wembanyama",
       "sub": "2026–27 · SAS",
       "minutes": 299,
       "poss": 629,
-      "net": -3.3
+      "net": -2.4,
+      "ortg": 112.3,
+      "drtg": 114.7
     },
     {
       "label": "On, w/o Champagnie",
       "sub": "2026–27 · SAS",
       "minutes": 427,
       "poss": 880,
-      "net": 25.3
+      "net": 23.8,
+      "ortg": 121.6,
+      "drtg": 97.7
     },
     {
       "label": "Neither Vassell nor Castle",
       "sub": "2026–27 · SAS",
       "minutes": 340,
       "poss": 693,
-      "net": 0.7
+      "net": 1,
+      "ortg": 112,
+      "drtg": 111
     }
   ]
 }

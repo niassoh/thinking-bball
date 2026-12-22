@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "HOU",
   "gp": 23,
-  "generatedAt": "2026-12-22T16:35:51.994Z",
+  "generatedAt": "2026-12-22T19:36:12.016Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · HOU",
       "minutes": 523,
       "poss": 1063,
-      "net": 7.2
+      "net": 8.3,
+      "ortg": 117.3,
+      "drtg": 109
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · HOU",
       "minutes": 879,
       "poss": 1756,
-      "net": 9.8
+      "net": 9.8,
+      "ortg": 124.3,
+      "drtg": 114.5
     },
     {
       "label": "On, w/o Durant",
       "sub": "2026–27 · HOU",
       "minutes": 195,
       "poss": 393,
-      "net": -3.1
+      "net": 1.3,
+      "ortg": 114,
+      "drtg": 112.8
     },
     {
       "label": "On, w/o Smith Jr.",
       "sub": "2026–27 · HOU",
       "minutes": 208,
       "poss": 439,
-      "net": 8.2
+      "net": 8.2,
+      "ortg": 115.7,
+      "drtg": 107.5
     },
     {
       "label": "On, w/o Thompson",
       "sub": "2026–27 · HOU",
       "minutes": 289,
       "poss": 579,
-      "net": 21.4
+      "net": 20.2,
+      "ortg": 123.7,
+      "drtg": 103.5
     },
     {
       "label": "Neither Smart nor Durant",
       "sub": "2026–27 · HOU",
       "minutes": 233,
       "poss": 457,
-      "net": 3.5
+      "net": 3.2,
+      "ortg": 119.7,
+      "drtg": 116.4
     }
   ]
 }

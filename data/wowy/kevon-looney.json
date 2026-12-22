@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "LAL",
-  "gp": 1,
-  "generatedAt": "2026-10-22T10:21:49.816Z",
+  "gp": 7,
+  "generatedAt": "2026-12-22T19:51:10.726Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAL",
-      "minutes": 15,
-      "poss": 33,
-      "net": -21.2
+      "minutes": 51,
+      "poss": 114,
+      "net": -39.5,
+      "ortg": 97.3,
+      "drtg": 136.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAL",
-      "minutes": 33,
-      "poss": 69,
-      "net": 42
-    },
-    {
-      "label": "On, w/o Reaves",
-      "sub": "2026–27 · LAL",
-      "minutes": 12,
-      "poss": 28,
-      "net": -21.4
-    },
-    {
-      "label": "On, w/o Dončić",
-      "sub": "2026–27 · LAL",
-      "minutes": 6,
-      "poss": 14,
-      "net": -78.6
+      "minutes": 1346,
+      "poss": 2764,
+      "net": 7.7,
+      "ortg": 119.3,
+      "drtg": 111.5
     },
     {
       "label": "On, w/o Kessler",
       "sub": "2026–27 · LAL",
-      "minutes": 15,
-      "poss": 33,
-      "net": -21.2
+      "minutes": 51,
+      "poss": 114,
+      "net": -39.5,
+      "ortg": 97.3,
+      "drtg": 136.8
     },
     {
-      "label": "Neither Looney nor Reaves",
+      "label": "On, w/o Dončić",
       "sub": "2026–27 · LAL",
-      "minutes": 4,
-      "poss": 7,
-      "net": 42.9
+      "minutes": 18,
+      "poss": 43,
+      "net": -85.2,
+      "ortg": 79.1,
+      "drtg": 164.3
+    },
+    {
+      "label": "On, w/o Reaves",
+      "sub": "2026–27 · LAL",
+      "minutes": 41,
+      "poss": 93,
+      "net": -36.8,
+      "ortg": 93.6,
+      "drtg": 130.4
+    },
+    {
+      "label": "Neither Looney nor Kessler",
+      "sub": "2026–27 · LAL",
+      "minutes": 448,
+      "poss": 961,
+      "net": 1.7,
+      "ortg": 113.8,
+      "drtg": 112
     }
   ]
 }

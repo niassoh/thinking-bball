@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "MIL",
   "gp": 19,
-  "generatedAt": "2026-12-22T16:56:19.911Z",
+  "generatedAt": "2026-12-22T19:41:31.418Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MIL",
       "minutes": 498,
       "poss": 1033,
-      "net": -12.9
+      "net": -13,
+      "ortg": 106.8,
+      "drtg": 119.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIL",
       "minutes": 990,
       "poss": 2058,
-      "net": -9.8
+      "net": -9.5,
+      "ortg": 111.7,
+      "drtg": 121.2
     },
     {
       "label": "On, w/o Herro",
       "sub": "2026–27 · MIL",
       "minutes": 117,
       "poss": 233,
-      "net": -39.5
+      "net": -37.7,
+      "ortg": 87.4,
+      "drtg": 125.1
     },
     {
       "label": "On, w/o Burries",
       "sub": "2026–27 · MIL",
       "minutes": 268,
       "poss": 573,
-      "net": -14.3
+      "net": -14.1,
+      "ortg": 105.8,
+      "drtg": 119.9
     },
     {
       "label": "On, w/o Rollins",
       "sub": "2026–27 · MIL",
       "minutes": 214,
       "poss": 440,
-      "net": -20.9
+      "net": -23.3,
+      "ortg": 104.3,
+      "drtg": 127.6
     },
     {
       "label": "Neither Turner nor Herro",
       "sub": "2026–27 · MIL",
       "minutes": 550,
       "poss": 1136,
-      "net": -4
+      "net": -3.6,
+      "ortg": 112.2,
+      "drtg": 115.8
     }
   ]
 }

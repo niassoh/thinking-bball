@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "MEM",
-  "gp": 53,
-  "generatedAt": "2026-10-02T05:36:14.235Z",
+  "gp": 21,
+  "generatedAt": "2026-12-22T19:28:26.539Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · MEM",
-      "minutes": 984,
-      "poss": 2097.5,
-      "net": -9.9642431466031
+      "sub": "2026–27 · MEM",
+      "minutes": 240,
+      "poss": 476,
+      "net": 8.4,
+      "ortg": 118.2,
+      "drtg": 109.8
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · MEM",
-      "minutes": 2962,
-      "poss": 6206.5,
-      "net": -4.575847901393701
-    },
-    {
-      "label": "On, w/o Wells",
-      "sub": "2025–26 · MEM",
-      "minutes": 580,
-      "poss": 1248,
-      "net": -11.538461538461538
-    },
-    {
-      "label": "On, w/o Spencer",
-      "sub": "2025–26 · MEM",
-      "minutes": 594,
-      "poss": 1279,
-      "net": -7.27130570758405
+      "sub": "2026–27 · MEM",
+      "minutes": 1252,
+      "poss": 2559,
+      "net": 5.4,
+      "ortg": 116.9,
+      "drtg": 111.5
     },
     {
       "label": "On, w/o Coward",
-      "sub": "2025–26 · MEM",
-      "minutes": 692,
-      "poss": 1466.5,
-      "net": -15.001704739174906
+      "sub": "2026–27 · MEM",
+      "minutes": 172,
+      "poss": 333,
+      "net": 11.4,
+      "ortg": 116.8,
+      "drtg": 105.4
     },
     {
-      "label": "Neither Prosper nor Wells",
-      "sub": "2025–26 · MEM",
-      "minutes": 1545,
-      "poss": 3260.5,
-      "net": -5.213924244747738
+      "label": "On, w/o Spencer",
+      "sub": "2026–27 · MEM",
+      "minutes": 106,
+      "poss": 214,
+      "net": -0.1,
+      "ortg": 109.1,
+      "drtg": 109.2
+    },
+    {
+      "label": "On, w/o Wells",
+      "sub": "2026–27 · MEM",
+      "minutes": 214,
+      "poss": 425,
+      "net": 12.3,
+      "ortg": 121.9,
+      "drtg": 109.6
+    },
+    {
+      "label": "Neither Prosper nor Coward",
+      "sub": "2026–27 · MEM",
+      "minutes": 431,
+      "poss": 867,
+      "net": -1.5,
+      "ortg": 110.6,
+      "drtg": 112
     }
   ]
 }

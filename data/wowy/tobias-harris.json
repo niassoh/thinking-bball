@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
-  "team": "DET",
-  "gp": 63,
-  "generatedAt": "2026-10-02T04:36:34.063Z",
+  "season": "2026-27",
+  "team": "SAS",
+  "gp": 4,
+  "generatedAt": "2026-12-22T19:28:33.697Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · DET",
-      "minutes": 1745,
-      "poss": 3605.5,
-      "net": 10.206628761614201
+      "sub": "2026–27 · SAS",
+      "minutes": 87,
+      "poss": 175,
+      "net": 7.8,
+      "ortg": 111.3,
+      "drtg": 103.5
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · DET",
-      "minutes": 2216,
-      "poss": 4581,
-      "net": 6.570617769046059
+      "sub": "2026–27 · SAS",
+      "minutes": 1421,
+      "poss": 2890,
+      "net": 10.4,
+      "ortg": 118,
+      "drtg": 107.6
     },
     {
-      "label": "On, w/o Cunningham",
-      "sub": "2025–26 · DET",
-      "minutes": 646,
-      "poss": 1320,
-      "net": 6.969696969696971
+      "label": "On, w/o Castle",
+      "sub": "2026–27 · SAS",
+      "minutes": 31,
+      "poss": 64,
+      "net": -10.1,
+      "ortg": 109.2,
+      "drtg": 119.4
     },
     {
-      "label": "On, w/o Robinson",
-      "sub": "2025–26 · DET",
-      "minutes": 502,
-      "poss": 1039.5,
-      "net": 0.2886002886002886
+      "label": "On, w/o Wembanyama",
+      "sub": "2026–27 · SAS",
+      "minutes": 64,
+      "poss": 130,
+      "net": 10.7,
+      "ortg": 114.6,
+      "drtg": 103.9
     },
     {
-      "label": "On, w/o Duren",
-      "sub": "2025–26 · DET",
-      "minutes": 577,
-      "poss": 1186,
-      "net": 0.33726812816188867
+      "label": "On, w/o Champagnie",
+      "sub": "2026–27 · SAS",
+      "minutes": 45,
+      "poss": 94,
+      "net": 5.8,
+      "ortg": 116.7,
+      "drtg": 110.9
     },
     {
-      "label": "Neither Harris nor Cunningham",
-      "sub": "2025–26 · DET",
-      "minutes": 1143,
-      "poss": 2376.5,
-      "net": 2.4826425415527034
+      "label": "Neither Harris nor Castle",
+      "sub": "2026–27 · SAS",
+      "minutes": 522,
+      "poss": 1064,
+      "net": 5.3,
+      "ortg": 114.6,
+      "drtg": 109.3
     }
   ]
 }

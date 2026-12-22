@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "LAC",
   "gp": 12,
-  "generatedAt": "2026-12-22T16:50:02.331Z",
+  "generatedAt": "2026-12-22T19:45:23.603Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAC",
       "minutes": 350,
       "poss": 702,
-      "net": -10.8
+      "net": -10.4,
+      "ortg": 105.6,
+      "drtg": 115.9
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAC",
       "minutes": 1004,
       "poss": 2082,
-      "net": -7
+      "net": -6.7,
+      "ortg": 110.1,
+      "drtg": 116.8
     },
     {
       "label": "On, w/o Garland",
       "sub": "2026–27 · LAC",
       "minutes": 86,
       "poss": 176,
-      "net": -19.9
-    },
-    {
-      "label": "On, w/o Gordon",
-      "sub": "2026–27 · LAC",
-      "minutes": 328,
-      "poss": 657,
-      "net": -7.9
+      "net": -14.4,
+      "ortg": 100.6,
+      "drtg": 115
     },
     {
       "label": "On, w/o Lopez",
       "sub": "2026–27 · LAC",
       "minutes": 131,
       "poss": 264,
-      "net": -15.5
+      "net": -12.2,
+      "ortg": 104.2,
+      "drtg": 116.4
+    },
+    {
+      "label": "On, w/o Gordon",
+      "sub": "2026–27 · LAC",
+      "minutes": 328,
+      "poss": 657,
+      "net": -7.4,
+      "ortg": 107.2,
+      "drtg": 114.6
     },
     {
       "label": "Neither Ingram nor Garland",
       "sub": "2026–27 · LAC",
       "minutes": 398,
       "poss": 831,
-      "net": -1.4
+      "net": -0.3,
+      "ortg": 105.7,
+      "drtg": 106
     }
   ]
 }

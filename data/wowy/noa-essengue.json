@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "CHI",
-  "gp": 25,
-  "generatedAt": "2026-12-17T16:57:39.054Z",
+  "gp": 26,
+  "generatedAt": "2026-12-22T19:28:52.407Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · CHI",
-      "minutes": 338,
-      "poss": 699,
-      "net": 2.4
+      "minutes": 353,
+      "poss": 731,
+      "net": 2.4,
+      "ortg": 118.9,
+      "drtg": 116.4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · CHI",
-      "minutes": 920,
-      "poss": 1932,
-      "net": -6.1
+      "minutes": 1049,
+      "poss": 2205,
+      "net": -6.4,
+      "ortg": 111.8,
+      "drtg": 118.2
     },
     {
       "label": "On, w/o Buzelis",
       "sub": "2026–27 · CHI",
-      "minutes": 233,
-      "poss": 482,
-      "net": 6.8
+      "minutes": 238,
+      "poss": 494,
+      "net": 4.8,
+      "ortg": 117.9,
+      "drtg": 113.1
     },
     {
       "label": "On, w/o Giddey",
       "sub": "2026–27 · CHI",
-      "minutes": 236,
-      "poss": 490,
-      "net": 6.1
+      "minutes": 244,
+      "poss": 507,
+      "net": 2.7,
+      "ortg": 114.7,
+      "drtg": 112
     },
     {
       "label": "On, w/o Okoro",
       "sub": "2026–27 · CHI",
-      "minutes": 290,
-      "poss": 595,
-      "net": 5.5
+      "minutes": 304,
+      "poss": 627,
+      "net": 3.5,
+      "ortg": 120.2,
+      "drtg": 116.7
     },
     {
       "label": "Neither Essengue nor Buzelis",
       "sub": "2026–27 · CHI",
-      "minutes": 288,
-      "poss": 596,
-      "net": -2.5
+      "minutes": 345,
+      "poss": 715,
+      "net": -3.4,
+      "ortg": 108.7,
+      "drtg": 112
     }
   ]
 }

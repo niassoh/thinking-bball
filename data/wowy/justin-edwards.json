@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "PHI",
-  "gp": 64,
-  "generatedAt": "2026-10-02T05:25:06.095Z",
+  "gp": 14,
+  "generatedAt": "2026-12-22T19:26:50.158Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · PHI",
-      "minutes": 977,
-      "poss": 2069,
-      "net": -3.4316094731754467
+      "sub": "2026–27 · PHI",
+      "minutes": 106,
+      "poss": 215,
+      "net": -9.6,
+      "ortg": 106,
+      "drtg": 115.6
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · PHI",
-      "minutes": 2999,
-      "poss": 6192,
-      "net": 0.9043927648578811
+      "sub": "2026–27 · PHI",
+      "minutes": 1286,
+      "poss": 2618,
+      "net": -1.1,
+      "ortg": 113.7,
+      "drtg": 114.8
     },
     {
       "label": "On, w/o Maxey",
-      "sub": "2025–26 · PHI",
-      "minutes": 548,
-      "poss": 1166.5,
-      "net": -1.2001714530647234
+      "sub": "2026–27 · PHI",
+      "minutes": 72,
+      "poss": 143,
+      "net": -16.2,
+      "ortg": 96.6,
+      "drtg": 112.8
     },
     {
       "label": "On, w/o Edgecombe",
-      "sub": "2025–26 · PHI",
-      "minutes": 488,
-      "poss": 1023.5,
-      "net": -9.477283829995114
+      "sub": "2026–27 · PHI",
+      "minutes": 72,
+      "poss": 147,
+      "net": -10.3,
+      "ortg": 98.7,
+      "drtg": 109
     },
     {
-      "label": "On, w/o Grimes",
-      "sub": "2025–26 · PHI",
-      "minutes": 452,
-      "poss": 967.5,
-      "net": -1.2403100775193798
+      "label": "On, w/o James",
+      "sub": "2026–27 · PHI",
+      "minutes": 99,
+      "poss": 204,
+      "net": -5.2,
+      "ortg": 106.3,
+      "drtg": 111.5
     },
     {
       "label": "Neither Edwards nor Maxey",
-      "sub": "2025–26 · PHI",
-      "minutes": 767,
-      "poss": 1596,
-      "net": -7.142857142857142
+      "sub": "2026–27 · PHI",
+      "minutes": 338,
+      "poss": 675,
+      "net": 3.9,
+      "ortg": 115.1,
+      "drtg": 111.2
     }
   ]
 }

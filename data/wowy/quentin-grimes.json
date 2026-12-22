@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "LAL",
   "gp": 27,
-  "generatedAt": "2026-12-22T16:42:19.099Z",
+  "generatedAt": "2026-12-22T19:38:36.132Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAL",
       "minutes": 790,
       "poss": 1651,
-      "net": 8.4
+      "net": 8.1,
+      "ortg": 117.5,
+      "drtg": 109.3
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAL",
       "minutes": 607,
       "poss": 1226,
-      "net": 2
+      "net": 2.8,
+      "ortg": 119.6,
+      "drtg": 116.8
     },
     {
       "label": "On, w/o Kessler",
       "sub": "2026–27 · LAL",
       "minutes": 343,
       "poss": 742,
-      "net": 0.3
+      "net": 1.5,
+      "ortg": 113.6,
+      "drtg": 112.1
     },
     {
       "label": "On, w/o Dončić",
       "sub": "2026–27 · LAL",
       "minutes": 308,
       "poss": 635,
-      "net": 0.2
+      "net": 1.2,
+      "ortg": 110.6,
+      "drtg": 109.4
     },
     {
       "label": "On, w/o Reaves",
       "sub": "2026–27 · LAL",
       "minutes": 405,
       "poss": 835,
-      "net": 1.6
+      "net": 2,
+      "ortg": 110.9,
+      "drtg": 109
     },
     {
       "label": "Neither Grimes nor Kessler",
       "sub": "2026–27 · LAL",
       "minutes": 156,
       "poss": 333,
-      "net": -11.4
+      "net": -11.8,
+      "ortg": 108.7,
+      "drtg": 120.5
     }
   ]
 }

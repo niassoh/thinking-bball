@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "MIA",
-  "gp": 7,
-  "generatedAt": "2026-11-06T15:55:44.375Z",
+  "gp": 20,
+  "generatedAt": "2026-12-22T19:50:34.594Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MIA",
-      "minutes": 85,
-      "poss": 179,
-      "net": -1.1
+      "minutes": 299,
+      "poss": 627,
+      "net": 3.3,
+      "ortg": 116.2,
+      "drtg": 112.9
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIA",
-      "minutes": 352,
-      "poss": 757,
-      "net": -7.5
+      "minutes": 1098,
+      "poss": 2304,
+      "net": 2.9,
+      "ortg": 118,
+      "drtg": 115.1
     },
     {
       "label": "On, w/o Mitchell",
       "sub": "2026–27 · MIA",
-      "minutes": 37,
-      "poss": 76,
-      "net": 1.3
-    },
-    {
-      "label": "On, w/o Antetokounmpo",
-      "sub": "2026–27 · MIA",
-      "minutes": 40,
-      "poss": 84,
-      "net": -8.4
+      "minutes": 136,
+      "poss": 294,
+      "net": -0.9,
+      "ortg": 106.8,
+      "drtg": 107.8
     },
     {
       "label": "On, w/o Adebayo",
       "sub": "2026–27 · MIA",
-      "minutes": 55,
-      "poss": 116,
-      "net": 8.7
+      "minutes": 153,
+      "poss": 326,
+      "net": 3.4,
+      "ortg": 112.3,
+      "drtg": 108.9
+    },
+    {
+      "label": "On, w/o Antetokounmpo",
+      "sub": "2026–27 · MIA",
+      "minutes": 183,
+      "poss": 383,
+      "net": 1.4,
+      "ortg": 114.6,
+      "drtg": 113.1
     },
     {
       "label": "Neither Jović nor Mitchell",
       "sub": "2026–27 · MIA",
-      "minutes": 85,
-      "poss": 187,
-      "net": -11.3
+      "minutes": 275,
+      "poss": 587,
+      "net": 2.6,
+      "ortg": 115.8,
+      "drtg": 113.2
     }
   ]
 }

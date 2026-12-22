@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "BOS",
   "gp": 27,
-  "generatedAt": "2026-12-22T16:53:34.401Z",
+  "generatedAt": "2026-12-22T19:26:58.264Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · BOS",
       "minutes": 418,
       "poss": 840,
-      "net": 2.6
+      "net": 4.2,
+      "ortg": 115.9,
+      "drtg": 111.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · BOS",
       "minutes": 979,
       "poss": 1964,
-      "net": 12.6
+      "net": 11,
+      "ortg": 118,
+      "drtg": 107
     },
     {
       "label": "On, w/o Tatum",
       "sub": "2026–27 · BOS",
       "minutes": 111,
       "poss": 222,
-      "net": -14
+      "net": -15,
+      "ortg": 104,
+      "drtg": 119
     },
     {
       "label": "On, w/o White",
       "sub": "2026–27 · BOS",
       "minutes": 134,
       "poss": 279,
-      "net": -19.4
+      "net": -19.4,
+      "ortg": 95.3,
+      "drtg": 114.7
     },
     {
       "label": "On, w/o Pritchard",
       "sub": "2026–27 · BOS",
       "minutes": 289,
       "poss": 590,
-      "net": 12
+      "net": 14.4,
+      "ortg": 123.8,
+      "drtg": 109.4
     },
     {
       "label": "Neither Walsh nor Tatum",
       "sub": "2026–27 · BOS",
       "minutes": 376,
       "poss": 738,
-      "net": 14.9
+      "net": 14.6,
+      "ortg": 119.1,
+      "drtg": 104.5
     }
   ]
 }

@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "MIA",
-  "gp": 70,
-  "generatedAt": "2026-10-02T04:25:00.641Z",
+  "gp": 14,
+  "generatedAt": "2026-12-22T19:32:58.846Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · MIA",
-      "minutes": 1172,
-      "poss": 2518.5,
-      "net": 3.6132618622195753
+      "sub": "2026–27 · MIA",
+      "minutes": 126,
+      "poss": 260,
+      "net": -13.5,
+      "ortg": 112.3,
+      "drtg": 125.8
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · MIA",
-      "minutes": 2769,
-      "poss": 5976.5,
-      "net": 1.6732201121057475
+      "sub": "2026–27 · MIA",
+      "minutes": 1271,
+      "poss": 2671,
+      "net": 4.6,
+      "ortg": 118.1,
+      "drtg": 113.5
+    },
+    {
+      "label": "On, w/o Mitchell",
+      "sub": "2026–27 · MIA",
+      "minutes": 50,
+      "poss": 112,
+      "net": -7.2,
+      "ortg": 99.1,
+      "drtg": 106.3
     },
     {
       "label": "On, w/o Adebayo",
-      "sub": "2025–26 · MIA",
-      "minutes": 532,
-      "poss": 1167,
-      "net": -8.654670094258783
+      "sub": "2026–27 · MIA",
+      "minutes": 64,
+      "poss": 138,
+      "net": -13.8,
+      "ortg": 106.5,
+      "drtg": 120.3
     },
     {
-      "label": "On, w/o Jaquez Jr.",
-      "sub": "2025–26 · MIA",
-      "minutes": 413,
-      "poss": 875.5,
-      "net": 8.680753854940034
+      "label": "On, w/o Antetokounmpo",
+      "sub": "2026–27 · MIA",
+      "minutes": 107,
+      "poss": 217,
+      "net": -11.5,
+      "ortg": 112.4,
+      "drtg": 124
     },
     {
-      "label": "On, w/o Wiggins",
-      "sub": "2025–26 · MIA",
-      "minutes": 775,
-      "poss": 1683.5,
-      "net": 7.246807246807246
-    },
-    {
-      "label": "Neither Fontecchio nor Adebayo",
-      "sub": "2025–26 · MIA",
-      "minutes": 1044,
-      "poss": 2294,
-      "net": -1.7000871839581517
+      "label": "Neither Fontecchio nor Mitchell",
+      "sub": "2026–27 · MIA",
+      "minutes": 361,
+      "poss": 769,
+      "net": 2.6,
+      "ortg": 114.8,
+      "drtg": 112.2
     }
   ]
 }

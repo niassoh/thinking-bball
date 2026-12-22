@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "PHI",
   "gp": 29,
-  "generatedAt": "2026-12-22T16:44:46.900Z",
+  "generatedAt": "2026-12-22T19:32:38.315Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · PHI",
       "minutes": 692,
       "poss": 1405,
-      "net": -2.9
+      "net": -3.2,
+      "ortg": 112.8,
+      "drtg": 116
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · PHI",
       "minutes": 700,
       "poss": 1428,
-      "net": 0.4
+      "net": -0.3,
+      "ortg": 113.5,
+      "drtg": 113.8
     },
     {
       "label": "On, w/o Maxey",
       "sub": "2026–27 · PHI",
       "minutes": 259,
       "poss": 519,
-      "net": 2.3
+      "net": 3.2,
+      "ortg": 115.7,
+      "drtg": 112.5
     },
     {
       "label": "On, w/o Edgecombe",
       "sub": "2026–27 · PHI",
       "minutes": 285,
       "poss": 574,
-      "net": -9.8
+      "net": -9.8,
+      "ortg": 109.4,
+      "drtg": 119.2
     },
     {
       "label": "On, w/o James",
       "sub": "2026–27 · PHI",
       "minutes": 367,
       "poss": 755,
-      "net": 0.7
+      "net": -0.7,
+      "ortg": 113.4,
+      "drtg": 114.1
     },
     {
       "label": "Neither Caldwell-Pope nor Maxey",
       "sub": "2026–27 · PHI",
       "minutes": 150,
       "poss": 299,
-      "net": -5
+      "net": -4.7,
+      "ortg": 105,
+      "drtg": 109.7
     }
   ]
 }

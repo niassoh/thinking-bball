@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
-  "team": "UTA",
-  "gp": 67,
-  "generatedAt": "2026-10-02T04:10:16.242Z",
+  "season": "2026-27",
+  "team": "MIN",
+  "gp": 14,
+  "generatedAt": "2026-12-22T19:35:45.503Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · UTA",
-      "minutes": 1631,
-      "poss": 3520.5,
-      "net": -11.163187047294418
+      "sub": "2026–27 · MIN",
+      "minutes": 72,
+      "poss": 150,
+      "net": -32.2,
+      "ortg": 86.9,
+      "drtg": 119.2
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · UTA",
-      "minutes": 2335,
-      "poss": 4969.5,
-      "net": -5.9965791327095275
+      "sub": "2026–27 · MIN",
+      "minutes": 1373,
+      "poss": 2852,
+      "net": 9,
+      "ortg": 117.4,
+      "drtg": 108.4
     },
     {
-      "label": "On, w/o Bailey",
-      "sub": "2025–26 · UTA",
-      "minutes": 860,
-      "poss": 1849.5,
-      "net": -7.245201405785346
+      "label": "On, w/o Dosunmu",
+      "sub": "2026–27 · MIN",
+      "minutes": 45,
+      "poss": 95,
+      "net": -50.8,
+      "ortg": 78.6,
+      "drtg": 129.3
     },
     {
-      "label": "On, w/o Filipowski",
-      "sub": "2025–26 · UTA",
-      "minutes": 772,
-      "poss": 1681.5,
-      "net": -11.299435028248588
+      "label": "On, w/o McDaniels",
+      "sub": "2026–27 · MIN",
+      "minutes": 55,
+      "poss": 115,
+      "net": -38,
+      "ortg": 92.3,
+      "drtg": 130.4
     },
     {
-      "label": "On, w/o George",
-      "sub": "2025–26 · UTA",
-      "minutes": 1127,
-      "poss": 2438.5,
-      "net": -10.08816895632561
+      "label": "On, w/o Kuminga",
+      "sub": "2026–27 · MIN",
+      "minutes": 55,
+      "poss": 112,
+      "net": -52.8,
+      "ortg": 75.9,
+      "drtg": 128.7
     },
     {
-      "label": "Neither Williams nor Bailey",
-      "sub": "2025–26 · UTA",
-      "minutes": 1118,
-      "poss": 2387,
-      "net": -4.566401340594889
+      "label": "Neither Williams nor Dosunmu",
+      "sub": "2026–27 · MIN",
+      "minutes": 409,
+      "poss": 844,
+      "net": 13,
+      "ortg": 123.9,
+      "drtg": 110.9
     }
   ]
 }

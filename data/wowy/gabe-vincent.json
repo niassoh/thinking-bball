@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
-  "team": "ATL",
-  "gp": 53,
-  "generatedAt": "2026-10-02T03:12:20.014Z",
+  "season": "2026-27",
+  "team": "SAC",
+  "gp": 11,
+  "generatedAt": "2026-12-22T19:36:16.134Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · ATL",
-      "minutes": 320,
-      "poss": 672.5,
-      "net": 5.353159851301116
+      "sub": "2026–27 · SAC",
+      "minutes": 145,
+      "poss": 294,
+      "net": -9.9,
+      "ortg": 106.8,
+      "drtg": 116.7
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · ATL",
-      "minutes": 3631,
-      "poss": 7704.5,
-      "net": 2.102667272373288
+      "sub": "2026–27 · SAC",
+      "minutes": 1199,
+      "poss": 2490,
+      "net": -12.3,
+      "ortg": 107.4,
+      "drtg": 119.7
     },
     {
-      "label": "On, w/o Alexander-Walker",
-      "sub": "2025–26 · ATL",
-      "minutes": 166,
-      "poss": 347.5,
-      "net": 2.014388489208633
+      "label": "On, w/o Acuff Jr.",
+      "sub": "2026–27 · SAC",
+      "minutes": 109,
+      "poss": 216,
+      "net": -12.8,
+      "ortg": 107.9,
+      "drtg": 120.7
     },
     {
-      "label": "On, w/o Johnson",
-      "sub": "2025–26 · ATL",
-      "minutes": 160,
-      "poss": 342.5,
-      "net": 6.423357664233577
+      "label": "On, w/o Hunter",
+      "sub": "2026–27 · SAC",
+      "minutes": 95,
+      "poss": 194,
+      "net": -12.7,
+      "ortg": 108.9,
+      "drtg": 121.5
     },
     {
-      "label": "On, w/o Daniels",
-      "sub": "2025–26 · ATL",
-      "minutes": 198,
-      "poss": 414,
-      "net": -1.4492753623188406
+      "label": "On, w/o Sabonis",
+      "sub": "2026–27 · SAC",
+      "minutes": 106,
+      "poss": 219,
+      "net": -8.5,
+      "ortg": 109,
+      "drtg": 117.5
     },
     {
-      "label": "Neither Vincent nor Alexander-Walker",
-      "sub": "2025–26 · ATL",
-      "minutes": 1182,
-      "poss": 2464.5,
-      "net": -2.1505376344086025
+      "label": "Neither Vincent nor Acuff Jr.",
+      "sub": "2026–27 · SAC",
+      "minutes": 214,
+      "poss": 438,
+      "net": -11.2,
+      "ortg": 100.5,
+      "drtg": 111.7
     }
   ]
 }

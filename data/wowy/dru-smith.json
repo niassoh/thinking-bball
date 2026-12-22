@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "MIA",
-  "gp": 70,
-  "generatedAt": "2026-10-02T03:53:02.511Z",
+  "gp": 13,
+  "generatedAt": "2026-12-22T19:46:58.390Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · MIA",
-      "minutes": 1141,
-      "poss": 2484.5,
-      "net": -3.3407124169853084
+      "sub": "2026–27 · MIA",
+      "minutes": 141,
+      "poss": 305,
+      "net": 9.3,
+      "ortg": 114.2,
+      "drtg": 104.9
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · MIA",
-      "minutes": 2800,
-      "poss": 6010.5,
-      "net": 4.558688960984943
+      "sub": "2026–27 · MIA",
+      "minutes": 1256,
+      "poss": 2627,
+      "net": 2.2,
+      "ortg": 118,
+      "drtg": 115.7
+    },
+    {
+      "label": "On, w/o Mitchell",
+      "sub": "2026–27 · MIA",
+      "minutes": 139,
+      "poss": 300,
+      "net": 11.8,
+      "ortg": 116.1,
+      "drtg": 104.3
     },
     {
       "label": "On, w/o Adebayo",
-      "sub": "2025–26 · MIA",
-      "minutes": 670,
-      "poss": 1490,
-      "net": -9.59731543624161
+      "sub": "2026–27 · MIA",
+      "minutes": 78,
+      "poss": 174,
+      "net": -1.7,
+      "ortg": 104.6,
+      "drtg": 106.3
     },
     {
-      "label": "On, w/o Jaquez Jr.",
-      "sub": "2025–26 · MIA",
-      "minutes": 271,
-      "poss": 578,
-      "net": -6.920415224913495
+      "label": "On, w/o Antetokounmpo",
+      "sub": "2026–27 · MIA",
+      "minutes": 59,
+      "poss": 126,
+      "net": 20.8,
+      "ortg": 119.2,
+      "drtg": 98.4
     },
     {
-      "label": "On, w/o Wiggins",
-      "sub": "2025–26 · MIA",
-      "minutes": 753,
-      "poss": 1638.5,
-      "net": 0.6103143118706134
-    },
-    {
-      "label": "Neither Smith nor Adebayo",
-      "sub": "2025–26 · MIA",
-      "minutes": 906,
-      "poss": 1971,
-      "net": 0.15220700152207
+      "label": "Neither Smith nor Mitchell",
+      "sub": "2026–27 · MIA",
+      "minutes": 272,
+      "poss": 581,
+      "net": -4,
+      "ortg": 111.1,
+      "drtg": 115.1
     }
   ]
 }

@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "ORL",
   "gp": 25,
-  "generatedAt": "2026-12-22T16:55:19.734Z",
+  "generatedAt": "2026-12-22T19:32:02.733Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · ORL",
       "minutes": 472,
       "poss": 941,
-      "net": 4.7
+      "net": 4.1,
+      "ortg": 114.8,
+      "drtg": 110.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · ORL",
       "minutes": 877,
       "poss": 1757,
-      "net": -1.1
+      "net": -0.4,
+      "ortg": 113.1,
+      "drtg": 113.5
     },
     {
       "label": "On, w/o Bane",
       "sub": "2026–27 · ORL",
       "minutes": 166,
       "poss": 324,
-      "net": 4
+      "net": 4.7,
+      "ortg": 113.6,
+      "drtg": 108.9
     },
     {
       "label": "On, w/o Carter Jr.",
       "sub": "2026–27 · ORL",
       "minutes": 356,
       "poss": 708,
-      "net": 4.8
+      "net": 4.3,
+      "ortg": 116.2,
+      "drtg": 111.9
     },
     {
       "label": "On, w/o Wagner",
       "sub": "2026–27 · ORL",
       "minutes": 217,
       "poss": 430,
-      "net": -3
+      "net": -3.3,
+      "ortg": 109.8,
+      "drtg": 113.1
     },
     {
       "label": "Neither Bitadze nor Bane",
       "sub": "2026–27 · ORL",
       "minutes": 266,
       "poss": 545,
-      "net": -7.3
+      "net": -7.3,
+      "ortg": 108.1,
+      "drtg": 115.4
     }
   ]
 }

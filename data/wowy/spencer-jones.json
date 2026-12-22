@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "DEN",
-  "gp": 64,
-  "generatedAt": "2026-10-02T05:39:41.475Z",
+  "gp": 12,
+  "generatedAt": "2026-12-22T19:29:14.822Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · DEN",
-      "minutes": 1417,
-      "poss": 2884.5,
-      "net": 0.034668053388802224
+      "sub": "2026–27 · DEN",
+      "minutes": 204,
+      "poss": 410,
+      "net": -14.9,
+      "ortg": 106.6,
+      "drtg": 121.5
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · DEN",
-      "minutes": 2569,
-      "poss": 5317,
-      "net": 7.917998871544103
-    },
-    {
-      "label": "On, w/o Murray",
-      "sub": "2025–26 · DEN",
-      "minutes": 430,
-      "poss": 882,
-      "net": -5.442176870748299
+      "sub": "2026–27 · DEN",
+      "minutes": 1102,
+      "poss": 2282,
+      "net": 3.4,
+      "ortg": 117.6,
+      "drtg": 114.2
     },
     {
       "label": "On, w/o Jokić",
-      "sub": "2025–26 · DEN",
-      "minutes": 761,
-      "poss": 1509.5,
-      "net": -6.757204372308712
+      "sub": "2026–27 · DEN",
+      "minutes": 92,
+      "poss": 173,
+      "net": -14.9,
+      "ortg": 114.5,
+      "drtg": 129.5
     },
     {
-      "label": "On, w/o Hardaway Jr.",
-      "sub": "2025–26 · DEN",
-      "minutes": 711,
-      "poss": 1436,
-      "net": -1.2534818941504178
+      "label": "On, w/o Murray",
+      "sub": "2026–27 · DEN",
+      "minutes": 118,
+      "poss": 240,
+      "net": -26.1,
+      "ortg": 100.4,
+      "drtg": 126.5
     },
     {
-      "label": "Neither Jones nor Murray",
-      "sub": "2025–26 · DEN",
-      "minutes": 904,
-      "poss": 1880,
-      "net": 2.074468085106383
+      "label": "On, w/o Braun",
+      "sub": "2026–27 · DEN",
+      "minutes": 151,
+      "poss": 298,
+      "net": -14.4,
+      "ortg": 108,
+      "drtg": 122.4
+    },
+    {
+      "label": "Neither Jones nor Jokić",
+      "sub": "2026–27 · DEN",
+      "minutes": 239,
+      "poss": 482,
+      "net": -9.6,
+      "ortg": 112.4,
+      "drtg": 122
     }
   ]
 }

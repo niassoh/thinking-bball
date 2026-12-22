@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "BOS",
-  "gp": 25,
-  "generatedAt": "2026-12-17T16:57:10.547Z",
+  "gp": 26,
+  "generatedAt": "2026-12-22T19:41:05.455Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · BOS",
-      "minutes": 598,
-      "poss": 1205,
-      "net": 15.1
+      "minutes": 609,
+      "poss": 1231,
+      "net": 16.3,
+      "ortg": 120.5,
+      "drtg": 104.2
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · BOS",
-      "minutes": 703,
-      "poss": 1398,
-      "net": 5
+      "minutes": 788,
+      "poss": 1574,
+      "net": 3.3,
+      "ortg": 115,
+      "drtg": 111.7
     },
     {
       "label": "On, w/o Tatum",
       "sub": "2026–27 · BOS",
       "minutes": 183,
-      "poss": 363,
-      "net": 10.5
+      "poss": 364,
+      "net": 9.6,
+      "ortg": 115.1,
+      "drtg": 105.5
     },
     {
       "label": "On, w/o White",
       "sub": "2026–27 · BOS",
-      "minutes": 201,
-      "poss": 416,
-      "net": 14.4
+      "minutes": 203,
+      "poss": 420,
+      "net": 14.8,
+      "ortg": 119.6,
+      "drtg": 104.8
     },
     {
       "label": "On, w/o Pritchard",
       "sub": "2026–27 · BOS",
-      "minutes": 332,
-      "poss": 673,
-      "net": 19.3
+      "minutes": 341,
+      "poss": 690,
+      "net": 22,
+      "ortg": 125.1,
+      "drtg": 103.2
     },
     {
       "label": "Neither Queta nor Tatum",
       "sub": "2026–27 · BOS",
-      "minutes": 274,
-      "poss": 534,
-      "net": 8.2
+      "minutes": 303,
+      "poss": 596,
+      "net": 6.6,
+      "ortg": 115.9,
+      "drtg": 109.3
     }
   ]
 }

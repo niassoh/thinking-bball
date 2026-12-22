@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "HOU",
   "gp": 29,
-  "generatedAt": "2026-12-22T16:52:02.595Z",
+  "generatedAt": "2026-12-22T19:30:15.469Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · HOU",
       "minutes": 698,
       "poss": 1440,
-      "net": 8.3
+      "net": 9.6,
+      "ortg": 119.4,
+      "drtg": 109.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · HOU",
       "minutes": 704,
       "poss": 1380,
-      "net": 9.4
+      "net": 8.8,
+      "ortg": 124,
+      "drtg": 115.2
     },
     {
       "label": "On, w/o Durant",
       "sub": "2026–27 · HOU",
       "minutes": 215,
       "poss": 422,
-      "net": 3.6
+      "net": 6,
+      "ortg": 119.2,
+      "drtg": 113.1
     },
     {
       "label": "On, w/o Smith Jr.",
       "sub": "2026–27 · HOU",
       "minutes": 384,
       "poss": 793,
-      "net": 7.1
+      "net": 7.1,
+      "ortg": 119.4,
+      "drtg": 112.4
     },
     {
       "label": "On, w/o Thompson",
       "sub": "2026–27 · HOU",
       "minutes": 361,
       "poss": 751,
-      "net": 15.7
+      "net": 14.9,
+      "ortg": 123.9,
+      "drtg": 109
     },
     {
       "label": "Neither Eason nor Durant",
       "sub": "2026–27 · HOU",
       "minutes": 214,
       "poss": 428,
-      "net": -2.6
+      "net": -1.2,
+      "ortg": 115.1,
+      "drtg": 116.3
     }
   ]
 }

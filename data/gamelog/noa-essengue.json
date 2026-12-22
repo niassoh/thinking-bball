@@ -1,13 +1,25 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-17T16:57:39.053Z",
+  "generatedAt": "2026-12-22T19:28:52.404Z",
   "recent": {
-    "start": "2026-11-17",
-    "end": "2026-12-16",
-    "games": 13,
-    "seasonGames": 25
+    "start": "2026-11-22",
+    "end": "2026-12-21",
+    "games": 12,
+    "seasonGames": 26
   },
   "games": [
+    {
+      "date": "2026-12-21",
+      "gameId": "0022600414",
+      "opp": "MIA",
+      "home": false,
+      "result": "L",
+      "pts": 9,
+      "reb": 5,
+      "ast": 0,
+      "ts": 56.3,
+      "oppRank": 8
+    },
     {
       "date": "2026-12-16",
       "gameId": "0022600375",
@@ -30,7 +42,7 @@
       "reb": 2,
       "ast": 2,
       "ts": 56.3,
-      "oppRank": 11
+      "oppRank": 8
     },
     {
       "date": "2026-12-13",
@@ -54,19 +66,7 @@
       "reb": 2,
       "ast": 0,
       "ts": 56.3,
-      "oppRank": 16
-    },
-    {
-      "date": "2026-12-07",
-      "gameId": "0022601214",
-      "opp": "BKN",
-      "home": true,
-      "result": "L",
-      "pts": 6,
-      "reb": 3,
-      "ast": 1,
-      "ts": 50,
-      "oppRank": 24
+      "oppRank": 14
     }
   ]
 }

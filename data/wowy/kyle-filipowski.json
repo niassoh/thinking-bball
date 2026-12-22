@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
+  "season": "2026-27",
   "team": "UTA",
-  "gp": 77,
-  "generatedAt": "2026-10-02T05:02:38.342Z",
+  "gp": 20,
+  "generatedAt": "2026-12-22T19:41:49.771Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · UTA",
-      "minutes": 1801,
-      "poss": 3833.5,
-      "net": -6.677970523020738
+      "sub": "2026–27 · UTA",
+      "minutes": 204,
+      "poss": 420,
+      "net": 0.8,
+      "ortg": 111.3,
+      "drtg": 110.6
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · UTA",
-      "minutes": 2165,
-      "poss": 4656.5,
-      "net": -9.341780307097606
-    },
-    {
-      "label": "On, w/o Bailey",
-      "sub": "2025–26 · UTA",
-      "minutes": 855,
-      "poss": 1811.5,
-      "net": -3.5881865857024566
+      "sub": "2026–27 · UTA",
+      "minutes": 1246,
+      "poss": 2606,
+      "net": -7.6,
+      "ortg": 109.7,
+      "drtg": 117.3
     },
     {
       "label": "On, w/o George",
-      "sub": "2025–26 · UTA",
-      "minutes": 1002,
-      "poss": 2142.5,
-      "net": -6.954492415402568
+      "sub": "2026–27 · UTA",
+      "minutes": 126,
+      "poss": 263,
+      "net": 4.1,
+      "ortg": 113.6,
+      "drtg": 109.5
     },
     {
-      "label": "On, w/o Sensabaugh",
-      "sub": "2025–26 · UTA",
-      "minutes": 987,
-      "poss": 2078.5,
-      "net": -6.254510464277123
+      "label": "On, w/o Bailey",
+      "sub": "2026–27 · UTA",
+      "minutes": 126,
+      "poss": 261,
+      "net": -5.7,
+      "ortg": 103.5,
+      "drtg": 109.2
     },
     {
-      "label": "Neither Filipowski nor Bailey",
-      "sub": "2025–26 · UTA",
-      "minutes": 1124,
-      "poss": 2425,
-      "net": -7.340206185567011
+      "label": "On, w/o Peterson",
+      "sub": "2026–27 · UTA",
+      "minutes": 108,
+      "poss": 229,
+      "net": 6.8,
+      "ortg": 109.1,
+      "drtg": 102.2
+    },
+    {
+      "label": "Neither Filipowski nor George",
+      "sub": "2026–27 · UTA",
+      "minutes": 342,
+      "poss": 724,
+      "net": -6.6,
+      "ortg": 107.2,
+      "drtg": 113.8
     }
   ]
 }

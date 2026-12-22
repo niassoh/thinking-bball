@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "LAC",
   "gp": 21,
-  "generatedAt": "2026-12-22T16:39:17.731Z",
+  "generatedAt": "2026-12-22T19:31:46.546Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAC",
       "minutes": 316,
       "poss": 659,
-      "net": -2.1
+      "net": -0.6,
+      "ortg": 111,
+      "drtg": 111.6
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAC",
       "minutes": 1038,
       "poss": 2125,
-      "net": -9.8
+      "net": -9.8,
+      "ortg": 108.3,
+      "drtg": 118.2
     },
     {
       "label": "On, w/o Garland",
       "sub": "2026–27 · LAC",
       "minutes": 243,
       "poss": 510,
-      "net": -0.4
-    },
-    {
-      "label": "On, w/o Gordon",
-      "sub": "2026–27 · LAC",
-      "minutes": 315,
-      "poss": 656,
-      "net": -1.5
+      "net": 1.3,
+      "ortg": 107.5,
+      "drtg": 106.2
     },
     {
       "label": "On, w/o Lopez",
       "sub": "2026–27 · LAC",
       "minutes": 186,
       "poss": 390,
-      "net": -7.9
+      "net": -7.4,
+      "ortg": 109,
+      "drtg": 116.4
+    },
+    {
+      "label": "On, w/o Gordon",
+      "sub": "2026–27 · LAC",
+      "minutes": 315,
+      "poss": 656,
+      "net": -0.2,
+      "ortg": 111.3,
+      "drtg": 111.5
     },
     {
       "label": "Neither Dick nor Garland",
       "sub": "2026–27 · LAC",
       "minutes": 241,
       "poss": 496,
-      "net": -9.1
+      "net": -6.9,
+      "ortg": 102,
+      "drtg": 109
     }
   ]
 }

@@ -1,50 +1,62 @@
 {
   "season": "2026-27",
   "team": "POR",
-  "gp": 1,
-  "generatedAt": "2026-10-22T10:10:00.835Z",
+  "gp": 7,
+  "generatedAt": "2026-12-22T19:46:43.935Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · POR",
-      "minutes": 15,
-      "poss": 34,
-      "net": 9
+      "minutes": 72,
+      "poss": 154,
+      "net": 0.6,
+      "ortg": 107.8,
+      "drtg": 107.2
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · POR",
-      "minutes": 33,
-      "poss": 64,
-      "net": 59.4
+      "minutes": 1325,
+      "poss": 2722,
+      "net": 2.5,
+      "ortg": 114.3,
+      "drtg": 111.8
     },
     {
-      "label": "On, w/o Cissoko",
+      "label": "On, w/o Camara",
       "sub": "2026–27 · POR",
-      "minutes": 3,
-      "poss": 8,
-      "net": 37.5
+      "minutes": 51,
+      "poss": 111,
+      "net": -7.1,
+      "ortg": 92,
+      "drtg": 99.1
     },
     {
-      "label": "On, w/o Lillard",
+      "label": "On, w/o Avdija",
       "sub": "2026–27 · POR",
-      "minutes": 15,
-      "poss": 33,
-      "net": 9.1
+      "minutes": 56,
+      "poss": 119,
+      "net": -19.9,
+      "ortg": 96.6,
+      "drtg": 116.5
     },
     {
-      "label": "On, w/o Morant",
+      "label": "On, w/o Clingan",
       "sub": "2026–27 · POR",
-      "minutes": 12,
-      "poss": 26,
-      "net": 0
+      "minutes": 64,
+      "poss": 135,
+      "net": -12,
+      "ortg": 98.5,
+      "drtg": 110.5
     },
     {
-      "label": "Neither Krejčí nor Cissoko",
+      "label": "Neither Krejčí nor Camara",
       "sub": "2026–27 · POR",
-      "minutes": 19,
-      "poss": 37,
-      "net": 86.5
+      "minutes": 422,
+      "poss": 869,
+      "net": -0.5,
+      "ortg": 113.7,
+      "drtg": 114.2
     }
   ]
 }

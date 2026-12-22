@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "NOP",
   "gp": 20,
-  "generatedAt": "2026-12-22T16:53:21.035Z",
+  "generatedAt": "2026-12-22T19:27:45.378Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · NOP",
       "minutes": 320,
       "poss": 670,
-      "net": -7.5
+      "net": -6.5,
+      "ortg": 109.3,
+      "drtg": 115.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · NOP",
       "minutes": 1193,
       "poss": 2478,
-      "net": -5.7
+      "net": -6.1,
+      "ortg": 111.5,
+      "drtg": 117.6
     },
     {
       "label": "On, w/o Fears",
       "sub": "2026–27 · NOP",
       "minutes": 87,
       "poss": 182,
-      "net": -8.8
+      "net": -3.8,
+      "ortg": 98.3,
+      "drtg": 102.2
     },
     {
       "label": "On, w/o Williamson",
       "sub": "2026–27 · NOP",
       "minutes": 139,
       "poss": 288,
-      "net": -18.8
+      "net": -14.1,
+      "ortg": 95.7,
+      "drtg": 109.9
     },
     {
       "label": "On, w/o Bey",
       "sub": "2026–27 · NOP",
       "minutes": 164,
       "poss": 351,
-      "net": 2.6
+      "net": 1.3,
+      "ortg": 109.3,
+      "drtg": 108
     },
     {
       "label": "Neither Matković nor Fears",
       "sub": "2026–27 · NOP",
       "minutes": 467,
       "poss": 965,
-      "net": -3.8
+      "net": -2,
+      "ortg": 111.8,
+      "drtg": 113.8
     }
   ]
 }

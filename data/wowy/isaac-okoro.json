@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "CHI",
   "gp": 29,
-  "generatedAt": "2026-12-22T16:41:57.195Z",
+  "generatedAt": "2026-12-22T19:35:48.797Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · CHI",
       "minutes": 737,
       "poss": 1532,
-      "net": -8.7
+      "net": -6.7,
+      "ortg": 111,
+      "drtg": 117.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · CHI",
       "minutes": 665,
       "poss": 1404,
-      "net": 0.7
+      "net": -1.5,
+      "ortg": 116.2,
+      "drtg": 117.8
     },
     {
       "label": "On, w/o Buzelis",
       "sub": "2026–27 · CHI",
       "minutes": 298,
       "poss": 620,
-      "net": -6
+      "net": -3.8,
+      "ortg": 107.5,
+      "drtg": 111.3
     },
     {
       "label": "On, w/o Giddey",
       "sub": "2026–27 · CHI",
       "minutes": 267,
       "poss": 556,
-      "net": -12.4
+      "net": -7.2,
+      "ortg": 104.8,
+      "drtg": 112
     },
     {
       "label": "On, w/o Smith",
       "sub": "2026–27 · CHI",
       "minutes": 362,
       "poss": 759,
-      "net": -8
+      "net": -6.4,
+      "ortg": 106.8,
+      "drtg": 113.2
     },
     {
       "label": "Neither Okoro nor Buzelis",
       "sub": "2026–27 · CHI",
       "minutes": 285,
       "poss": 589,
-      "net": 5.8
+      "net": 3.8,
+      "ortg": 117.5,
+      "drtg": 113.7
     }
   ]
 }

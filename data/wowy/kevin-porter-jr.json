@@ -1,50 +1,62 @@
 {
-  "season": "2025-26",
-  "team": "MIL",
-  "gp": 38,
-  "generatedAt": "2026-10-02T04:04:42.923Z",
+  "season": "2026-27",
+  "team": "ORL",
+  "gp": 9,
+  "generatedAt": "2026-12-22T19:35:43.450Z",
   "rows": [
     {
       "label": "Team, he’s on",
-      "sub": "2025–26 · MIL",
-      "minutes": 1261,
-      "poss": 2559.5,
-      "net": -4.180504004688416
+      "sub": "2026–27 · ORL",
+      "minutes": 167,
+      "poss": 338,
+      "net": 10.9,
+      "ortg": 115.3,
+      "drtg": 104.5
     },
     {
       "label": "Team, he’s off",
-      "sub": "2025–26 · MIL",
-      "minutes": 2690,
-      "poss": 5475.5,
-      "net": -7.341795269838371
+      "sub": "2026–27 · ORL",
+      "minutes": 1182,
+      "poss": 2360,
+      "net": -0.3,
+      "ortg": 113.5,
+      "drtg": 113.7
     },
     {
-      "label": "On, w/o Rollins",
-      "sub": "2025–26 · MIL",
-      "minutes": 564,
-      "poss": 1135,
-      "net": -9.691629955947137
+      "label": "On, w/o Bane",
+      "sub": "2026–27 · ORL",
+      "minutes": 84,
+      "poss": 166,
+      "net": 3.5,
+      "ortg": 111.4,
+      "drtg": 107.9
     },
     {
-      "label": "On, w/o Green",
-      "sub": "2025–26 · MIL",
-      "minutes": 492,
-      "poss": 981,
-      "net": -19.367991845056064
+      "label": "On, w/o Carter Jr.",
+      "sub": "2026–27 · ORL",
+      "minutes": 108,
+      "poss": 215,
+      "net": 4.2,
+      "ortg": 107,
+      "drtg": 102.8
     },
     {
-      "label": "On, w/o Turner",
-      "sub": "2025–26 · MIL",
-      "minutes": 581,
-      "poss": 1158,
-      "net": -4.404145077720207
+      "label": "On, w/o Wagner",
+      "sub": "2026–27 · ORL",
+      "minutes": 119,
+      "poss": 243,
+      "net": 11.4,
+      "ortg": 118.9,
+      "drtg": 107.4
     },
     {
-      "label": "Neither Porter Jr. nor Rollins",
-      "sub": "2025–26 · MIL",
-      "minutes": 1011,
-      "poss": 2055.5,
-      "net": -10.89759182680613
+      "label": "Neither Porter Jr. nor Bane",
+      "sub": "2026–27 · ORL",
+      "minutes": 347,
+      "poss": 703,
+      "net": -4.3,
+      "ortg": 109.8,
+      "drtg": 114.2
     }
   ]
 }

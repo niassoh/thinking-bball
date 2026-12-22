@@ -2,49 +2,61 @@
   "season": "2026-27",
   "team": "WAS",
   "gp": 28,
-  "generatedAt": "2026-12-22T16:54:26.823Z",
+  "generatedAt": "2026-12-22T19:32:57.372Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · WAS",
       "minutes": 735,
       "poss": 1511,
-      "net": -6
+      "net": -4.6,
+      "ortg": 111.4,
+      "drtg": 116
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · WAS",
       "minutes": 667,
       "poss": 1346,
-      "net": -7.1
+      "net": -8.9,
+      "ortg": 109.2,
+      "drtg": 118.1
     },
     {
       "label": "On, w/o Young",
       "sub": "2026–27 · WAS",
       "minutes": 125,
       "poss": 258,
-      "net": -25.6
+      "net": -16.2,
+      "ortg": 113.3,
+      "drtg": 129.5
     },
     {
       "label": "On, w/o George",
       "sub": "2026–27 · WAS",
       "minutes": 137,
       "poss": 298,
-      "net": -16.1
+      "net": -10.9,
+      "ortg": 104.5,
+      "drtg": 115.4
     },
     {
       "label": "On, w/o Davis",
       "sub": "2026–27 · WAS",
       "minutes": 307,
       "poss": 622,
-      "net": -9
+      "net": -7.2,
+      "ortg": 107.6,
+      "drtg": 114.8
     },
     {
       "label": "Neither Sarr nor Young",
       "sub": "2026–27 · WAS",
       "minutes": 286,
       "poss": 567,
-      "net": -6
+      "net": -4.6,
+      "ortg": 108.3,
+      "drtg": 113
     }
   ]
 }
