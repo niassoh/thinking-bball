@@ -1,6 +1,6 @@
 const test = require('node:test')
 const assert = require('node:assert')
-const { lineupProfile, teamUnits, league, poolFloor, pickRange, rankAmong, possessions, POOL_MAX } = require('../lib/lineups')
+const { lineupProfile, teamUnits, league, poolFloor, pickRange, rankAmong, possessions, shareFrom, POOL_MAX } = require('../lib/lineups')
 
 const L = (ids, minutes, poss, plusMinus) => ({ ids: ids.split(''), seconds: minutes * 60, offPoss: poss, defPoss: poss, plusMinus })
 const FLOORS = { 2: 100, 3: 250, 4: 100, 5: 100 }
@@ -146,4 +146,12 @@ test('lineups: a player\'s possessions sum his lineups across teams, on either s
   assert.strictEqual(recent.get('A'), 6)
   assert.strictEqual(possessions(docs.slice(1), c => c.to < '2025-03-01').get('A'), 40)
   assert.strictEqual(recent.has('F'), false)
+})
+
+test('lineups: a chunk across the date counts on each side by its days there', () => {
+  const c = { from: '2025-03-01', to: '2025-03-10', lineups: [L('ABCDE', 10, 40, 0)] }
+  assert.strictEqual(shareFrom(c, '2025-03-01'), 1)
+  assert.strictEqual(shareFrom(c, '2025-03-11'), 0)
+  assert.strictEqual(shareFrom(c, '2025-03-10'), 0.1)
+  assert.strictEqual(possessions([{ chunks: [c] }], x => shareFrom(x, '2025-03-04')).get('A'), 28)
 })
