@@ -1,7 +1,7 @@
 {
   "team": "DEN",
   "season": "2026-27",
-  "generatedAt": "2026-12-20T13:04:58.705Z",
+  "generatedAt": "2026-12-22T13:04:28.082Z",
   "rows": [
     {
       "pos": "PG",
@@ -88,15 +88,15 @@
       "pos": "PF",
       "players": [
         {
-          "name": "Derrick Jones Jr.",
-          "slug": "derrick-jones-jr",
-          "espnId": "3936099",
-          "status": null
-        },
-        {
           "name": "Rui Hachimura",
           "slug": "rui-hachimura",
           "espnId": "4066648",
+          "status": null
+        },
+        {
+          "name": "Derrick Jones Jr.",
+          "slug": "derrick-jones-jr",
+          "espnId": "3936099",
           "status": null
         },
         {
