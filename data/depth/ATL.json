@@ -1,7 +1,7 @@
 {
   "team": "ATL",
   "season": "2026-27",
-  "generatedAt": "2026-12-19T13:05:07.127Z",
+  "generatedAt": "2026-12-23T13:06:52.426Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,12 +13,6 @@
           "status": null
         },
         {
-          "name": "Aaron Wiggins",
-          "slug": "aaron-wiggins",
-          "espnId": "4397183",
-          "status": "OUT"
-        },
-        {
           "name": "Nickeil Alexander-Walker",
           "slug": "nickeil-alexander-walker",
           "espnId": "4278039",
@@ -28,6 +22,12 @@
           "name": "Dyson Daniels",
           "slug": "dyson-daniels",
           "espnId": "4869342",
+          "status": null
+        },
+        {
+          "name": "RayJ Dennis",
+          "slug": "rayj-dennis",
+          "espnId": "4431941",
           "status": null
         }
       ]
@@ -54,10 +54,10 @@
           "status": null
         },
         {
-          "name": "Aaron Wiggins",
-          "slug": "aaron-wiggins",
-          "espnId": "4397183",
-          "status": "OUT"
+          "name": "Luguentz Dort",
+          "slug": "luguentz-dort",
+          "espnId": "4397020",
+          "status": null
         }
       ]
     },
@@ -77,15 +77,15 @@
           "status": null
         },
         {
-          "name": "Aaron Wiggins",
-          "slug": "aaron-wiggins",
-          "espnId": "4397183",
-          "status": "OUT"
-        },
-        {
           "name": "Corey Kispert",
           "slug": "corey-kispert",
           "espnId": "4280151",
+          "status": null
+        },
+        {
+          "name": "Nickeil Alexander-Walker",
+          "slug": "nickeil-alexander-walker",
+          "espnId": "4278039",
           "status": null
         }
       ]
@@ -112,10 +112,10 @@
           "status": null
         },
         {
-          "name": "Aaron Wiggins",
-          "slug": "aaron-wiggins",
-          "espnId": "4397183",
-          "status": "OUT"
+          "name": "Corey Kispert",
+          "slug": "corey-kispert",
+          "espnId": "4280151",
+          "status": null
         }
       ]
     },

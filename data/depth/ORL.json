@@ -1,7 +1,7 @@
 {
   "team": "ORL",
   "season": "2026-27",
-  "generatedAt": "2026-12-22T13:04:33.919Z",
+  "generatedAt": "2026-12-23T13:06:59.183Z",
   "rows": [
     {
       "pos": "PG",
@@ -36,9 +36,9 @@
       "pos": "SG",
       "players": [
         {
-          "name": "Anthony Black",
-          "slug": "anthony-black",
-          "espnId": "4712849",
+          "name": "Desmond Bane",
+          "slug": "desmond-bane",
+          "espnId": "4066320",
           "status": null
         },
         {
@@ -48,9 +48,9 @@
           "status": null
         },
         {
-          "name": "Desmond Bane",
-          "slug": "desmond-bane",
-          "espnId": "4066320",
+          "name": "Anthony Black",
+          "slug": "anthony-black",
+          "espnId": "4712849",
           "status": null
         },
         {
@@ -65,9 +65,15 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Desmond Bane",
-          "slug": "desmond-bane",
-          "espnId": "4066320",
+          "name": "Tristan da Silva",
+          "slug": "tristan-da-silva",
+          "espnId": "4702382",
+          "status": null
+        },
+        {
+          "name": "Anthony Black",
+          "slug": "anthony-black",
+          "espnId": "4712849",
           "status": null
         },
         {
@@ -77,22 +83,22 @@
           "status": null
         },
         {
-          "name": "Tristan da Silva",
-          "slug": "tristan-da-silva",
-          "espnId": "4702382",
+          "name": "Desmond Bane",
+          "slug": "desmond-bane",
+          "espnId": "4066320",
           "status": null
-        },
-        {
-          "name": "Franz Wagner",
-          "slug": "franz-wagner",
-          "espnId": "4566434",
-          "status": "OUT"
         }
       ]
     },
     {
       "pos": "PF",
       "players": [
+        {
+          "name": "Wendell Carter Jr.",
+          "slug": "wendell-carter-jr",
+          "espnId": "4277847",
+          "status": null
+        },
         {
           "name": "Tristan da Silva",
           "slug": "tristan-da-silva",
@@ -110,24 +116,12 @@
           "slug": "jamal-cain",
           "espnId": "4278572",
           "status": null
-        },
-        {
-          "name": "Wendell Carter Jr.",
-          "slug": "wendell-carter-jr",
-          "espnId": "4277847",
-          "status": null
         }
       ]
     },
     {
       "pos": "C",
       "players": [
-        {
-          "name": "Wendell Carter Jr.",
-          "slug": "wendell-carter-jr",
-          "espnId": "4277847",
-          "status": null
-        },
         {
           "name": "Nikola Vucevic",
           "slug": "nikola-vucevic",
@@ -138,6 +132,12 @@
           "name": "Colin Castleton",
           "slug": "colin-castleton",
           "espnId": "4397204",
+          "status": null
+        },
+        {
+          "name": "Wendell Carter Jr.",
+          "slug": "wendell-carter-jr",
+          "espnId": "4277847",
           "status": null
         },
         {

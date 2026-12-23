@@ -1,5 +1,11 @@
 [
   {
+    "slug": "aaron-wiggins",
+    "status": "OUT",
+    "team": "Atlanta Hawks",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "mouhamed-gueye",
     "status": "OUT",
     "team": "Atlanta Hawks",
@@ -45,12 +51,6 @@
     "slug": "nae-qwan-tomlin",
     "status": "OUT",
     "team": "Cleveland Cavaliers",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "sergio-de-larrea",
-    "status": "OUT",
-    "team": "Dallas Mavericks",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -210,6 +210,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "franz-wagner",
+    "status": "OUT",
+    "team": "Orlando Magic",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "goga-bitadze",
     "status": "OUT",
     "team": "Orlando Magic",
@@ -229,7 +235,7 @@
   },
   {
     "slug": "rayan-rupert",
-    "status": "OUT",
+    "status": "DTD",
     "team": "Philadelphia 76ers",
     "reason": "injured but not on a depth chart"
   },
@@ -252,6 +258,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "damian-lillard",
+    "status": "OUT",
+    "team": "Portland Trail Blazers",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "vit-krejci",
     "status": "OUT",
     "team": "Portland Trail Blazers",
@@ -264,9 +276,21 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "daeqwon-plowden",
+    "status": "DTD",
+    "team": "Sacramento Kings",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "ben-simmons",
     "status": "OUT",
     "team": "Sacramento Kings",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "maliq-brown",
+    "status": "DTD",
+    "team": "San Antonio Spurs",
     "reason": "injured but not on a depth chart"
   },
   {
