@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "TOR",
-  "gp": 28,
-  "generatedAt": "2026-12-22T16:44:13.607Z",
+  "gp": 30,
+  "generatedAt": "2026-12-24T16:54:58.874Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · TOR",
-      "minutes": 878,
-      "poss": 1756,
-      "net": -0.3
+      "minutes": 930,
+      "poss": 1862,
+      "net": -1.6
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · TOR",
-      "minutes": 471,
-      "poss": 955,
-      "net": 1.8
+      "minutes": 515,
+      "poss": 1042,
+      "net": -0.3
     },
     {
       "label": "On, w/o Quickley",
       "sub": "2026–27 · TOR",
-      "minutes": 329,
-      "poss": 668,
-      "net": -2.1
-    },
-    {
-      "label": "On, w/o Barnes",
-      "sub": "2026–27 · TOR",
-      "minutes": 443,
-      "poss": 876,
-      "net": -5.6
+      "minutes": 349,
+      "poss": 712,
+      "net": -6.3
     },
     {
       "label": "On, w/o Shead",
       "sub": "2026–27 · TOR",
-      "minutes": 482,
-      "poss": 953,
-      "net": -0.7
+      "minutes": 501,
+      "poss": 992,
+      "net": -0.6
+    },
+    {
+      "label": "On, w/o Barnes",
+      "sub": "2026–27 · TOR",
+      "minutes": 494,
+      "poss": 983,
+      "net": -7.4
     },
     {
       "label": "Neither Walter nor Quickley",
       "sub": "2026–27 · TOR",
-      "minutes": 209,
-      "poss": 428,
-      "net": 6.3
+      "minutes": 228,
+      "poss": 465,
+      "net": 4.3
     }
   ]
 }
