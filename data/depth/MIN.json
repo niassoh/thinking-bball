@@ -1,7 +1,7 @@
 {
   "team": "MIN",
   "season": "2026-27",
-  "generatedAt": "2026-12-24T13:04:03.076Z",
+  "generatedAt": "2026-12-25T13:03:42.043Z",
   "rows": [
     {
       "pos": "PG",
@@ -22,13 +22,13 @@
           "name": "Bones Hyland",
           "slug": "bones-hyland",
           "espnId": "4592492",
-          "status": null
+          "status": "OUT"
         },
         {
-          "name": "Zyon Pullin",
-          "slug": "zyon-pullin",
-          "espnId": "4592979",
-          "status": null
+          "name": "Donte DiVincenzo",
+          "slug": "donte-divincenzo",
+          "espnId": "3934673",
+          "status": "OUT"
         }
       ]
     },
@@ -45,7 +45,7 @@
           "name": "Bones Hyland",
           "slug": "bones-hyland",
           "espnId": "4592492",
-          "status": null
+          "status": "OUT"
         },
         {
           "name": "Terrence Shannon Jr.",
@@ -54,10 +54,10 @@
           "status": "OUT"
         },
         {
-          "name": "Jaylen Clark",
-          "slug": "jaylen-clark",
-          "espnId": "4432247",
-          "status": null
+          "name": "Donte DiVincenzo",
+          "slug": "donte-divincenzo",
+          "espnId": "3934673",
+          "status": "OUT"
         }
       ]
     },
@@ -68,7 +68,13 @@
           "name": "Jonathan Kuminga",
           "slug": "jonathan-kuminga",
           "espnId": "4433247",
-          "status": null
+          "status": "DTD"
+        },
+        {
+          "name": "Donte DiVincenzo",
+          "slug": "donte-divincenzo",
+          "espnId": "3934673",
+          "status": "OUT"
         },
         {
           "name": "Zyon Pullin",
@@ -80,12 +86,6 @@
           "name": "Jaden McDaniels",
           "slug": "jaden-mcdaniels",
           "espnId": "4431671",
-          "status": null
-        },
-        {
-          "name": "Ayo Dosunmu",
-          "slug": "ayo-dosunmu",
-          "espnId": "4397002",
           "status": null
         }
       ]
@@ -109,7 +109,7 @@
           "name": "Jonathan Kuminga",
           "slug": "jonathan-kuminga",
           "espnId": "4433247",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Terrence Shannon Jr.",
