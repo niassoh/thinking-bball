@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "MIN",
   "gp": 30,
-  "generatedAt": "2026-12-24T16:56:42.240Z",
+  "generatedAt": "2026-12-26T13:36:13.417Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -14,16 +14,9 @@
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIN",
-      "minutes": 527,
-      "poss": 1107,
-      "net": 9.6
-    },
-    {
-      "label": "On, w/o Dosunmu",
-      "sub": "2026–27 · MIN",
-      "minutes": 262,
-      "poss": 533,
-      "net": 6.9
+      "minutes": 575,
+      "poss": 1206,
+      "net": 8.2
     },
     {
       "label": "On, w/o McDaniels",
@@ -33,6 +26,13 @@
       "net": 4.4
     },
     {
+      "label": "On, w/o Dosunmu",
+      "sub": "2026–27 · MIN",
+      "minutes": 262,
+      "poss": 533,
+      "net": 6.9
+    },
+    {
       "label": "On, w/o Gobert",
       "sub": "2026–27 · MIN",
       "minutes": 278,
@@ -40,11 +40,11 @@
       "net": 7.5
     },
     {
-      "label": "Neither Kuminga nor Dosunmu",
+      "label": "Neither Kuminga nor McDaniels",
       "sub": "2026–27 · MIN",
-      "minutes": 204,
-      "poss": 430,
-      "net": 6.8
+      "minutes": 238,
+      "poss": 489,
+      "net": 1.8
     }
   ]
 }
