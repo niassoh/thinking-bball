@@ -28,7 +28,7 @@
 const fs = require('fs')
 const path = require('path')
 const { teamboard, SEASONS: TEAMBOARD_SEASONS, UNIT_SEASONS } = require('../lib/teamboard')
-const { teamUnitsDoc, unitsDoc, buildProfile, shotDotsOf, footprintDoc, lonestarDoc, leaderboard, leaderboardDelta, leaderboardRecent, leaderboardSeasons, playerIndex, teamList, distribution, lineupLeague, lineupSeasons, aliasSlugs } = require('../lib/profile')
+const { teamUnitsDoc, unitsDoc, rolesDoc, buildProfile, shotDotsOf, footprintDoc, lonestarDoc, leaderboard, leaderboardDelta, leaderboardRecent, leaderboardSeasons, playerIndex, teamList, distribution, lineupLeague, lineupSeasons, aliasSlugs } = require('../lib/profile')
 const { glossaryDoc, carryoverDoc } = require('../lib/glossary')
 const { ALL_STATS, statKey } = require('../lib/stats')
 
@@ -72,6 +72,11 @@ const exportStatic = out => {
       if (!doc) continue
       fs.mkdirSync(path.join(api, 'units', season), { recursive: true })
       write(`units/${season}/${team}.json`, doc)
+      const roles = rolesDoc(season, team)
+      if (roles) {
+        fs.mkdirSync(path.join(api, 'roles', season), { recursive: true })
+        write(`roles/${season}/${team}.json`, roles)
+      }
     }
   }
   write('teamboard/index.json', { seasons: boards, units: unitSeasons })

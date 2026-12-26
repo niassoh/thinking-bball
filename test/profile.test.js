@@ -3,7 +3,7 @@ const assert = require('node:assert')
 const { slugify, loadSheet, regularSeasonKeys, seasonFromKey: seasonOf, num } = require('../lib/players')
 const { percentileOf } = require('../lib/percentile')
 const { ALL_STATS, RELATIVE, SHIFT_STATS } = require('../lib/stats')
-const { buildProfile, unitsDoc, footprintOf, leaderboard, leaderboardDelta, leaderboardRecent, lonestarDoc, playerIndex, teamList, distribution, lineupLeague, weightedMean, pullOffsets, fillWindows } = require('../lib/profile')
+const { buildProfile, unitsDoc, rolesDoc, footprintOf, leaderboard, leaderboardDelta, leaderboardRecent, lonestarDoc, playerIndex, teamList, distribution, lineupLeague, weightedMean, pullOffsets, fillWindows } = require('../lib/profile')
 
 // An illustrated portrait, as approved or in its jersey layers (lib/jerseys.js).
 const ILLUSTRATED = ['portrait', 'jersey']
@@ -138,6 +138,20 @@ test('units view: each player carries his position that season, as the rotation 
   const pos = Object.fromEntries(unitsDoc('1996-97', 'HOU').players.map(p => [p.name, p.pos]))
   assert.strictEqual(pos['Hakeem Olajuwon'], 5)
   assert.strictEqual(pos['Matt Maloney'], 1)
+})
+
+test('role combos: every five a team used, with its players’ roles that season', () => {
+  const doc = rolesDoc('2024-25', 'BOS')
+  const units = unitsDoc('2024-25', 'BOS')
+  assert.ok(doc.lineups.every(l => l.length === 11))
+  assert.ok(doc.lineups.length > units.units[5].length)
+  assert.strictEqual(doc.lineups.reduce((a, l) => a + l[8], 0), units.total.t[0])
+  // The mixes hold every lineup's counts.
+  assert.deepStrictEqual(doc.mixes.reduce((a, m) => a.map((v, i) => v + m[i])), [...units.total.t, ...units.total.o])
+  assert.match(doc.players.find(p => p.name === 'Jayson Tatum').role, /Creator/)
+  assert.strictEqual(rolesDoc('2024-25', 'SEA'), null)
+  // No NBA id in the bios, so found by name.
+  assert.match(rolesDoc('2025-26', 'ORL').players.find(p => p.name === 'Noah Penda').role, /Spot-Up/)
 })
 
 test('profile: depth chart flags which players have a profile', () => {

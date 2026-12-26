@@ -311,6 +311,15 @@ app.get('/api/units/:season/:team', (req, res) => {
   res.json(doc);
 });
 
+// The units view's role combos: a team-season's five-man lineups and its players' roles.
+app.get('/api/roles/:season/:team', (req, res) => {
+  const doc = /^\d{4}-\d{2}$/.test(req.params.season) && /^[A-Z]{3}$/.test(req.params.team) ? profile.rolesDoc(req.params.season, req.params.team) : null;
+  if (!doc) {
+    return res.status(404).json({ message: 'No lineups for that team and season' });
+  }
+  res.json(doc);
+});
+
 // Playoffs mode reads the same documents under /api/playoffs/ (built from the playoff
 // sheet's runs); the player list and teams are shared.
 const seasonType = req => (req.path.startsWith('/api/playoffs/') ? 'playoffs' : 'regular');
