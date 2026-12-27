@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "DAL",
-  "gp": 26,
-  "generatedAt": "2026-12-24T16:51:45.688Z",
+  "gp": 27,
+  "generatedAt": "2026-12-27T13:44:51.335Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · DAL",
-      "minutes": 437,
-      "poss": 894,
-      "net": -0.4
+      "minutes": 459,
+      "poss": 939,
+      "net": 0.6
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DAL",
-      "minutes": 955,
-      "poss": 1960,
-      "net": 3.9
+      "minutes": 981,
+      "poss": 2007,
+      "net": 3.7
     },
     {
       "label": "On, w/o Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 173,
-      "poss": 348,
-      "net": -17.3
-    },
-    {
-      "label": "On, w/o Risacher",
-      "sub": "2026–27 · DAL",
-      "minutes": 243,
-      "poss": 479,
-      "net": 1.9
+      "minutes": 177,
+      "poss": 356,
+      "net": -17.7
     },
     {
       "label": "On, w/o Gafford",
       "sub": "2026–27 · DAL",
-      "minutes": 229,
-      "poss": 473,
-      "net": -5.1
+      "minutes": 240,
+      "poss": 497,
+      "net": -5.4
+    },
+    {
+      "label": "On, w/o Risacher",
+      "sub": "2026–27 · DAL",
+      "minutes": 258,
+      "poss": 509,
+      "net": 4.3
     },
     {
       "label": "Neither Christie nor Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 234,
-      "poss": 470,
-      "net": -1.9
+      "minutes": 238,
+      "poss": 476,
+      "net": -1.3
     }
   ]
 }

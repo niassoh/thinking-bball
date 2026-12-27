@@ -48,12 +48,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "caleb-wilson",
-    "status": "OUT",
-    "team": "Chicago Bulls",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "nae-qwan-tomlin",
     "status": "OUT",
     "team": "Cleveland Cavaliers",
@@ -62,12 +56,6 @@
   {
     "slug": "tobi-lawal",
     "status": "DTD",
-    "team": "Dallas Mavericks",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "tarik-biberovic",
-    "status": "OUT",
     "team": "Dallas Mavericks",
     "reason": "injured but not on a depth chart"
   },
@@ -138,6 +126,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "cameron-carr",
+    "status": "DTD",
+    "team": "Los Angeles Lakers",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "karim-lopez",
     "status": "OUT",
     "team": "Memphis Grizzlies",
@@ -175,7 +169,7 @@
   },
   {
     "slug": "jaylen-clark",
-    "status": "DTD",
+    "status": "OUT",
     "team": "Minnesota Timberwolves",
     "reason": "injured but not on a depth chart"
   },
@@ -183,12 +177,6 @@
     "slug": "anthony-edwards",
     "status": "OUT",
     "team": "Minnesota Timberwolves",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "karlo-matkovic",
-    "status": "OUT",
-    "team": "New Orleans Pelicans",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -223,7 +211,7 @@
   },
   {
     "slug": "jase-richardson",
-    "status": "OUT",
+    "status": "DTD",
     "team": "Orlando Magic",
     "reason": "injured but not on a depth chart"
   },

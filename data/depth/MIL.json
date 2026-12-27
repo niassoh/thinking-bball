@@ -1,7 +1,7 @@
 {
   "team": "MIL",
   "season": "2026-27",
-  "generatedAt": "2026-12-26T18:01:34.167Z",
+  "generatedAt": "2026-12-27T13:04:04.732Z",
   "rows": [
     {
       "pos": "PG",
@@ -39,7 +39,7 @@
           "name": "Tyler Herro",
           "slug": "tyler-herro",
           "espnId": "4395725",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "AJ Green",
@@ -74,7 +74,7 @@
           "name": "Nate Ament",
           "slug": "nate-ament",
           "espnId": "5164559",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Caris LeVert",
@@ -86,7 +86,7 @@
           "name": "Ousmane Dieng",
           "slug": "ousmane-dieng",
           "espnId": "4997526",
-          "status": null
+          "status": "OUT"
         }
       ]
     },
@@ -97,25 +97,25 @@
           "name": "Kyle Kuzma",
           "slug": "kyle-kuzma",
           "espnId": "3134907",
-          "status": null
+          "status": "OUT"
         },
         {
           "name": "Ousmane Dieng",
           "slug": "ousmane-dieng",
           "espnId": "4997526",
-          "status": null
+          "status": "OUT"
         },
         {
           "name": "Nate Ament",
           "slug": "nate-ament",
           "espnId": "5164559",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Kel'el Ware",
           "slug": "kel-el-ware",
           "espnId": "5105623",
-          "status": null
+          "status": "DTD"
         }
       ]
     },
@@ -126,7 +126,7 @@
           "name": "Kel'el Ware",
           "slug": "kel-el-ware",
           "espnId": "5105623",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Pete Nance",
@@ -144,7 +144,7 @@
           "name": "Ousmane Dieng",
           "slug": "ousmane-dieng",
           "espnId": "4997526",
-          "status": null
+          "status": "OUT"
         }
       ]
     }
