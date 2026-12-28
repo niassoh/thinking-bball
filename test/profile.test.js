@@ -66,6 +66,24 @@ test('pullOffsets measures each season key against the latest pull', () => {
   assert.strictEqual(latestEndYear, 2025)
 })
 
+test('categories are the file\'s: its names, its order, every column it files under one', () => {
+  const { tabsOf, TABS, LOWER_BETTER } = require('../lib/stats')
+  assert.deepStrictEqual(tabsOf(['Player', 'Tm', 'LIFT', 'New stat', 'Pts 75', 'More LIFT', 'percLIFT'], ['Category', 'None', 'Impact', 'New Cat', 'Offense', 'Impact']),
+    [['impact', 'Impact', [['LIFT', 'LIFT'], ['More LIFT', 'More LIFT']]], ['new-cat', 'New Cat', [['New stat', 'New stat']]], ['offense', 'Offense', [['Pts / 75', 'Pts 75']]]])
+  const { header, category } = loadSheet(regularSeasonKeys().pop())
+  assert.deepStrictEqual(TABS.flatMap(([, name, rows]) => rows.map(([, column]) => [column, name])).sort(), header.map((h, i) => [h, category[i]]).filter(([h, c]) => c && c !== 'None' && h !== 'Player').sort())
+  assert.ok(LOWER_BETTER.has('cTOV%') && !LOWER_BETTER.has('LIFT'))
+})
+
+test('CORP adds up over his seasons, and the season being played has none yet', () => {
+  const p = buildProfile('nikola-jokic')
+  const { vals, career, sum } = p.stats.CORP
+  assert.strictEqual(sum, true)
+  assert.ok(Math.abs(career - vals.reduce((a, v) => a + (v ? v.n : 0), 0)) < 1e-3)
+  assert.ok(career > 100)
+  assert.strictEqual(leaderboard('2025-26').stats.CORP.sum, true)
+})
+
 test('every mapped stat column exists in the latest season pull', () => {
   const keys = regularSeasonKeys()
   const header = loadSheet(keys[keys.length - 1]).header
@@ -606,7 +624,7 @@ test("footprint: teammates' stats leave his own shots out (Giannis's teammates s
 
 test('leaderboard: a season\'s players with each stat as their profiles show it, and Footprint\'s swings in the regular season', () => {
   const d = leaderboard('2025-26')
-  assert.deepStrictEqual(d.groups.map(g => g.id), ['impact', 'creation', 'offense', 'rim', 'shooting', 'adv-shooting', 'defense', 'man-defense', 'team', 'transition', 'half-court', 'footprint', 'lonestar', 'lonestar-duo'])
+  assert.deepStrictEqual(d.groups.map(g => g.id), ['impact', 'creation', 'offense', 'rim', 'shooting', 'adv-shooting', 'defense', 'man-defense', 'team', 'transition', 'half-court', 'adj-factors', 'footprint', 'lonestar', 'lonestar-duo'])
   // Every group's stats and their sides (Lonestar's on and off), then the hidden
   // single-season rim-defense columns and Footprint's span weights (in no group).
   const hidden = d.labels.filter(l => !d.groups.some(g => g.stats.some(x => x === l || (d.stats[x].sub || []).includes(l))))
@@ -744,7 +762,7 @@ test('leaderboard recent: the last 30 days as the sheet scoped them, with the st
     assert.ok(doc.players.every(p => p.v[top] === null || (p.p[top] >= 0 && p.p[top] <= 100)))
   }
   // Ben's DEV-only categories too: the window is the production sheet's.
-  assert.deepStrictEqual(doc.groups.filter(g => g.na).map(g => g.id), ['adv-shooting', 'man-defense', 'team', 'transition', 'half-court', 'footprint', 'lonestar'])
+  assert.deepStrictEqual(doc.groups.filter(g => g.na).map(g => g.id), ['adv-shooting', 'man-defense', 'team', 'transition', 'half-court', 'adj-factors', 'footprint', 'lonestar'])
   assert.strictEqual(doc.stats.LIFT.na, true)
   assert.ok(!doc.stats.BPM.na)
 })

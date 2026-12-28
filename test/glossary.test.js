@@ -11,6 +11,8 @@ test('the glossary: every category\'s stats, and no 1-for-1 shooting record', ()
   // wide-open 3s was one make).
   assert.ok(d.stats['Wide Open 3%'].record.v < 70)
   assert.ok(d.stats['FT%'].record.v < 100)
+  // CORP adds up: a five-season run is worth more than a three.
+  assert.ok(d.stats.CORP.runs[5][0].v > d.stats.CORP.runs[3][0].v && d.stats.CORP.runs[3][0].v > d.stats.CORP.record.v)
   // The five best runs of each length, best first, each with a face to show.
   assert.deepStrictEqual(d.peaks, [3, 5, 7])
   for (const n of d.peaks) {
