@@ -8,7 +8,8 @@
 # it on waking. It doesn't run the nightly itself: a second run would read the stats and
 # team sheets and NBA.com twice a day. The data cache merges key by key
 # (scripts/merge-cache.js: master's season being played, this branch's backfilled past
-# seasons, which this branch keeps); the audit log keeps both sides' rows. Any other conflict
+# seasons, which this branch keeps); the game logs and WOWY files take master's; the audit
+# log keeps both sides' rows. Any other conflict
 # stops it, with an alert.
 set -u
 cd "${0:A:h}/.."
@@ -39,6 +40,12 @@ if ! git merge-base --is-ancestor origin/master HEAD; then
   msg="Merge master: the nightly data through $(git log -1 --format=%cs origin/master)"
   if ! git merge -q --no-edit -m "$msg" origin/master; then
     for f in ${(f)"$(git diff --name-only --diff-filter=U)"}; do
+      # Pulled each day by the nightly, on master: its copy is the newer (one added on both
+      # sides has no base to read).
+      if [[ $f == data/(gamelog|wowy)/* ]]; then
+        git checkout -q --theirs -- $f && git add $f && continue
+        git merge --abort; fail "test refresh: can't take master's $f"
+      fi
       git show :1:$f > $TMP/base && git show :2:$f > $TMP/ours && git show :3:$f > $TMP/theirs || { git merge --abort; fail "test refresh: can't read $f's sides" }
       case $f in
         data/cached-data.json) node scripts/merge-cache.js $TMP/base $TMP/ours $TMP/theirs || { git merge --abort; fail "test refresh: the data cache conflicts (see the log)" } ;;
