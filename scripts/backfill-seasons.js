@@ -241,6 +241,21 @@ const changed = async (sheets, before) => {
 // backfilled keys are indistinguishable from the ones it writes, but for the glossary row:
 // it's prose, and stripping a % for the values ate one from its notes ("%of time a player
 // is on ball").
+// Since 2026-12 Format gives a player traded that season a TOT row, then one per team (LIFT
+// and role blank). The TOT row is his season, under the last team listed; the others come
+// out as `stints`, so nothing that reads the season counts him twice.
+const takeStints = json => {
+  const header = json.values[4]
+  const [name, tm] = [header.indexOf('Player'), header.indexOf('Tm')]
+  const traded = new Set(json.values.slice(5).filter(r => r[tm] === 'TOT').map(r => r[name]))
+  const isStint = (r, i) => i > 4 && traded.has(r[name]) && r[tm] !== 'TOT'
+  const stints = json.values.filter(isStint)
+  const last = new Map(stints.map(r => [r[name], r[tm]]))
+  json.values = json.values.filter((r, i) => !isStint(r, i))
+  for (const r of json.values.slice(5)) if (r[tm] === 'TOT' && last.has(r[name])) r[tm] = last.get(r[name])
+  if (stints.length) json.stints = [[...header], ...stints]
+}
+
 const toCache = data => {
   const json = { ...data, values: data.values.filter(j => (j[0] || '').length) }
   for (let i = 0; i < json.values.length; i++) {
@@ -253,6 +268,7 @@ const toCache = data => {
       }
     }
   }
+  takeStints(json)
   const col = json.values[4]
   const cat = json.values[0]
   const len = col.length

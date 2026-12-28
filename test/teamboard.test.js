@@ -26,7 +26,8 @@ test('teamboard: the sheet as a board, by its categories, ranked among the teams
   assert.strictEqual(b.stats['Trans share'].neutral, true)
   assert.strictEqual(b.stats['Def Trans share'].neutral, true)
   assert.strictEqual(b.stats['Def PnR PPC'].lowerBetter, true)
-  assert.strictEqual(boardOf({ values: [['Tm', 'LA Bayes Win-pace', 'OPace'], ['Category', 'Overview', 'Offense'], ['OKC', '50', '13.6']] }, '2025-26').stats['LA Bayes Win-pace'].neutral, false)
+  // A win pace isn't a style, and one the sheet leaves unformatted shows one decimal.
+  assert.deepStrictEqual(boardOf({ values: [['Tm', 'Forecast win pace', 'OPace'], ['Category', 'Overview', 'Offense'], ['OKC', '46.26685839', '13.6']] }, '2025-26').stats['Forecast win pace'], { dec: 1, lowerBetter: false, neutral: false, desc: null })
   // Decimals as the Rounding row gives them, else as the values have them.
   assert.strictEqual(b.stats['Health Score'].dec, 0)
   assert.strictEqual(b.stats['Def PnR PPC'].dec, 2)

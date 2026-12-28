@@ -221,18 +221,17 @@ test('recent shift: a season under 30 days old sets the season so far against la
   assert.strictEqual(out.shotShift, null)
 })
 
-test('shift cards: Time of Poss % for the seasons that have it, in the career view and the playoffs', () => {
+test('shift cards: Time of Poss % for the seasons that have it, in the career view, and not the playoffs\', whose sheet dropped it', () => {
   const has = shift => !!shift && shift.stats.some(r => r.stat === 'Time of Poss %')
   const wade = buildProfile('dwyane-wade')
   const career = season => wade.seasons.find(s => s.season === season).career
   assert.ok(has(career('2015-16')))
-  // Ben's Format export has it back to 1996-97, before NBA.com's tracking; the playoff sheet doesn't.
+  // Ben's Format export has it back to 1996-97, before NBA.com's tracking; the playoff sheet has none.
   assert.ok(has(career('2009-10')))
   const po = buildProfile('lebron-james', { type: 'playoffs' })
   const run = season => po.seasons.find(s => s.season === season).shift
-  assert.ok(!has(run('2011-12')))
-  const r = run('2017-18').stats.find(x => x.stat === 'Time of Poss %')
-  assert.deepStrictEqual([r.season.value, r.recent.value], [36.5, 46])
+  assert.ok(run('2017-18').stats.some(r => r.stat === 'BPM'))
+  assert.ok(!has(run('2017-18')))
 })
 
 test('player index: active players without a portrait are ordered by (BPM + 2) x minutes over 3 seasons, weighted 1/2/3', () => {
@@ -750,6 +749,36 @@ test('leaderboard recent: the last 30 days as the sheet scoped them, with the st
   assert.ok(!doc.stats.BPM.na)
 })
 
+test('playoffs: LIFT for every run, with the model\'s spans; stats their sheet lacks are gone', () => {
+  const spans = require('../data/lift-spans.json').playoffs
+  const { labels, players } = leaderboard('2022-23', { type: 'playoffs' })
+  const lebron = players.find(p => p.slug === 'lebron-james')
+  assert.strictEqual(lebron.v[labels.indexOf('LIFT')], 5.1)
+  // Ben's export: his 3 and 18 years ending in 2023; no 2, as he missed the 2022 playoffs.
+  assert.strictEqual(lebron.liftSpans[0], null)
+  assert.strictEqual(lebron.liftSpans[1][0], 5.81)
+  assert.strictEqual(lebron.liftSpans[16][0], 9.37)
+  assert.deepStrictEqual(lebron.liftSpans, spans[2544][2023])
+  for (const l of ['Time of Poss %', 'Drives / 36', 'DP RAPM', 'HC pts/75']) assert.ok(!labels.includes(l), l)
+  assert.ok(labels.includes('BPM'))
+  const po = buildProfile('lebron-james', { type: 'playoffs' })
+  assert.deepStrictEqual(po.seasons.find(s => s.season === '2022-23').liftSpans, lebron.liftSpans)
+  assert.strictEqual(buildProfile('lebron-james').seasons.at(-1).liftSpans, undefined)
+})
+
+test('a traded player: one row a season, with his numbers by team', () => {
+  const board = leaderboard('2025-26')
+  assert.strictEqual(new Set(board.players.map(p => p.slug)).size, board.players.length)
+  const harden = board.players.find(p => p.slug === 'james-harden')
+  assert.deepStrictEqual([harden.team, harden.mp, harden.teams], ['2 TM', 2438, ['LAC', 'CLE']])
+  const bpm = board.labels.indexOf('BPM')
+  assert.deepStrictEqual(harden.splits.map(s => [s.team, s.gp, s.mp, s.v[bpm]]), [['LAC', 44, 1563, 4], ['CLE', 26, 880, 4.5]])
+  assert.ok(harden.splits.every(s => s.p[bpm] > 80 && s.v[board.labels.indexOf('LIFT')] === null))
+  assert.ok(board.players.every(p => !p.splits || p.teams.length === p.splits.length))
+  const seasons = buildProfile('james-harden').seasons
+  assert.deepStrictEqual(seasons.filter(s => s.split).map(s => s.season), seasons.filter(s => s.teams.length > 1).map(s => s.season))
+})
+
 test('leaderboard delta: each playoff player\'s playoff value minus his regular-season one, ranked among the changes', () => {
   const d = leaderboardDelta('2024-25')
   const po = leaderboard('2024-25', { type: 'playoffs' })
@@ -769,11 +798,13 @@ test('leaderboard delta: each playoff player\'s playoff value minus his regular-
   const best = [...d.players].filter(p => p.v[k] !== null).sort((a, b) => b.v[k] - a.v[k])[0]
   assert.strictEqual(best.p[k], Math.max(...d.players.map(p => p.p[k] ?? -1)))
   assert.strictEqual(d.stats.BPM.relative, true)
-  // A run's 3yr shooting is set against his single season, and carries no window tag.
-  const c = d.labels.indexOf('C&S 3%')
-  assert.strictEqual(d.stats['C&S 3%'].years, null)
-  const jc = rj.v[rs.labels.indexOf('1yr C&S 3%')]
-  if (pj.v[po.labels.indexOf('C&S 3%')] !== null && jc !== null) assert.strictEqual(j.v[c], Math.round((pj.v[po.labels.indexOf('C&S 3%')] - jc) * 1000) / 1000)
+  // A run's 2yr rim defense is set against his single season, and carries no window tag.
+  const rim = 'Def FGA <6ft /36'
+  const c = d.labels.indexOf(rim)
+  assert.strictEqual(d.stats[rim].years, null)
+  const jc = rj.v[rs.labels.indexOf(`1yr ${rim}`)]
+  assert.ok(jc !== null)
+  assert.strictEqual(j.v[c], Math.round((pj.v[po.labels.indexOf(rim)] - jc) * 1000) / 1000)
   assert.ok(!d.labels.some(l => l.startsWith('1yr ')))
 })
 
