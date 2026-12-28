@@ -3,7 +3,7 @@ const assert = require('node:assert')
 const fs = require('fs')
 const os = require('os')
 const path = require('path')
-const { exportStatic } = require('../scripts/export-static')
+const { exportStatic, packPeople } = require('../scripts/export-static')
 const { buildProfile, playerIndex, aliasSlugs } = require('../lib/profile')
 const { ALL_STATS, statKey } = require('../lib/stats')
 
@@ -16,6 +16,12 @@ test('statKey: labels become plain file names', () => {
   assert.strictEqual(new Set(keys).size, keys.length)
 })
 
+test('packPeople: a teammate is written once, his lineups pointing to him', () => {
+  const [a, b] = [{ name: 'A', slug: 'a', jersey: 'LAC' }, { name: 'B', slug: null }]
+  assert.deepStrictEqual(packPeople({ x: { mates: [a, b], people: { 7: { ...b } } }, y: [{ mates: [{ ...a }] }, { mates: null }] }),
+    { x: { mates: [0, 1], people: { 7: 1 } }, y: [{ mates: [0] }, { mates: null }], people: [a, b] })
+})
+
 test('static export: every profile, index, teams, distributions and headshots', () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'tb-export-'))
   try {
@@ -24,11 +30,11 @@ test('static export: every profile, index, teams, distributions and headshots', 
     assert.ok(r.profiles.regular >= index.length)
     // Playoffs mode: a playoff profile for every player (empty without runs).
     assert.strictEqual(r.profiles.playoffs, r.profiles.regular)
-    assert.deepStrictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api', 'playoffs', 'profile', 'nikola-jokic.json'), 'utf8')), JSON.parse(JSON.stringify(buildProfile('nikola-jokic', { type: 'playoffs' }))))
+    assert.deepStrictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api', 'playoffs', 'profile', 'nikola-jokic.json'), 'utf8')), JSON.parse(JSON.stringify(packPeople(buildProfile('nikola-jokic', { type: 'playoffs' })))))
     assert.ok(fs.existsSync(path.join(out, 'api', 'playoffs', 'distribution', 'bpm.json')))
     for (const p of index) assert.ok(fs.existsSync(path.join(out, 'api', 'profile', `${p.slug}.json`)), p.slug)
     for (const slug of aliasSlugs().filter(s => buildProfile(s))) assert.ok(fs.existsSync(path.join(out, 'api', 'profile', `${slug}.json`)), slug)
-    assert.deepStrictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api', 'profile', 'nikola-jokic.json'), 'utf8')), JSON.parse(JSON.stringify(buildProfile('nikola-jokic'))))
+    assert.deepStrictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api', 'profile', 'nikola-jokic.json'), 'utf8')), JSON.parse(JSON.stringify(packPeople(buildProfile('nikola-jokic')))))
     assert.strictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api', 'profiles.json'), 'utf8')).length, index.length)
     assert.strictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api', 'teams.json'), 'utf8')).length, 30)
     // A lineup pool per season, the history's included, in both modes.

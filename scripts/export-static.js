@@ -36,6 +36,23 @@ const ASSETS = path.join(__dirname, '..', 'assets', 'players')
 const HEADSHOT_DIRS = ['webp', 'nba', 'cast', 'jersey/base', 'jersey']
 const SIZES = [100, 400]
 
+// A profile repeats its teammates (name, portrait, jersey) in every lineup of every season,
+// a fifth of the site's size: the file holds each once (`people`), its lineups' `mates`
+// and own `people` (by id) their places in it. The site puts them back (tbball src/lib/people.js).
+const packPeople = doc => {
+  const people = new Map()
+  const place = who => {
+    const key = JSON.stringify(who)
+    if (!people.has(key)) people.set(key, people.size)
+    return people.get(key)
+  }
+  const packed = JSON.parse(JSON.stringify(doc, (k, v) => {
+    if (k === 'mates' && Array.isArray(v)) return v.map(place)
+    return k === 'people' && v ? Object.fromEntries(Object.entries(v).map(([id, who]) => [id, place(who)])) : v
+  }))
+  return { ...packed, people: [...people.keys()].map(k => JSON.parse(k)) }
+}
+
 const exportStatic = out => {
   const api = path.join(out, 'api')
   const players = path.join(out, 'assets', 'players')
@@ -121,7 +138,7 @@ const exportStatic = out => {
     for (const slug of [...index.map(p => p.slug), ...aliasSlugs()]) {
       const doc = buildProfile(slug, { type })
       if (!doc) continue
-      write(`${pre}profile/${slug}.json`, doc)
+      write(`${pre}profile/${slug}.json`, packPeople(doc))
       profiles[type]++
       if (type === 'regular' && doc.footprint) write(`footprint/${slug}.json`, footprintDoc(slug))
       if (type === 'regular' && doc.lonestar) write(`lonestar/${slug}.json`, lonestarDoc(slug))
@@ -160,4 +177,4 @@ if (require.main === module) {
   console.log(`export-static -> ${out}: ${r.profiles.regular} + ${r.profiles.playoffs} playoff profiles, ${r.distributions.regular} + ${r.distributions.playoffs} playoff distributions, ${r.images} images, ${(r.bytes / 1e6).toFixed(1)} MB`)
 }
 
-module.exports = { exportStatic }
+module.exports = { exportStatic, packPeople }
