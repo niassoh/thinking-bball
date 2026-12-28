@@ -1,13 +1,25 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-27T13:58:47.360Z",
+  "generatedAt": "2026-12-28T16:55:32.722Z",
   "recent": {
-    "start": "2026-11-27",
-    "end": "2026-12-26",
-    "games": 11,
-    "seasonGames": 28
+    "start": "2026-11-28",
+    "end": "2026-12-27",
+    "games": 12,
+    "seasonGames": 29
   },
   "games": [
+    {
+      "date": "2026-12-27",
+      "gameId": "0022600451",
+      "opp": "UTA",
+      "home": true,
+      "result": "L",
+      "pts": 25,
+      "reb": 12,
+      "ast": 7,
+      "ts": 104.2,
+      "oppRank": 25
+    },
     {
       "date": "2026-12-23",
       "gameId": "0022600436",
@@ -30,7 +42,7 @@
       "reb": 9,
       "ast": 2,
       "ts": 75,
-      "oppRank": 15
+      "oppRank": 12
     },
     {
       "date": "2026-12-20",
@@ -54,19 +66,7 @@
       "reb": 19,
       "ast": 3,
       "ts": 61.1,
-      "oppRank": 27
-    },
-    {
-      "date": "2026-12-16",
-      "gameId": "0022600378",
-      "opp": "OKC",
-      "home": false,
-      "result": "L",
-      "pts": 12,
-      "reb": 10,
-      "ast": 2,
-      "ts": 54.5,
-      "oppRank": 10
+      "oppRank": 26
     }
   ]
 }
