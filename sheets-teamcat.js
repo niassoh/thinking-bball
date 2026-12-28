@@ -248,10 +248,6 @@ const pullSheet = attempt => {
     const rows = require('papaparse').parse(fs.readFileSync(CSV, 'utf8').replace(/^\uFEFF/, '')).data
     const values = rows.filter((r, i) => i < 5 || r[0] === season).map(r => r.slice(1))
     if (values.length < 6) throw new Error(`${CSV} has no rows for ${season}`)
-    // A column the export has blank for most teams keeps its last cached numbers.
-    lacking = short(values).filter(c => c !== 'records 0-0')
-    if (lacking.length) console.error(`${season}: kept from the cache: ${lacking.join(', ')}`)
-    keepLacking({ values }, lacking)
     return onRead(null, { data: { values } })
   }
   if (attempt > total) {
