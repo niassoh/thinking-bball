@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "IND",
-  "gp": 24,
-  "generatedAt": "2026-12-22T19:38:07.909Z",
+  "gp": 27,
+  "generatedAt": "2026-12-28T16:57:36.894Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · IND",
-      "minutes": 622,
-      "poss": 1269,
-      "net": -2.6,
-      "ortg": 115.3,
-      "drtg": 117.9
+      "minutes": 683,
+      "poss": 1387,
+      "net": 0.1
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · IND",
-      "minutes": 771,
-      "poss": 1624,
-      "net": 2.7,
-      "ortg": 113.5,
-      "drtg": 110.8
+      "minutes": 806,
+      "poss": 1694,
+      "net": 2
     },
     {
       "label": "On, w/o Siakam",
       "sub": "2026–27 · IND",
-      "minutes": 153,
-      "poss": 316,
-      "net": -8.8,
-      "ortg": 112.5,
-      "drtg": 121.3
+      "minutes": 174,
+      "poss": 359,
+      "net": -8.4
     },
     {
       "label": "On, w/o Nembhard",
       "sub": "2026–27 · IND",
-      "minutes": 181,
-      "poss": 374,
-      "net": -6.4,
-      "ortg": 115.4,
-      "drtg": 121.8
+      "minutes": 199,
+      "poss": 412,
+      "net": -1.5
     },
     {
       "label": "On, w/o Nesmith",
       "sub": "2026–27 · IND",
-      "minutes": 198,
-      "poss": 405,
-      "net": 5.7,
-      "ortg": 123.6,
-      "drtg": 117.9
+      "minutes": 216,
+      "poss": 440,
+      "net": 3.2
     },
     {
       "label": "Neither Zubac nor Siakam",
       "sub": "2026–27 · IND",
-      "minutes": 352,
-      "poss": 751,
-      "net": 3,
-      "ortg": 111,
-      "drtg": 108
+      "minutes": 369,
+      "poss": 781,
+      "net": 2.6
     }
   ]
 }

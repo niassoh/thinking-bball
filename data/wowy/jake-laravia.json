@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "LAL",
-  "gp": 28,
-  "generatedAt": "2026-12-22T19:43:36.681Z",
+  "gp": 31,
+  "generatedAt": "2026-12-28T14:56:29.979Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAL",
-      "minutes": 749,
-      "poss": 1518,
-      "net": 7.3,
-      "ortg": 117,
-      "drtg": 109.7
+      "minutes": 794,
+      "poss": 1611,
+      "net": 5.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAL",
-      "minutes": 648,
-      "poss": 1360,
-      "net": 4.3,
-      "ortg": 120,
-      "drtg": 115.7
+      "minutes": 699,
+      "poss": 1467,
+      "net": 1.8
     },
     {
       "label": "On, w/o Kessler",
       "sub": "2026–27 · LAL",
-      "minutes": 212,
-      "poss": 448,
-      "net": -0.6,
-      "ortg": 110.7,
-      "drtg": 111.4
-    },
-    {
-      "label": "On, w/o Dončić",
-      "sub": "2026–27 · LAL",
-      "minutes": 302,
-      "poss": 613,
-      "net": -3.3,
-      "ortg": 111.4,
-      "drtg": 114.7
+      "minutes": 221,
+      "poss": 468,
+      "net": -6
     },
     {
       "label": "On, w/o Reaves",
       "sub": "2026–27 · LAL",
-      "minutes": 271,
-      "poss": 555,
-      "net": 9.9,
-      "ortg": 112.1,
-      "drtg": 102.2
+      "minutes": 275,
+      "poss": 564,
+      "net": 6.6
+    },
+    {
+      "label": "On, w/o Dončić",
+      "sub": "2026–27 · LAL",
+      "minutes": 333,
+      "poss": 675,
+      "net": -4.7
     },
     {
       "label": "Neither LaRavia nor Kessler",
       "sub": "2026–27 · LAL",
-      "minutes": 287,
-      "poss": 627,
-      "net": -4,
-      "ortg": 113,
-      "drtg": 117
+      "minutes": 321,
+      "poss": 702,
+      "net": -4.6
     }
   ]
 }

@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "POR",
-  "gp": 24,
-  "generatedAt": "2026-12-22T19:45:07.926Z",
+  "gp": 27,
+  "generatedAt": "2026-12-28T14:33:36.220Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · POR",
-      "minutes": 679,
-      "poss": 1401,
-      "net": 7,
-      "ortg": 119.2,
-      "drtg": 112.2
+      "minutes": 743,
+      "poss": 1540,
+      "net": 6.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · POR",
-      "minutes": 718,
-      "poss": 1475,
-      "net": -2,
-      "ortg": 109,
-      "drtg": 111
+      "minutes": 755,
+      "poss": 1550,
+      "net": -2.5
     },
     {
       "label": "On, w/o Camara",
       "sub": "2026–27 · POR",
-      "minutes": 287,
-      "poss": 596,
-      "net": 0.4,
-      "ortg": 113.4,
-      "drtg": 113
+      "minutes": 306,
+      "poss": 636,
+      "net": -0.8
     },
     {
       "label": "On, w/o Avdija",
       "sub": "2026–27 · POR",
-      "minutes": 319,
-      "poss": 664,
-      "net": 0.4,
-      "ortg": 114.7,
-      "drtg": 114.3
+      "minutes": 343,
+      "poss": 717,
+      "net": -2.2
     },
     {
       "label": "On, w/o Clingan",
       "sub": "2026–27 · POR",
-      "minutes": 345,
-      "poss": 731,
-      "net": -3.9,
-      "ortg": 111.6,
-      "drtg": 115.5
+      "minutes": 382,
+      "poss": 816,
+      "net": -5.3
     },
     {
       "label": "Neither Holiday nor Camara",
       "sub": "2026–27 · POR",
-      "minutes": 186,
-      "poss": 384,
-      "net": -3.9,
-      "ortg": 107.8,
-      "drtg": 111.7
+      "minutes": 192,
+      "poss": 396,
+      "net": -6.3
     }
   ]
 }

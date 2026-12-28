@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "TOR",
-  "gp": 28,
-  "generatedAt": "2026-12-22T19:29:31.005Z",
+  "gp": 31,
+  "generatedAt": "2026-12-27T13:55:18.795Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · TOR",
-      "minutes": 563,
-      "poss": 1119,
-      "net": 6.1,
-      "ortg": 119.2,
-      "drtg": 113.1
+      "minutes": 645,
+      "poss": 1275,
+      "net": 0.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · TOR",
-      "minutes": 786,
-      "poss": 1592,
-      "net": -3.2,
-      "ortg": 113.2,
-      "drtg": 116.5
+      "minutes": 848,
+      "poss": 1725,
+      "net": -3
     },
     {
       "label": "On, w/o Walter",
       "sub": "2026–27 · TOR",
-      "minutes": 219,
-      "poss": 443,
-      "net": 14.5,
-      "ortg": 120.1,
-      "drtg": 105.6
+      "minutes": 255,
+      "poss": 512,
+      "net": 9
     },
     {
       "label": "On, w/o Quickley",
       "sub": "2026–27 · TOR",
-      "minutes": 253,
-      "poss": 517,
-      "net": 10.8,
-      "ortg": 120.2,
-      "drtg": 109.4
+      "minutes": 285,
+      "poss": 580,
+      "net": 0.5
     },
     {
-      "label": "On, w/o Barnes",
+      "label": "On, w/o Barrett",
       "sub": "2026–27 · TOR",
-      "minutes": 337,
-      "poss": 672,
-      "net": 4.1,
-      "ortg": 118.9,
-      "drtg": 114.8
+      "minutes": 431,
+      "poss": 865,
+      "net": 3.2
     },
     {
       "label": "Neither Graves nor Walter",
       "sub": "2026–27 · TOR",
-      "minutes": 252,
-      "poss": 513,
-      "net": -9.2,
-      "ortg": 105.8,
-      "drtg": 115
+      "minutes": 272,
+      "poss": 554,
+      "net": -8.9
     }
   ]
 }

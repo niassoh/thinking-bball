@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "CHI",
-  "gp": 19,
-  "generatedAt": "2026-12-22T19:36:50.319Z",
+  "gp": 21,
+  "generatedAt": "2026-12-27T14:08:26.776Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · CHI",
-      "minutes": 407,
-      "poss": 837,
-      "net": 4.7,
-      "ortg": 114.8,
-      "drtg": 110.1
+      "minutes": 462,
+      "poss": 941,
+      "net": 3.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · CHI",
-      "minutes": 995,
-      "poss": 2099,
-      "net": -7.8,
-      "ortg": 113,
-      "drtg": 120.8
+      "minutes": 1036,
+      "poss": 2188,
+      "net": -6.2
     },
     {
       "label": "On, w/o Buzelis",
       "sub": "2026–27 · CHI",
-      "minutes": 213,
-      "poss": 438,
-      "net": 10.4,
-      "ortg": 118.7,
-      "drtg": 108.2
+      "minutes": 227,
+      "poss": 464,
+      "net": 8.4
     },
     {
       "label": "On, w/o Giddey",
       "sub": "2026–27 · CHI",
-      "minutes": 238,
-      "poss": 481,
-      "net": 6.4,
-      "ortg": 117.1,
-      "drtg": 110.7
+      "minutes": 241,
+      "poss": 488,
+      "net": 7.8
     },
     {
       "label": "On, w/o Okoro",
       "sub": "2026–27 · CHI",
-      "minutes": 210,
-      "poss": 427,
-      "net": 8.9,
-      "ortg": 121.4,
-      "drtg": 112.5
+      "minutes": 226,
+      "poss": 456,
+      "net": 9.2
     },
     {
       "label": "Neither Claxton nor Buzelis",
       "sub": "2026–27 · CHI",
-      "minutes": 370,
-      "poss": 771,
-      "net": -6,
-      "ortg": 108.8,
-      "drtg": 114.9
+      "minutes": 404,
+      "poss": 845,
+      "net": -2.7
     }
   ]
 }

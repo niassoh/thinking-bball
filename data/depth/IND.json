@@ -1,27 +1,27 @@
 {
   "team": "IND",
   "season": "2026-27",
-  "generatedAt": "2026-12-22T13:04:30.165Z",
+  "generatedAt": "2026-12-28T13:04:09.456Z",
   "rows": [
     {
       "pos": "PG",
       "players": [
         {
-          "name": "Braden Smith",
-          "slug": "braden-smith",
-          "espnId": "5105854",
-          "status": "OUT"
+          "name": "Andrew Nembhard",
+          "slug": "andrew-nembhard",
+          "espnId": "4395712",
+          "status": null
         },
         {
           "name": "T.J. McConnell",
           "slug": "tj-mcconnell",
           "espnId": "2530530",
-          "status": "OUT"
+          "status": null
         },
         {
-          "name": "Andrew Nembhard",
-          "slug": "andrew-nembhard",
-          "espnId": "4395712",
+          "name": "Braden Smith",
+          "slug": "braden-smith",
+          "espnId": "5105854",
           "status": null
         },
         {
@@ -36,6 +36,18 @@
       "pos": "SG",
       "players": [
         {
+          "name": "Aaron Nesmith",
+          "slug": "aaron-nesmith",
+          "espnId": "4396909",
+          "status": "OUT"
+        },
+        {
+          "name": "Braden Smith",
+          "slug": "braden-smith",
+          "espnId": "5105854",
+          "status": null
+        },
+        {
           "name": "Andrew Nembhard",
           "slug": "andrew-nembhard",
           "espnId": "4395712",
@@ -46,18 +58,6 @@
           "slug": "kelly-oubre-jr",
           "espnId": "3133603",
           "status": null
-        },
-        {
-          "name": "Aaron Nesmith",
-          "slug": "aaron-nesmith",
-          "espnId": "4396909",
-          "status": null
-        },
-        {
-          "name": "Braden Smith",
-          "slug": "braden-smith",
-          "espnId": "5105854",
-          "status": "OUT"
         }
       ]
     },
@@ -65,9 +65,9 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Aaron Nesmith",
-          "slug": "aaron-nesmith",
-          "espnId": "4396909",
+          "name": "Jalen Slawson",
+          "slug": "jalen-slawson",
+          "espnId": "4398207",
           "status": null
         },
         {
@@ -77,16 +77,16 @@
           "status": null
         },
         {
-          "name": "Jarace Walker",
-          "slug": "jarace-walker",
-          "espnId": "5106060",
-          "status": null
+          "name": "Aaron Nesmith",
+          "slug": "aaron-nesmith",
+          "espnId": "4396909",
+          "status": "OUT"
         },
         {
-          "name": "Jalen Slawson",
-          "slug": "jalen-slawson",
-          "espnId": "4398207",
-          "status": null
+          "name": "Johnny Furphy",
+          "slug": "johnny-furphy",
+          "espnId": "5157066",
+          "status": "OUT"
         }
       ]
     },
@@ -97,7 +97,7 @@
           "name": "Pascal Siakam",
           "slug": "pascal-siakam",
           "espnId": "3149673",
-          "status": null
+          "status": "OUT"
         },
         {
           "name": "Obi Toppin",

@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "WAS",
-  "gp": 28,
-  "generatedAt": "2026-12-22T19:29:17.078Z",
+  "gp": 32,
+  "generatedAt": "2026-12-28T14:51:33.257Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · WAS",
-      "minutes": 659,
-      "poss": 1333,
-      "net": -11.4,
-      "ortg": 108.9,
-      "drtg": 120.2
+      "minutes": 729,
+      "poss": 1478,
+      "net": -11.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · WAS",
-      "minutes": 743,
-      "poss": 1525,
-      "net": -2.5,
-      "ortg": 111.6,
-      "drtg": 114.1
+      "minutes": 817,
+      "poss": 1679,
+      "net": -0.7
     },
     {
       "label": "On, w/o Young",
       "sub": "2026–27 · WAS",
-      "minutes": 245,
-      "poss": 489,
-      "net": -9.6,
-      "ortg": 112.4,
-      "drtg": 122.1
+      "minutes": 270,
+      "poss": 543,
+      "net": -15.3
     },
     {
       "label": "On, w/o George",
       "sub": "2026–27 · WAS",
-      "minutes": 279,
-      "poss": 571,
-      "net": -5.1,
-      "ortg": 110.3,
-      "drtg": 115.4
+      "minutes": 313,
+      "poss": 644,
+      "net": -7.9
     },
     {
-      "label": "On, w/o Davis",
+      "label": "On, w/o Dybantsa",
       "sub": "2026–27 · WAS",
-      "minutes": 283,
-      "poss": 566,
-      "net": -11.2,
-      "ortg": 108.9,
-      "drtg": 120.1
+      "minutes": 341,
+      "poss": 699,
+      "net": -9.3
     },
     {
       "label": "Neither Coulibaly nor Young",
       "sub": "2026–27 · WAS",
-      "minutes": 167,
-      "poss": 336,
-      "net": -6.3,
-      "ortg": 106.3,
-      "drtg": 112.5
+      "minutes": 185,
+      "poss": 371,
+      "net": -8.6
     }
   ]
 }

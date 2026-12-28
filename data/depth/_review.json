@@ -1,5 +1,11 @@
 [
   {
+    "slug": "aaron-wiggins",
+    "status": "OUT",
+    "team": "Atlanta Hawks",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "mouhamed-gueye",
     "status": "OUT",
     "team": "Atlanta Hawks",
@@ -36,27 +42,9 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "caleb-wilson",
-    "status": "OUT",
-    "team": "Chicago Bulls",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "nae-qwan-tomlin",
     "status": "OUT",
     "team": "Cleveland Cavaliers",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "sergio-de-larrea",
-    "status": "OUT",
-    "team": "Dallas Mavericks",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "tarik-biberovic",
-    "status": "OUT",
-    "team": "Dallas Mavericks",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -66,9 +54,21 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "tobi-lawal",
+    "status": "DTD",
+    "team": "Dallas Mavericks",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "pj-washington",
     "status": "OUT",
     "team": "Dallas Mavericks",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "demar-derozan",
+    "status": "OUT",
+    "team": "Denver Nuggets",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -120,6 +120,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "cameron-carr",
+    "status": "OUT",
+    "team": "Los Angeles Lakers",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "karim-lopez",
     "status": "OUT",
     "team": "Memphis Grizzlies",
@@ -156,21 +162,15 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "jaylen-clark",
+    "status": "DTD",
+    "team": "Minnesota Timberwolves",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "anthony-edwards",
     "status": "OUT",
     "team": "Minnesota Timberwolves",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "donte-divincenzo",
-    "status": "OUT",
-    "team": "Minnesota Timberwolves",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "karlo-matkovic",
-    "status": "OUT",
-    "team": "New Orleans Pelicans",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -204,6 +204,18 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "jase-richardson",
+    "status": "OUT",
+    "team": "Orlando Magic",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "franz-wagner",
+    "status": "OUT",
+    "team": "Orlando Magic",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "paolo-banchero",
     "status": "OUT",
     "team": "Orlando Magic",
@@ -228,12 +240,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "rayan-rupert",
-    "status": "OUT",
-    "team": "Philadelphia 76ers",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "ariel-hukporti",
     "status": "OUT",
     "team": "Philadelphia 76ers",
@@ -252,6 +258,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "damian-lillard",
+    "status": "OUT",
+    "team": "Portland Trail Blazers",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "vit-krejci",
     "status": "OUT",
     "team": "Portland Trail Blazers",
@@ -267,6 +279,12 @@
     "slug": "ben-simmons",
     "status": "OUT",
     "team": "Sacramento Kings",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "maliq-brown",
+    "status": "DTD",
+    "team": "San Antonio Spurs",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -291,6 +309,12 @@
     "slug": "kawhi-leonard",
     "status": "OUT",
     "team": "Toronto Raptors",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "josh-okogie",
+    "status": "DTD",
+    "team": "Utah Jazz",
     "reason": "injured but not on a depth chart"
   },
   {

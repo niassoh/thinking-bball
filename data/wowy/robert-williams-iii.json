@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "POR",
-  "gp": 23,
-  "generatedAt": "2026-12-22T19:32:15.539Z",
+  "gp": 25,
+  "generatedAt": "2026-12-27T14:13:26.277Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · POR",
-      "minutes": 375,
-      "poss": 777,
-      "net": -2.5,
-      "ortg": 115.9,
-      "drtg": 118.4
+      "minutes": 412,
+      "poss": 855,
+      "net": -3.6
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · POR",
-      "minutes": 1022,
-      "poss": 2099,
-      "net": 4.2,
-      "ortg": 113.2,
-      "drtg": 109
+      "minutes": 1086,
+      "poss": 2235,
+      "net": 4.3
     },
     {
       "label": "On, w/o Camara",
       "sub": "2026–27 · POR",
-      "minutes": 138,
-      "poss": 294,
-      "net": -6.7,
-      "ortg": 111.5,
-      "drtg": 118.2
+      "minutes": 150,
+      "poss": 319,
+      "net": -7.8
     },
     {
       "label": "On, w/o Avdija",
       "sub": "2026–27 · POR",
-      "minutes": 165,
-      "poss": 340,
-      "net": -6.4,
-      "ortg": 113.5,
-      "drtg": 119.9
+      "minutes": 180,
+      "poss": 371,
+      "net": -14.8
     },
     {
       "label": "On, w/o Clingan",
       "sub": "2026–27 · POR",
-      "minutes": 370,
-      "poss": 766,
-      "net": -1.4,
-      "ortg": 116.4,
-      "drtg": 117.8
+      "minutes": 406,
+      "poss": 844,
+      "net": -2.5
     },
     {
       "label": "Neither Williams III nor Camara",
       "sub": "2026–27 · POR",
-      "minutes": 335,
-      "poss": 686,
-      "net": 1.1,
-      "ortg": 111.1,
-      "drtg": 110
+      "minutes": 349,
+      "poss": 714,
+      "net": -0.7
     }
   ]
 }

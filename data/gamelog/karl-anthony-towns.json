@@ -1,13 +1,49 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-22T16:56:21.605Z",
+  "generatedAt": "2026-12-28T16:57:41.621Z",
   "recent": {
-    "start": "2026-11-22",
-    "end": "2026-12-21",
+    "start": "2026-11-28",
+    "end": "2026-12-27",
     "games": 12,
-    "seasonGames": 27
+    "seasonGames": 30
   },
   "games": [
+    {
+      "date": "2026-12-27",
+      "gameId": "0022600449",
+      "opp": "BKN",
+      "home": true,
+      "result": "W",
+      "pts": 24,
+      "reb": 13,
+      "ast": 4,
+      "ts": 85.7,
+      "oppRank": 24
+    },
+    {
+      "date": "2026-12-25",
+      "gameId": "0022600010",
+      "opp": "SAS",
+      "home": true,
+      "result": "L",
+      "pts": 15,
+      "reb": 11,
+      "ast": 2,
+      "ts": 62.5,
+      "oppRank": 1
+    },
+    {
+      "date": "2026-12-23",
+      "gameId": "0022600429",
+      "opp": "UTA",
+      "home": true,
+      "result": "L",
+      "pts": 22,
+      "reb": 15,
+      "ast": 3,
+      "ts": 73.3,
+      "oppRank": 25
+    },
     {
       "date": "2026-12-21",
       "gameId": "0022600411",
@@ -18,7 +54,7 @@
       "reb": 19,
       "ast": 6,
       "ts": 78.6,
-      "oppRank": 21
+      "oppRank": 18
     },
     {
       "date": "2026-12-18",
@@ -31,42 +67,6 @@
       "ast": 4,
       "ts": 88.5,
       "oppRank": 27
-    },
-    {
-      "date": "2026-12-16",
-      "gameId": "0022600377",
-      "opp": "NOP",
-      "home": false,
-      "result": "W",
-      "pts": 16,
-      "reb": 11,
-      "ast": 4,
-      "ts": 66.7,
-      "oppRank": 25
-    },
-    {
-      "date": "2026-12-14",
-      "gameId": "0022600362",
-      "opp": "HOU",
-      "home": false,
-      "result": "W",
-      "pts": 17,
-      "reb": 13,
-      "ast": 2,
-      "ts": 77.3,
-      "oppRank": 2
-    },
-    {
-      "date": "2026-12-12",
-      "gameId": "0022600345",
-      "opp": "MIA",
-      "home": false,
-      "result": "L",
-      "pts": 15,
-      "reb": 15,
-      "ast": 1,
-      "ts": 62.5,
-      "oppRank": 8
     }
   ]
 }

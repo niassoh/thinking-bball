@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "MEM",
-  "gp": 25,
-  "generatedAt": "2026-12-22T19:27:41.945Z",
+  "gp": 28,
+  "generatedAt": "2026-12-28T16:56:19.090Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MEM",
-      "minutes": 512,
-      "poss": 1024,
-      "net": 17.3,
-      "ortg": 121.3,
-      "drtg": 104
+      "minutes": 552,
+      "poss": 1100,
+      "net": 20.4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MEM",
-      "minutes": 980,
-      "poss": 2011,
-      "net": 0.1,
-      "ortg": 115,
-      "drtg": 114.9
+      "minutes": 1037,
+      "poss": 2133,
+      "net": 0.6
     },
     {
       "label": "On, w/o Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 176,
-      "poss": 345,
-      "net": 21.3,
-      "ortg": 118.7,
-      "drtg": 97.4
+      "minutes": 198,
+      "poss": 389,
+      "net": 22.7
     },
     {
       "label": "On, w/o Spencer",
       "sub": "2026–27 · MEM",
       "minutes": 274,
       "poss": 548,
-      "net": 13.7,
-      "ortg": 115.4,
-      "drtg": 101.6
+      "net": 13.3
     },
     {
       "label": "On, w/o Wells",
       "sub": "2026–27 · MEM",
-      "minutes": 231,
-      "poss": 456,
-      "net": 17.8,
-      "ortg": 120.7,
-      "drtg": 102.9
+      "minutes": 249,
+      "poss": 492,
+      "net": 23
     },
     {
       "label": "Neither Edey nor Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 426,
-      "poss": 856,
-      "net": -5.6,
-      "ortg": 109.7,
-      "drtg": 115.4
+      "minutes": 448,
+      "poss": 901,
+      "net": -5.2
     }
   ]
 }

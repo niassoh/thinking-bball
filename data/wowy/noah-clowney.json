@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "BKN",
-  "gp": 29,
-  "generatedAt": "2026-12-22T19:34:34.870Z",
+  "gp": 32,
+  "generatedAt": "2026-12-28T16:55:22.633Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · BKN",
-      "minutes": 664,
-      "poss": 1342,
-      "net": -8.2,
-      "ortg": 113.1,
-      "drtg": 121.3
+      "minutes": 677,
+      "poss": 1369,
+      "net": -9.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · BKN",
-      "minutes": 738,
-      "poss": 1486,
-      "net": -1.1,
-      "ortg": 113.5,
-      "drtg": 114.6
+      "minutes": 821,
+      "poss": 1647,
+      "net": 0.4
     },
     {
       "label": "On, w/o Randle",
       "sub": "2026–27 · BKN",
-      "minutes": 300,
-      "poss": 605,
-      "net": -14.3,
-      "ortg": 106,
-      "drtg": 120.3
+      "minutes": 311,
+      "poss": 627,
+      "net": -14.8
     },
     {
       "label": "On, w/o Porter Jr.",
       "sub": "2026–27 · BKN",
-      "minutes": 419,
-      "poss": 840,
-      "net": -9.7,
-      "ortg": 111.8,
-      "drtg": 121.4
+      "minutes": 433,
+      "poss": 867,
+      "net": -11.7
     },
     {
       "label": "On, w/o Sharpe",
       "sub": "2026–27 · BKN",
-      "minutes": 442,
-      "poss": 902,
-      "net": -13,
-      "ortg": 111.1,
-      "drtg": 124.1
+      "minutes": 456,
+      "poss": 929,
+      "net": -14.1
     },
     {
       "label": "Neither Clowney nor Randle",
       "sub": "2026–27 · BKN",
-      "minutes": 122,
-      "poss": 249,
-      "net": -1.9,
-      "ortg": 102.8,
-      "drtg": 104.8
+      "minutes": 129,
+      "poss": 263,
+      "net": -8
     }
   ]
 }

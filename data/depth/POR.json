@@ -1,22 +1,16 @@
 {
   "team": "POR",
   "season": "2026-27",
-  "generatedAt": "2026-12-22T13:04:34.963Z",
+  "generatedAt": "2026-12-28T13:04:14.799Z",
   "rows": [
     {
       "pos": "PG",
       "players": [
         {
-          "name": "Damian Lillard",
-          "slug": "damian-lillard",
-          "espnId": "6606",
-          "status": "OUT"
-        },
-        {
           "name": "Ja Morant",
           "slug": "ja-morant",
           "espnId": "4279888",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Jrue Holiday",
@@ -28,6 +22,12 @@
           "name": "Scoot Henderson",
           "slug": "scoot-henderson",
           "espnId": "4683678",
+          "status": null
+        },
+        {
+          "name": "Deni Avdija",
+          "slug": "deni-avdija",
+          "espnId": "4683021",
           "status": null
         }
       ]
@@ -126,13 +126,13 @@
           "name": "Donovan Clingan",
           "slug": "donovan-clingan",
           "espnId": "5105565",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Robert Williams III",
           "slug": "robert-williams-iii",
           "espnId": "4066211",
-          "status": "DTD"
+          "status": "OUT"
         },
         {
           "name": "Branden Carlson",

@@ -1,13 +1,49 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-22T14:39:40.054Z",
+  "generatedAt": "2026-12-28T14:37:52.791Z",
   "recent": {
-    "start": "2026-11-22",
-    "end": "2026-12-21",
+    "start": "2026-11-28",
+    "end": "2026-12-27",
     "games": 12,
-    "seasonGames": 28
+    "seasonGames": 31
   },
   "games": [
+    {
+      "date": "2026-12-27",
+      "gameId": "0022600456",
+      "opp": "LAC",
+      "home": false,
+      "result": "W",
+      "pts": 39,
+      "reb": 5,
+      "ast": 8,
+      "ts": 75,
+      "oppRank": 28
+    },
+    {
+      "date": "2026-12-25",
+      "gameId": "0022600012",
+      "opp": "LAL",
+      "home": false,
+      "result": "W",
+      "pts": 29,
+      "reb": 4,
+      "ast": 4,
+      "ts": 58,
+      "oppRank": 6
+    },
+    {
+      "date": "2026-12-23",
+      "gameId": "0022600430",
+      "opp": "HOU",
+      "home": true,
+      "result": "L",
+      "pts": 17,
+      "reb": 6,
+      "ast": 2,
+      "ts": 40.5,
+      "oppRank": 3
+    },
     {
       "date": "2026-12-21",
       "gameId": "0022600410",
@@ -18,7 +54,7 @@
       "reb": 1,
       "ast": 3,
       "ts": 47.4,
-      "oppRank": 24
+      "oppRank": 23
     },
     {
       "date": "2026-12-17",
@@ -30,43 +66,7 @@
       "reb": 2,
       "ast": 4,
       "ts": 73.8,
-      "oppRank": 11
-    },
-    {
-      "date": "2026-12-14",
-      "gameId": "0022600357",
-      "opp": "ORL",
-      "home": false,
-      "result": "L",
-      "pts": 15,
-      "reb": 3,
-      "ast": 2,
-      "ts": 57.7,
-      "oppRank": 14
-    },
-    {
-      "date": "2026-12-12",
-      "gameId": "0022600343",
-      "opp": "ORL",
-      "home": true,
-      "result": "L",
-      "pts": 29,
-      "reb": 1,
-      "ast": 2,
-      "ts": 60.4,
-      "oppRank": 14
-    },
-    {
-      "date": "2026-12-10",
-      "gameId": "0022601227",
-      "opp": "DET",
-      "home": true,
-      "result": "L",
-      "pts": 19,
-      "reb": 4,
-      "ast": 4,
-      "ts": 50,
-      "oppRank": 7
+      "oppRank": 8
     }
   ]
 }

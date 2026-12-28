@@ -2,61 +2,49 @@
   "season": "2026-27",
   "team": "SAC",
   "gp": 24,
-  "generatedAt": "2026-12-22T19:39:53.871Z",
+  "generatedAt": "2026-12-24T17:06:35.425Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · SAC",
       "minutes": 396,
       "poss": 814,
-      "net": -13.2,
-      "ortg": 102.2,
-      "drtg": 115.4
+      "net": -12.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · SAC",
-      "minutes": 948,
-      "poss": 1970,
-      "net": -11.5,
-      "ortg": 109.5,
-      "drtg": 121
+      "minutes": 996,
+      "poss": 2066,
+      "net": -11.7
     },
     {
       "label": "On, w/o Acuff Jr.",
       "sub": "2026–27 · SAC",
       "minutes": 137,
       "poss": 271,
-      "net": 0.1,
-      "ortg": 104.1,
-      "drtg": 104
+      "net": -2.6
     },
     {
       "label": "On, w/o Hunter",
       "sub": "2026–27 · SAC",
       "minutes": 212,
       "poss": 430,
-      "net": -2.8,
-      "ortg": 109.3,
-      "drtg": 112.1
+      "net": -3
     },
     {
       "label": "On, w/o Sabonis",
       "sub": "2026–27 · SAC",
       "minutes": 201,
       "poss": 408,
-      "net": -9.8,
-      "ortg": 97.8,
-      "drtg": 107.6
+      "net": -9.8
     },
     {
       "label": "Neither Black nor Acuff Jr.",
       "sub": "2026–27 · SAC",
-      "minutes": 185,
-      "poss": 383,
-      "net": -20,
-      "ortg": 102.1,
-      "drtg": 122.2
+      "minutes": 191,
+      "poss": 393,
+      "net": -22.9
     }
   ]
 }

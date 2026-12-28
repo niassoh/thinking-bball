@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "BOS",
-  "gp": 28,
-  "generatedAt": "2026-12-22T19:33:16.645Z",
+  "gp": 30,
+  "generatedAt": "2026-12-26T13:32:30.396Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · BOS",
-      "minutes": 550,
-      "poss": 1118,
-      "net": 10.9,
-      "ortg": 114.9,
-      "drtg": 104
+      "minutes": 594,
+      "poss": 1204,
+      "net": 12.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · BOS",
-      "minutes": 847,
-      "poss": 1686,
-      "net": 7.7,
-      "ortg": 119,
-      "drtg": 111.3
+      "minutes": 904,
+      "poss": 1808,
+      "net": 9.2
     },
     {
       "label": "On, w/o Tatum",
       "sub": "2026–27 · BOS",
-      "minutes": 227,
-      "poss": 454,
-      "net": 5.1,
-      "ortg": 110.2,
-      "drtg": 105.1
+      "minutes": 250,
+      "poss": 497,
+      "net": 7
     },
     {
       "label": "On, w/o White",
       "sub": "2026–27 · BOS",
-      "minutes": 311,
-      "poss": 652,
-      "net": 0.6,
-      "ortg": 108,
-      "drtg": 107.4
+      "minutes": 326,
+      "poss": 684,
+      "net": 1.9
     },
     {
       "label": "On, w/o Pritchard",
       "sub": "2026–27 · BOS",
-      "minutes": 243,
-      "poss": 497,
-      "net": 16.9,
-      "ortg": 118.5,
-      "drtg": 101.6
+      "minutes": 255,
+      "poss": 521,
+      "net": 18.6
     },
     {
       "label": "Neither Scheierman nor Tatum",
       "sub": "2026–27 · BOS",
-      "minutes": 259,
-      "poss": 507,
-      "net": 10.1,
-      "ortg": 120.4,
-      "drtg": 110.3
+      "minutes": 266,
+      "poss": 522,
+      "net": 11.9
     }
   ]
 }

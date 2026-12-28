@@ -1,13 +1,49 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-22T19:44:14.688Z",
+  "generatedAt": "2026-12-28T14:53:37.319Z",
   "recent": {
-    "start": "2026-11-22",
-    "end": "2026-12-21",
+    "start": "2026-11-28",
+    "end": "2026-12-27",
     "games": 13,
-    "seasonGames": 22
+    "seasonGames": 25
   },
   "games": [
+    {
+      "date": "2026-12-27",
+      "gameId": "0022600456",
+      "opp": "PHI",
+      "home": true,
+      "result": "L",
+      "pts": 11,
+      "reb": 9,
+      "ast": 4,
+      "ts": 50,
+      "oppRank": 20
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "0022600445",
+      "opp": "MEM",
+      "home": true,
+      "result": "L",
+      "pts": 5,
+      "reb": 3,
+      "ast": 2,
+      "ts": 41.7,
+      "oppRank": 4
+    },
+    {
+      "date": "2026-12-23",
+      "gameId": "0022600437",
+      "opp": "GSW",
+      "home": true,
+      "result": "W",
+      "pts": 18,
+      "reb": 12,
+      "ast": 4,
+      "ts": 64.3,
+      "oppRank": 17
+    },
     {
       "date": "2026-12-21",
       "gameId": "0022600419",
@@ -18,7 +54,7 @@
       "reb": 4,
       "ast": 1,
       "ts": 50,
-      "oppRank": 15
+      "oppRank": 10
     },
     {
       "date": "2026-12-20",
@@ -30,43 +66,7 @@
       "reb": 5,
       "ast": 2,
       "ts": 89.3,
-      "oppRank": 17
-    },
-    {
-      "date": "2026-12-18",
-      "gameId": "0022600385",
-      "opp": "MIA",
-      "home": false,
-      "result": "L",
-      "pts": 8,
-      "reb": 2,
-      "ast": 2,
-      "ts": 44.4,
-      "oppRank": 8
-    },
-    {
-      "date": "2026-12-16",
-      "gameId": "0022600369",
-      "opp": "CHA",
-      "home": false,
-      "result": "L",
-      "pts": 3,
-      "reb": 3,
-      "ast": 0,
-      "ts": 30,
-      "oppRank": 24
-    },
-    {
-      "date": "2026-12-13",
-      "gameId": "0022600353",
-      "opp": "SAS",
-      "home": false,
-      "result": "L",
-      "pts": 3,
-      "reb": 9,
-      "ast": 1,
-      "ts": 25,
-      "oppRank": 1
+      "oppRank": 15
     }
   ]
 }

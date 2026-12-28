@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "GSW",
-  "gp": 28,
-  "generatedAt": "2026-12-22T19:40:14.162Z",
+  "gp": 32,
+  "generatedAt": "2026-12-28T16:54:32.214Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · GSW",
-      "minutes": 505,
-      "poss": 1033,
-      "net": 1.1,
-      "ortg": 115.6,
-      "drtg": 114.4
+      "minutes": 549,
+      "poss": 1124,
+      "net": 0.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · GSW",
-      "minutes": 843,
-      "poss": 1725,
-      "net": -0.2,
-      "ortg": 114.8,
-      "drtg": 115
+      "minutes": 944,
+      "poss": 1923,
+      "net": -1.6
     },
     {
       "label": "On, w/o Lendeborg",
       "sub": "2026–27 · GSW",
-      "minutes": 275,
-      "poss": 554,
-      "net": 6.8,
-      "ortg": 120.7,
-      "drtg": 113.9
+      "minutes": 301,
+      "poss": 607,
+      "net": 4.1
     },
     {
       "label": "On, w/o Podziemski",
       "sub": "2026–27 · GSW",
-      "minutes": 261,
-      "poss": 533,
-      "net": -9.9,
-      "ortg": 112.1,
-      "drtg": 122
+      "minutes": 283,
+      "poss": 580,
+      "net": -14.8
     },
     {
-      "label": "On, w/o Melton",
+      "label": "On, w/o Green",
       "sub": "2026–27 · GSW",
-      "minutes": 271,
-      "poss": 557,
-      "net": 1,
-      "ortg": 116.2,
-      "drtg": 115.2
+      "minutes": 360,
+      "poss": 742,
+      "net": -4
     },
     {
       "label": "Neither Niang nor Lendeborg",
       "sub": "2026–27 · GSW",
-      "minutes": 180,
-      "poss": 375,
-      "net": 25.4,
-      "ortg": 118.6,
-      "drtg": 93.2
+      "minutes": 196,
+      "poss": 408,
+      "net": 15.7
     }
   ]
 }

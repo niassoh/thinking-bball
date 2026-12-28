@@ -1,13 +1,49 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-22T19:37:29.431Z",
+  "generatedAt": "2026-12-28T16:58:15.953Z",
   "recent": {
-    "start": "2026-11-22",
-    "end": "2026-12-21",
+    "start": "2026-11-28",
+    "end": "2026-12-27",
     "games": 13,
-    "seasonGames": 28
+    "seasonGames": 31
   },
   "games": [
+    {
+      "date": "2026-12-27",
+      "gameId": "0022600456",
+      "opp": "PHI",
+      "home": true,
+      "result": "L",
+      "pts": 21,
+      "reb": 9,
+      "ast": 2,
+      "ts": 80.8,
+      "oppRank": 20
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "0022600445",
+      "opp": "MEM",
+      "home": true,
+      "result": "L",
+      "pts": 14,
+      "reb": 2,
+      "ast": 0,
+      "ts": 50,
+      "oppRank": 4
+    },
+    {
+      "date": "2026-12-23",
+      "gameId": "0022600437",
+      "opp": "GSW",
+      "home": true,
+      "result": "W",
+      "pts": 18,
+      "reb": 7,
+      "ast": 3,
+      "ts": 112.5,
+      "oppRank": 17
+    },
     {
       "date": "2026-12-21",
       "gameId": "0022600419",
@@ -18,7 +54,7 @@
       "reb": 0,
       "ast": 1,
       "ts": 75,
-      "oppRank": 15
+      "oppRank": 10
     },
     {
       "date": "2026-12-20",
@@ -30,43 +66,7 @@
       "reb": 8,
       "ast": 1,
       "ts": 80.8,
-      "oppRank": 17
-    },
-    {
-      "date": "2026-12-18",
-      "gameId": "0022600385",
-      "opp": "MIA",
-      "home": false,
-      "result": "L",
-      "pts": 9,
-      "reb": 2,
-      "ast": 2,
-      "ts": 75,
-      "oppRank": 8
-    },
-    {
-      "date": "2026-12-16",
-      "gameId": "0022600369",
-      "opp": "CHA",
-      "home": false,
-      "result": "L",
-      "pts": 7,
-      "reb": 3,
-      "ast": 0,
-      "ts": 29.2,
-      "oppRank": 24
-    },
-    {
-      "date": "2026-12-13",
-      "gameId": "0022600353",
-      "opp": "SAS",
-      "home": false,
-      "result": "L",
-      "pts": 0,
-      "reb": 2,
-      "ast": 2,
-      "ts": null,
-      "oppRank": 1
+      "oppRank": 15
     }
   ]
 }

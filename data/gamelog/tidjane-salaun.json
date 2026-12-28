@@ -1,13 +1,49 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-22T19:26:48.391Z",
+  "generatedAt": "2026-12-28T14:55:38.272Z",
   "recent": {
-    "start": "2026-11-22",
-    "end": "2026-12-21",
-    "games": 10,
-    "seasonGames": 24
+    "start": "2026-11-28",
+    "end": "2026-12-27",
+    "games": 11,
+    "seasonGames": 27
   },
   "games": [
+    {
+      "date": "2026-12-27",
+      "gameId": "0022600448",
+      "opp": "MIA",
+      "home": false,
+      "result": "W",
+      "pts": 11,
+      "reb": 5,
+      "ast": 0,
+      "ts": 91.7,
+      "oppRank": 16
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "0022600439",
+      "opp": "ATL",
+      "home": false,
+      "result": "W",
+      "pts": 0,
+      "reb": 4,
+      "ast": 2,
+      "ts": null,
+      "oppRank": 14
+    },
+    {
+      "date": "2026-12-23",
+      "gameId": "0022600424",
+      "opp": "ORL",
+      "home": false,
+      "result": "W",
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "ts": 100,
+      "oppRank": 12
+    },
     {
       "date": "2026-12-21",
       "gameId": "0022600410",
@@ -30,43 +66,7 @@
       "reb": 2,
       "ast": 1,
       "ts": 150,
-      "oppRank": 12
-    },
-    {
-      "date": "2026-12-18",
-      "gameId": "0022600384",
-      "opp": "OKC",
-      "home": true,
-      "result": "W",
-      "pts": 12,
-      "reb": 3,
-      "ast": 3,
-      "ts": 150,
-      "oppRank": 10
-    },
-    {
-      "date": "2026-12-16",
-      "gameId": "0022600369",
-      "opp": "LAC",
-      "home": true,
-      "result": "W",
-      "pts": 9,
-      "reb": 5,
-      "ast": 0,
-      "ts": 112.5,
-      "oppRank": 28
-    },
-    {
-      "date": "2026-12-14",
-      "gameId": "0022600355",
-      "opp": "TOR",
-      "home": true,
-      "result": "W",
-      "pts": 9,
-      "reb": 2,
-      "ast": 0,
-      "ts": 112.5,
-      "oppRank": 16
+      "oppRank": 13
     }
   ]
 }

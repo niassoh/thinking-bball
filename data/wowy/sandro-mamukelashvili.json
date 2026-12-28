@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "LAL",
-  "gp": 29,
-  "generatedAt": "2026-12-22T19:34:02.323Z",
+  "gp": 32,
+  "generatedAt": "2026-12-28T16:56:57.871Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · LAL",
-      "minutes": 590,
-      "poss": 1234,
-      "net": 3.7,
-      "ortg": 118.3,
-      "drtg": 114.7
+      "minutes": 620,
+      "poss": 1299,
+      "net": 1.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · LAL",
-      "minutes": 807,
-      "poss": 1644,
-      "net": 7.5,
-      "ortg": 118.5,
-      "drtg": 110.9
+      "minutes": 873,
+      "poss": 1779,
+      "net": 5.7
     },
     {
       "label": "On, w/o Kessler",
       "sub": "2026–27 · LAL",
-      "minutes": 405,
-      "poss": 859,
-      "net": 0.2,
-      "ortg": 113.6,
-      "drtg": 113.4
-    },
-    {
-      "label": "On, w/o Dončić",
-      "sub": "2026–27 · LAL",
-      "minutes": 196,
-      "poss": 393,
-      "net": -7.9,
-      "ortg": 110.3,
-      "drtg": 118.2
+      "minutes": 428,
+      "poss": 913,
+      "net": -0.4
     },
     {
       "label": "On, w/o Reaves",
       "sub": "2026–27 · LAL",
-      "minutes": 339,
-      "poss": 702,
-      "net": 0.8,
-      "ortg": 114.3,
-      "drtg": 113.6
+      "minutes": 358,
+      "poss": 745,
+      "net": 0.1
+    },
+    {
+      "label": "On, w/o Dončić",
+      "sub": "2026–27 · LAL",
+      "minutes": 220,
+      "poss": 444,
+      "net": -14
     },
     {
       "label": "Neither Mamukelashvili nor Kessler",
       "sub": "2026–27 · LAL",
-      "minutes": 94,
-      "poss": 216,
-      "net": -13.8,
-      "ortg": 105.7,
-      "drtg": 119.5
+      "minutes": 113,
+      "poss": 257,
+      "net": -21.8
     }
   ]
 }

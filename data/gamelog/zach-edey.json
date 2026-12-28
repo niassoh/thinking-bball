@@ -1,13 +1,49 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-22T16:54:44.743Z",
+  "generatedAt": "2026-12-28T16:56:19.088Z",
   "recent": {
-    "start": "2026-11-22",
-    "end": "2026-12-21",
+    "start": "2026-11-28",
+    "end": "2026-12-27",
     "games": 12,
-    "seasonGames": 25
+    "seasonGames": 28
   },
   "games": [
+    {
+      "date": "2026-12-27",
+      "gameId": "0022600457",
+      "opp": "LAL",
+      "home": false,
+      "result": "L",
+      "pts": 12,
+      "reb": 11,
+      "ast": 0,
+      "ts": 66.7,
+      "oppRank": 6
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "0022600445",
+      "opp": "LAC",
+      "home": false,
+      "result": "W",
+      "pts": 9,
+      "reb": 4,
+      "ast": 0,
+      "ts": 64.3,
+      "oppRank": 28
+    },
+    {
+      "date": "2026-12-23",
+      "gameId": "0022600431",
+      "opp": "TOR",
+      "home": true,
+      "result": "W",
+      "pts": 9,
+      "reb": 5,
+      "ast": 2,
+      "ts": 75,
+      "oppRank": 19
+    },
     {
       "date": "2026-12-21",
       "gameId": "0022600416",
@@ -18,7 +54,7 @@
       "reb": 8,
       "ast": 1,
       "ts": 68.8,
-      "oppRank": 25
+      "oppRank": 26
     },
     {
       "date": "2026-12-20",
@@ -30,43 +66,7 @@
       "reb": 8,
       "ast": 3,
       "ts": 50,
-      "oppRank": 19
-    },
-    {
-      "date": "2026-12-18",
-      "gameId": "0022600391",
-      "opp": "HOU",
-      "home": true,
-      "result": "L",
-      "pts": 9,
-      "reb": 6,
-      "ast": 0,
-      "ts": 90,
-      "oppRank": 2
-    },
-    {
-      "date": "2026-12-16",
-      "gameId": "0022600376",
-      "opp": "MIA",
-      "home": true,
-      "result": "W",
-      "pts": 6,
-      "reb": 6,
-      "ast": 0,
-      "ts": 50,
-      "oppRank": 8
-    },
-    {
-      "date": "2026-12-14",
-      "gameId": "0022600361",
-      "opp": "GSW",
-      "home": true,
-      "result": "W",
-      "pts": 10,
-      "reb": 6,
-      "ast": 2,
-      "ts": 71.4,
-      "oppRank": 18
+      "oppRank": 21
     }
   ]
 }

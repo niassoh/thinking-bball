@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "HOU",
-  "gp": 29,
-  "generatedAt": "2026-12-22T19:41:36.028Z",
+  "gp": 31,
+  "generatedAt": "2026-12-28T14:55:09.492Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · HOU",
-      "minutes": 973,
-      "poss": 1970,
-      "net": 12.2,
-      "ortg": 123.6,
-      "drtg": 111.4
+      "minutes": 1003,
+      "poss": 2030,
+      "net": 13.4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · HOU",
-      "minutes": 428,
-      "poss": 849,
-      "net": 2.4,
-      "ortg": 117.1,
-      "drtg": 114.7
-    },
-    {
-      "label": "On, w/o Smith Jr.",
-      "sub": "2026–27 · HOU",
-      "minutes": 361,
-      "poss": 750,
-      "net": 11.7,
-      "ortg": 122.6,
-      "drtg": 110.9
+      "minutes": 447,
+      "poss": 885,
+      "net": 0.5
     },
     {
       "label": "On, w/o Thompson",
       "sub": "2026–27 · HOU",
-      "minutes": 320,
-      "poss": 648,
-      "net": 17.7,
-      "ortg": 126,
-      "drtg": 108.3
+      "minutes": 333,
+      "poss": 673,
+      "net": 23.2
+    },
+    {
+      "label": "On, w/o Smith Jr.",
+      "sub": "2026–27 · HOU",
+      "minutes": 391,
+      "poss": 810,
+      "net": 14.5
     },
     {
       "label": "On, w/o Sengun",
       "sub": "2026–27 · HOU",
-      "minutes": 356,
-      "poss": 729,
-      "net": 4.8,
-      "ortg": 117.8,
-      "drtg": 113
+      "minutes": 366,
+      "poss": 749,
+      "net": 5.2
     },
     {
-      "label": "Neither Durant nor Smith Jr.",
+      "label": "Neither Durant nor Thompson",
       "sub": "2026–27 · HOU",
-      "minutes": 115,
-      "poss": 230,
-      "net": -16.1,
-      "ortg": 106.6,
-      "drtg": 122.7
+      "minutes": 174,
+      "poss": 348,
+      "net": -0.3
     }
   ]
 }

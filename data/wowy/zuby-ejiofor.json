@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "ATL",
-  "gp": 22,
-  "generatedAt": "2026-12-22T19:35:52.977Z",
+  "gp": 25,
+  "generatedAt": "2026-12-28T14:55:53.890Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · ATL",
-      "minutes": 333,
-      "poss": 677,
-      "net": 12.3,
-      "ortg": 116.8,
-      "drtg": 104.6
+      "minutes": 374,
+      "poss": 759,
+      "net": 10.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · ATL",
-      "minutes": 1016,
-      "poss": 2149,
-      "net": -1.7,
-      "ortg": 111.2,
-      "drtg": 112.9
+      "minutes": 1071,
+      "poss": 2257,
+      "net": -0.1
     },
     {
       "label": "On, w/o Daniels",
       "sub": "2026–27 · ATL",
-      "minutes": 139,
-      "poss": 282,
-      "net": 3.5,
-      "ortg": 117.7,
-      "drtg": 114.2
+      "minutes": 162,
+      "poss": 328,
+      "net": 2.1
     },
     {
       "label": "On, w/o Alexander-Walker",
       "sub": "2026–27 · ATL",
-      "minutes": 250,
-      "poss": 502,
-      "net": 15.5,
-      "ortg": 115.7,
-      "drtg": 100.2
+      "minutes": 275,
+      "poss": 552,
+      "net": 14.5
     },
     {
       "label": "On, w/o Okongwu",
       "sub": "2026–27 · ATL",
-      "minutes": 300,
-      "poss": 613,
-      "net": 13.6,
-      "ortg": 116.3,
-      "drtg": 102.8
+      "minutes": 327,
+      "poss": 667,
+      "net": 10.9
     },
     {
       "label": "Neither Ejiofor nor Daniels",
       "sub": "2026–27 · ATL",
-      "minutes": 301,
-      "poss": 652,
-      "net": -11.5,
-      "ortg": 114.2,
-      "drtg": 125.7
+      "minutes": 308,
+      "poss": 670,
+      "net": -11.1
     }
   ]
 }

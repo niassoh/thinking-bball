@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "MIA",
-  "gp": 29,
-  "generatedAt": "2026-12-22T19:35:56.475Z",
+  "gp": 32,
+  "generatedAt": "2026-12-28T16:59:12.668Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MIA",
-      "minutes": 535,
-      "poss": 1125,
-      "net": 5.7,
-      "ortg": 117.2,
-      "drtg": 111.6
+      "minutes": 571,
+      "poss": 1199,
+      "net": 3.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MIA",
-      "minutes": 862,
-      "poss": 1807,
-      "net": 1.3,
-      "ortg": 117.8,
-      "drtg": 116.5
+      "minutes": 922,
+      "poss": 1933,
+      "net": -2
     },
     {
       "label": "On, w/o Mitchell",
       "sub": "2026–27 · MIA",
-      "minutes": 272,
-      "poss": 578,
-      "net": 4.7,
-      "ortg": 114.9,
-      "drtg": 110.2
+      "minutes": 301,
+      "poss": 636,
+      "net": 1.1
     },
     {
       "label": "On, w/o Adebayo",
       "sub": "2026–27 · MIA",
-      "minutes": 276,
-      "poss": 589,
-      "net": 7.2,
-      "ortg": 118.4,
-      "drtg": 111.2
+      "minutes": 303,
+      "poss": 645,
+      "net": 4.8
     },
     {
       "label": "On, w/o Antetokounmpo",
       "sub": "2026–27 · MIA",
-      "minutes": 298,
-      "poss": 618,
-      "net": 5.8,
-      "ortg": 118,
-      "drtg": 112.2
+      "minutes": 316,
+      "poss": 656,
+      "net": 3.7
     },
     {
       "label": "Neither Portis Jr. nor Mitchell",
       "sub": "2026–27 · MIA",
-      "minutes": 139,
-      "poss": 303,
-      "net": -4.9,
-      "ortg": 108.8,
-      "drtg": 113.6
+      "minutes": 154,
+      "poss": 339,
+      "net": -14.5
     }
   ]
 }

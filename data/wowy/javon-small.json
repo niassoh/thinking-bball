@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "MEM",
-  "gp": 23,
-  "generatedAt": "2026-12-22T19:48:26.570Z",
+  "gp": 26,
+  "generatedAt": "2026-12-28T14:33:14.484Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MEM",
-      "minutes": 412,
-      "poss": 812,
-      "net": -1.6,
-      "ortg": 119.6,
-      "drtg": 121.2
+      "minutes": 448,
+      "poss": 890,
+      "net": 0
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MEM",
-      "minutes": 1081,
-      "poss": 2223,
-      "net": 8.6,
-      "ortg": 116.2,
-      "drtg": 107.6
+      "minutes": 1141,
+      "poss": 2344,
+      "net": 10.1
     },
     {
       "label": "On, w/o Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 296,
-      "poss": 577,
-      "net": -3.4,
-      "ortg": 113.5,
-      "drtg": 117
+      "minutes": 305,
+      "poss": 596,
+      "net": -3.9
     },
     {
       "label": "On, w/o Spencer",
       "sub": "2026–27 · MEM",
-      "minutes": 282,
-      "poss": 552,
-      "net": -6.2,
-      "ortg": 114.9,
-      "drtg": 121.1
+      "minutes": 315,
+      "poss": 625,
+      "net": -4
     },
     {
       "label": "On, w/o Wells",
       "sub": "2026–27 · MEM",
-      "minutes": 289,
-      "poss": 571,
-      "net": 6.8,
-      "ortg": 125.2,
-      "drtg": 118.4
+      "minutes": 311,
+      "poss": 620,
+      "net": 7.3
     },
     {
       "label": "Neither Small nor Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 307,
-      "poss": 623,
-      "net": 7.2,
-      "ortg": 111.1,
-      "drtg": 104
+      "minutes": 341,
+      "poss": 693,
+      "net": 9.2
     }
   ]
 }

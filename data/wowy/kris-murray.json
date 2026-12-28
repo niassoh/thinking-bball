@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "MEM",
-  "gp": 27,
-  "generatedAt": "2026-12-22T19:44:03.176Z",
+  "gp": 29,
+  "generatedAt": "2026-12-27T17:00:29.850Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · MEM",
-      "minutes": 538,
-      "poss": 1083,
-      "net": 9.6,
-      "ortg": 116,
-      "drtg": 106.3
+      "minutes": 584,
+      "poss": 1174,
+      "net": 11.4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · MEM",
-      "minutes": 954,
-      "poss": 1952,
-      "net": 3.8,
-      "ortg": 117.7,
-      "drtg": 114
+      "minutes": 1004,
+      "poss": 2059,
+      "net": 5
     },
     {
       "label": "On, w/o Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 177,
-      "poss": 354,
-      "net": 11.2,
-      "ortg": 115.4,
-      "drtg": 104.2
+      "minutes": 197,
+      "poss": 396,
+      "net": 14.7
     },
     {
       "label": "On, w/o Spencer",
       "sub": "2026–27 · MEM",
-      "minutes": 216,
-      "poss": 433,
-      "net": 5.2,
-      "ortg": 107.7,
-      "drtg": 102.5
+      "minutes": 219,
+      "poss": 439,
+      "net": 2.3
     },
     {
       "label": "On, w/o Wells",
       "sub": "2026–27 · MEM",
-      "minutes": 330,
-      "poss": 669,
-      "net": 13.1,
-      "ortg": 120.3,
-      "drtg": 107.2
+      "minutes": 352,
+      "poss": 714,
+      "net": 16.5
     },
     {
       "label": "Neither Murray nor Coward",
       "sub": "2026–27 · MEM",
-      "minutes": 425,
-      "poss": 847,
-      "net": -1.7,
-      "ortg": 111,
-      "drtg": 112.7
+      "minutes": 449,
+      "poss": 894,
+      "net": -1.9
     }
   ]
 }

@@ -2,61 +2,49 @@
   "season": "2026-27",
   "team": "IND",
   "gp": 21,
-  "generatedAt": "2026-12-22T19:42:46.750Z",
+  "generatedAt": "2026-12-27T14:17:02.098Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · IND",
       "minutes": 442,
       "poss": 918,
-      "net": 2.3,
-      "ortg": 112.4,
-      "drtg": 110.1
+      "net": 0.7
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · IND",
-      "minutes": 951,
-      "poss": 1975,
-      "net": -0.6,
-      "ortg": 115.2,
-      "drtg": 115.7
+      "minutes": 1047,
+      "poss": 2163,
+      "net": 1.4
     },
     {
       "label": "On, w/o Siakam",
       "sub": "2026–27 · IND",
       "minutes": 235,
       "poss": 493,
-      "net": 1.7,
-      "ortg": 112,
-      "drtg": 110.3
+      "net": 0.6
     },
     {
       "label": "On, w/o Nembhard",
       "sub": "2026–27 · IND",
       "minutes": 288,
       "poss": 599,
-      "net": -2,
-      "ortg": 108.4,
-      "drtg": 110.4
+      "net": -3.8
     },
     {
       "label": "On, w/o Nesmith",
       "sub": "2026–27 · IND",
       "minutes": 312,
       "poss": 651,
-      "net": 4.8,
-      "ortg": 112.6,
-      "drtg": 107.8
+      "net": 2.5
     },
     {
       "label": "Neither Jackson nor Siakam",
       "sub": "2026–27 · IND",
-      "minutes": 270,
-      "poss": 574,
-      "net": -2.5,
-      "ortg": 110.9,
-      "drtg": 113.3
+      "minutes": 307,
+      "poss": 648,
+      "net": -2
     }
   ]
 }

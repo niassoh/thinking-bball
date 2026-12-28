@@ -1,13 +1,49 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-22T16:52:39.456Z",
+  "generatedAt": "2026-12-28T16:54:04.689Z",
   "recent": {
-    "start": "2026-11-22",
-    "end": "2026-12-21",
-    "games": 4,
-    "seasonGames": 17
+    "start": "2026-11-28",
+    "end": "2026-12-27",
+    "games": 5,
+    "seasonGames": 20
   },
   "games": [
+    {
+      "date": "2026-12-27",
+      "gameId": "0022600456",
+      "opp": "LAC",
+      "home": false,
+      "result": "W",
+      "pts": 5,
+      "reb": 3,
+      "ast": 0,
+      "ts": 83.3,
+      "oppRank": 28
+    },
+    {
+      "date": "2026-12-25",
+      "gameId": "0022600012",
+      "opp": "LAL",
+      "home": false,
+      "result": "W",
+      "pts": 5,
+      "reb": 4,
+      "ast": 3,
+      "ts": 62.5,
+      "oppRank": 6
+    },
+    {
+      "date": "2026-12-23",
+      "gameId": "0022600430",
+      "opp": "HOU",
+      "home": true,
+      "result": "L",
+      "pts": 6,
+      "reb": 5,
+      "ast": 2,
+      "ts": 60,
+      "oppRank": 3
+    },
     {
       "date": "2026-12-21",
       "gameId": "0022600410",
@@ -18,7 +54,7 @@
       "reb": 1,
       "ast": 1,
       "ts": 100,
-      "oppRank": 24
+      "oppRank": 23
     },
     {
       "date": "2026-12-17",
@@ -30,43 +66,7 @@
       "reb": 5,
       "ast": 4,
       "ts": 150,
-      "oppRank": 11
-    },
-    {
-      "date": "2026-11-25",
-      "gameId": "0022600055",
-      "opp": "MIA",
-      "home": true,
-      "result": "W",
-      "pts": 5,
-      "reb": 4,
-      "ast": 0,
-      "ts": 35.7,
       "oppRank": 8
-    },
-    {
-      "date": "2026-11-23",
-      "gameId": "0022600288",
-      "opp": "POR",
-      "home": true,
-      "result": "L",
-      "pts": 2,
-      "reb": 2,
-      "ast": 2,
-      "ts": 16.7,
-      "oppRank": 12
-    },
-    {
-      "date": "2026-11-16",
-      "gameId": "0022600248",
-      "opp": "BKN",
-      "home": false,
-      "result": "W",
-      "pts": 8,
-      "reb": 11,
-      "ast": 1,
-      "ts": 57.1,
-      "oppRank": 23
     }
   ]
 }

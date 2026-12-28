@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "CLE",
-  "gp": 25,
-  "generatedAt": "2026-12-22T19:32:41.907Z",
+  "gp": 27,
+  "generatedAt": "2026-12-28T14:42:42.149Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · CLE",
-      "minutes": 552,
-      "poss": 1133,
-      "net": -2.9,
-      "ortg": 117.8,
-      "drtg": 120.7
+      "minutes": 573,
+      "poss": 1175,
+      "net": -2.3
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · CLE",
-      "minutes": 893,
-      "poss": 1843,
-      "net": -1.7,
-      "ortg": 114.6,
-      "drtg": 116.4
+      "minutes": 921,
+      "poss": 1899,
+      "net": -1.1
     },
     {
       "label": "On, w/o Mitchell",
       "sub": "2026–27 · CLE",
-      "minutes": 267,
-      "poss": 539,
-      "net": -3.8,
-      "ortg": 111.1,
-      "drtg": 114.9
+      "minutes": 278,
+      "poss": 561,
+      "net": -1.2
     },
     {
       "label": "On, w/o Harden",
       "sub": "2026–27 · CLE",
-      "minutes": 253,
-      "poss": 528,
-      "net": 2.1,
-      "ortg": 126.1,
-      "drtg": 124
+      "minutes": 262,
+      "poss": 544,
+      "net": 0
     },
     {
       "label": "On, w/o Allen",
       "sub": "2026–27 · CLE",
-      "minutes": 323,
-      "poss": 656,
-      "net": -3.4,
-      "ortg": 117.3,
-      "drtg": 120.7
+      "minutes": 333,
+      "poss": 676,
+      "net": -2.5
     },
     {
       "label": "Neither Thomas nor Mitchell",
       "sub": "2026–27 · CLE",
-      "minutes": 190,
-      "poss": 389,
-      "net": -2.5,
-      "ortg": 110.9,
-      "drtg": 113.5
+      "minutes": 192,
+      "poss": 394,
+      "net": -5.8
     }
   ]
 }

@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "ATL",
-  "gp": 24,
-  "generatedAt": "2026-12-22T19:49:17.429Z",
+  "gp": 27,
+  "generatedAt": "2026-12-28T14:16:27.467Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · ATL",
-      "minutes": 619,
-      "poss": 1295,
-      "net": -5.3,
-      "ortg": 111.2,
-      "drtg": 116.5
+      "minutes": 679,
+      "poss": 1416,
+      "net": -3.4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · ATL",
-      "minutes": 730,
-      "poss": 1532,
-      "net": 7.6,
-      "ortg": 113.7,
-      "drtg": 106.1
+      "minutes": 766,
+      "poss": 1600,
+      "net": 7.8
     },
     {
       "label": "On, w/o Daniels",
       "sub": "2026–27 · ATL",
-      "minutes": 306,
-      "poss": 654,
-      "net": -5.1,
-      "ortg": 117.6,
-      "drtg": 122.7
+      "minutes": 329,
+      "poss": 704,
+      "net": -5.5
     },
     {
       "label": "On, w/o Alexander-Walker",
       "sub": "2026–27 · ATL",
-      "minutes": 148,
-      "poss": 296,
-      "net": -5.8,
-      "ortg": 108.9,
-      "drtg": 114.7
+      "minutes": 153,
+      "poss": 308,
+      "net": -7.1
     },
     {
       "label": "On, w/o Okongwu",
       "sub": "2026–27 · ATL",
-      "minutes": 228,
-      "poss": 485,
-      "net": 1,
-      "ortg": 113.5,
-      "drtg": 112.5
+      "minutes": 245,
+      "poss": 521,
+      "net": 1
     },
     {
       "label": "Neither Flemings nor Daniels",
       "sub": "2026–27 · ATL",
-      "minutes": 134,
-      "poss": 280,
-      "net": -11.2,
-      "ortg": 109.9,
-      "drtg": 121.1
+      "minutes": 142,
+      "poss": 294,
+      "net": -9.5
     }
   ]
 }

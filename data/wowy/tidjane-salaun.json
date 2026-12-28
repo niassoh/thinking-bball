@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "CHA",
-  "gp": 24,
-  "generatedAt": "2026-12-22T19:26:48.395Z",
+  "gp": 27,
+  "generatedAt": "2026-12-28T14:55:38.274Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · CHA",
-      "minutes": 318,
-      "poss": 621,
-      "net": -4.5,
-      "ortg": 109.5,
-      "drtg": 114
+      "minutes": 344,
+      "poss": 668,
+      "net": -4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · CHA",
-      "minutes": 1036,
-      "poss": 2024,
-      "net": -4.8,
-      "ortg": 110.2,
-      "drtg": 115.1
+      "minutes": 1106,
+      "poss": 2159,
+      "net": -3.8
     },
     {
       "label": "On, w/o Reid",
       "sub": "2026–27 · CHA",
-      "minutes": 217,
-      "poss": 425,
-      "net": -7.6,
-      "ortg": 102.6,
-      "drtg": 110.3
+      "minutes": 233,
+      "poss": 451,
+      "net": -5.5
     },
     {
       "label": "On, w/o Miller",
       "sub": "2026–27 · CHA",
-      "minutes": 195,
-      "poss": 383,
-      "net": -0.5,
-      "ortg": 112.7,
-      "drtg": 113.2
+      "minutes": 206,
+      "poss": 402,
+      "net": -2
     },
     {
       "label": "On, w/o Diabaté",
       "sub": "2026–27 · CHA",
-      "minutes": 176,
-      "poss": 345,
-      "net": -6.9,
-      "ortg": 108.5,
-      "drtg": 115.5
+      "minutes": 202,
+      "poss": 392,
+      "net": -3.6
     },
     {
       "label": "Neither Salaün nor Reid",
       "sub": "2026–27 · CHA",
-      "minutes": 207,
-      "poss": 392,
-      "net": -4.5,
-      "ortg": 117.1,
-      "drtg": 121.7
+      "minutes": 219,
+      "poss": 410,
+      "net": -6.6
     }
   ]
 }
