@@ -285,8 +285,8 @@ app.get('/api/teams', (req, res) => {
 });
 
 // The Team board: every team's season from the team sheet (lib/teamboard.js).
-app.get('/api/teamboard/:season', (req, res) => {
-  const doc = /^\d{4}-\d{2}$/.test(req.params.season) ? teamboard(req.params.season) : null;
+app.get(['/api/teamboard/:season', '/api/playoffs/teamboard/:season'], (req, res) => {
+  const doc = /^\d{4}-\d{2}$/.test(req.params.season) ? teamboard(req.params.season, seasonType(req)) : null;
   if (!doc) {
     return res.status(404).json({ message: 'No team board for that season' });
   }

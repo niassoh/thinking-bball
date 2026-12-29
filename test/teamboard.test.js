@@ -1,6 +1,6 @@
 const test = require('node:test')
 const assert = require('node:assert')
-const { boardOf } = require('../lib/teamboard')
+const { boardOf, teamboard } = require('../lib/teamboard')
 
 const sheet = {
   values: [
@@ -27,7 +27,7 @@ test('teamboard: the sheet as a board, by its categories, ranked among the teams
   assert.strictEqual(b.stats['Def Trans share'].neutral, true)
   assert.strictEqual(b.stats['Def PnR PPC'].lowerBetter, true)
   // A win pace isn't a style, and one the sheet leaves unformatted shows one decimal.
-  assert.deepStrictEqual(boardOf({ values: [['Tm', 'Forecast win pace', 'OPace'], ['Category', 'Overview', 'Offense'], ['OKC', '46.26685839', '13.6']] }, '2025-26').stats['Forecast win pace'], { dec: 1, lowerBetter: false, neutral: false, desc: null })
+  assert.deepStrictEqual(boardOf({ values: [['Tm', 'Adjusted Win Pace', 'OPace'], ['Category', 'Overview', 'Offense'], ['OKC', '46.26685839', '13.6']] }, '2025-26').stats['Adjusted Win Pace'], { dec: 1, lowerBetter: false, neutral: false, desc: null })
   // Decimals as the Rounding row gives them, else as the values have them.
   assert.strictEqual(b.stats['Health Score'].dec, 0)
   assert.strictEqual(b.stats['Def PnR PPC'].dec, 2)
@@ -41,4 +41,12 @@ test('teamboard: the sheet as a board, by its categories, ranked among the teams
   assert.deepStrictEqual([okc.p[0], okc.p[1], okc.p[3], okc.p[6]], [67, 67, 33, 67])
   assert.strictEqual(okc.name, 'Thunder')
   assert.strictEqual(b.teams.length, 3)
+})
+
+test('teamboard: the playoffs have their own board, sixteen teams a season', () => {
+  const po = teamboard('2025-26', 'playoffs')
+  assert.strictEqual(po.teams.length, 16)
+  assert.ok(po.labels.includes('Playoff SRS'))
+  assert.strictEqual(teamboard('2025-26').teams.length, 30)
+  assert.ok(!teamboard('2025-26').labels.includes('Playoff SRS'))
 })

@@ -18,13 +18,17 @@ const SHEET = (process.argv.find(a => a.startsWith('--sheet=')) || '').slice('--
 // column the season) in place of a read of the sheet, which holds one season at a time: how
 // past seasons are filled. Nothing is written to the sheet.
 const CSV = (process.argv.find(a => a.startsWith('--csv=')) || '').slice('--csv='.length)
+// --playoffs, with --csv: Ben's export of the playoffs' Format (16 teams a season), cached as
+// teamcat-playoffs-<yy>.
+const PLAYOFFS = process.argv.includes('--playoffs')
+if (PLAYOFFS && !CSV) throw new Error('--playoffs reads an export: give --csv=<file>')
 // --settle (the backfill): read only once every import has loaded (see settle below).
 const SETTLE = process.argv.includes('--settle')
 // --no-nudge: read the sheet as it stands, for a sheet already loaded (the nudge refetches
 // every import, and Google can leave some stuck for hours).
 const NUDGE = !process.argv.includes('--no-nudge')
 if (!/^\d{4}-\d{2}$/.test(season)) throw new Error('give the season the team sheet holds: --season=2026-27')
-const KEY = 'teamcat-' + season.slice(5)
+const KEY = (PLAYOFFS ? 'teamcat-playoffs-' : 'teamcat-') + season.slice(5)
 
 const getDate = () => {
   function formatAMPM (date) {

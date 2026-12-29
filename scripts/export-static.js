@@ -6,6 +6,7 @@
 //   <out>/api/profile/<slug>.json      every player, plus old slug spellings
 //   <out>/api/leaderboard/{index,<season>}.json  the Leaderboard page's seasons, and each one
 //   <out>/api/teamboard/{index,<season>}.json  the Team board's seasons (and `units`, those with units), and every team's season in each (lib/teamboard.js)
+//                                      and the same under playoffs/ for its playoff teams
 //   <out>/api/teamunits/<season>.json  each team's most-played and best units (the team card)
 //   <out>/api/units/<season>/<TEAM>.json  a team's units as counts (the Team board's units view)
 //   <out>/api/playoffs/leaderboard/delta/<season>.json  playoffs minus regular season
@@ -92,6 +93,13 @@ const exportStatic = out => {
     }
   }
   write('teamboard/index.json', { seasons: boards, units: unitSeasons })
+  fs.mkdirSync(path.join(api, 'playoffs', 'teamboard'), { recursive: true })
+  const runs = TEAMBOARD_SEASONS.filter(season => {
+    const board = teamboard(season, 'playoffs')
+    if (board) write(`playoffs/teamboard/${season}.json`, board)
+    return board
+  })
+  write('playoffs/teamboard/index.json', { seasons: runs })
 
   const keys = new Map()
   for (const { label } of ALL_STATS) {
