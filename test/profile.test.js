@@ -239,17 +239,18 @@ test('recent shift: a season under 30 days old sets the season so far against la
   assert.strictEqual(out.shotShift, null)
 })
 
-test('shift cards: Time of Poss % for the seasons that have it, in the career view, and not the playoffs\', whose sheet dropped it', () => {
+test('shift cards: Time of Poss % for the seasons that have it, in the career view, and the playoffs since tracking began', () => {
   const has = shift => !!shift && shift.stats.some(r => r.stat === 'Time of Poss %')
   const wade = buildProfile('dwyane-wade')
   const career = season => wade.seasons.find(s => s.season === season).career
   assert.ok(has(career('2015-16')))
-  // Ben's Format export has it back to 1996-97, before NBA.com's tracking; the playoff sheet has none.
+  // Ben's Format export has it back to 1996-97, before NBA.com's tracking; his playoff export from 2013-14.
   assert.ok(has(career('2009-10')))
   const po = buildProfile('lebron-james', { type: 'playoffs' })
   const run = season => po.seasons.find(s => s.season === season).shift
   assert.ok(run('2017-18').stats.some(r => r.stat === 'BPM'))
-  assert.ok(!has(run('2017-18')))
+  assert.ok(has(run('2017-18')))
+  assert.ok(!has(run('2011-12')))
 })
 
 test('player index: active players without a portrait are ordered by (BPM + 2) x minutes over 3 seasons, weighted 1/2/3', () => {
@@ -767,7 +768,7 @@ test('leaderboard recent: the last 30 days as the sheet scoped them, with the st
   assert.ok(!doc.stats.BPM.na)
 })
 
-test('playoffs: LIFT for every run, with the model\'s spans; stats their sheet lacks are gone', () => {
+test('playoffs: LIFT for every run, with the model\'s spans; stats their sheet leaves blank aren\'t there', () => {
   const spans = require('../data/lift-spans.json').playoffs
   const { labels, players } = leaderboard('2022-23', { type: 'playoffs' })
   const lebron = players.find(p => p.slug === 'lebron-james')
@@ -777,7 +778,8 @@ test('playoffs: LIFT for every run, with the model\'s spans; stats their sheet l
   assert.strictEqual(lebron.liftSpans[1][0], 5.81)
   assert.strictEqual(lebron.liftSpans[16][0], 9.37)
   assert.deepStrictEqual(lebron.liftSpans, spans[2544][2023])
-  for (const l of ['Time of Poss %', 'Drives / 36', 'DP RAPM', 'HC pts/75']) assert.ok(!labels.includes(l), l)
+  for (const l of ['DP RAPM', 'CORP', 'mSQ impact']) assert.ok(!labels.includes(l), l)
+  for (const l of ['Time of Poss %', 'HC pts/75', 'Trans pts/75']) assert.notStrictEqual(lebron.v[labels.indexOf(l)] ?? null, null, l)
   assert.ok(labels.includes('BPM'))
   const po = buildProfile('lebron-james', { type: 'playoffs' })
   assert.deepStrictEqual(po.seasons.find(s => s.season === '2022-23').liftSpans, lebron.liftSpans)
