@@ -1,7 +1,7 @@
 {
   "team": "WAS",
   "season": "2026-27",
-  "generatedAt": "2026-12-27T18:01:35.949Z",
+  "generatedAt": "2026-12-29T13:04:47.653Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,15 +13,15 @@
           "status": null
         },
         {
-          "name": "Tre Johnson",
-          "slug": "tre-johnson",
-          "espnId": "5238230",
-          "status": null
-        },
-        {
           "name": "Bub Carrington",
           "slug": "bub-carrington",
           "espnId": "4845374",
+          "status": null
+        },
+        {
+          "name": "Tre Johnson",
+          "slug": "tre-johnson",
+          "espnId": "5238230",
           "status": null
         },
         {
@@ -39,18 +39,18 @@
           "name": "Kyshawn George",
           "slug": "kyshawn-george",
           "espnId": "5174563",
-          "status": "OUT"
-        },
-        {
-          "name": "Bilal Coulibaly",
-          "slug": "bilal-coulibaly",
-          "espnId": "5104155",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Tre Johnson",
           "slug": "tre-johnson",
           "espnId": "5238230",
+          "status": null
+        },
+        {
+          "name": "Bilal Coulibaly",
+          "slug": "bilal-coulibaly",
+          "espnId": "5104155",
           "status": null
         },
         {
@@ -71,12 +71,6 @@
           "status": null
         },
         {
-          "name": "Khris Middleton",
-          "slug": "khris-middleton",
-          "espnId": "6609",
-          "status": null
-        },
-        {
           "name": "Bilal Coulibaly",
           "slug": "bilal-coulibaly",
           "espnId": "5104155",
@@ -86,6 +80,12 @@
           "name": "Will Riley",
           "slug": "will-riley",
           "espnId": "5144126",
+          "status": "DTD"
+        },
+        {
+          "name": "Kyshawn George",
+          "slug": "kyshawn-george",
+          "espnId": "5174563",
           "status": "DTD"
         }
       ]
@@ -106,15 +106,15 @@
           "status": "DTD"
         },
         {
-          "name": "Khris Middleton",
-          "slug": "khris-middleton",
-          "espnId": "6609",
-          "status": null
-        },
-        {
           "name": "AJ Dybantsa",
           "slug": "aj-dybantsa",
           "espnId": "5142718",
+          "status": null
+        },
+        {
+          "name": "Bilal Coulibaly",
+          "slug": "bilal-coulibaly",
+          "espnId": "5104155",
           "status": null
         }
       ]

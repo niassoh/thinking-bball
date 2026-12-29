@@ -1,7 +1,7 @@
 {
   "team": "OKC",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T13:04:13.190Z",
+  "generatedAt": "2026-12-29T13:04:43.996Z",
   "rows": [
     {
       "pos": "PG",
@@ -10,7 +10,7 @@
           "name": "Shai Gilgeous-Alexander",
           "slug": "shai-gilgeous-alexander",
           "espnId": "4278073",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Nikola Topic",
@@ -80,7 +80,7 @@
           "name": "Alex Caruso",
           "slug": "alex-caruso",
           "espnId": "2991350",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Micah Peavy",
@@ -97,13 +97,7 @@
           "name": "Alex Caruso",
           "slug": "alex-caruso",
           "espnId": "2991350",
-          "status": "DTD"
-        },
-        {
-          "name": "Jaylin Williams",
-          "slug": "jaylin-williams",
-          "espnId": "4432823",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Aday Mara",
@@ -115,6 +109,12 @@
           "name": "Kenrich Williams",
           "slug": "kenrich-williams",
           "espnId": "3133626",
+          "status": null
+        },
+        {
+          "name": "Nique Clifford",
+          "slug": "nique-clifford",
+          "espnId": "4702384",
           "status": null
         }
       ]
@@ -126,7 +126,7 @@
           "name": "Isaiah Hartenstein",
           "slug": "isaiah-hartenstein",
           "espnId": "4222252",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Aday Mara",
@@ -135,16 +135,16 @@
           "status": null
         },
         {
-          "name": "Jaylin Williams",
-          "slug": "jaylin-williams",
-          "espnId": "4432823",
-          "status": "OUT"
-        },
-        {
           "name": "Kenrich Williams",
           "slug": "kenrich-williams",
           "espnId": "3133626",
           "status": null
+        },
+        {
+          "name": "Jaylin Williams",
+          "slug": "jaylin-williams",
+          "espnId": "4432823",
+          "status": "OUT"
         }
       ]
     }

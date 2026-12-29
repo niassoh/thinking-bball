@@ -1,7 +1,7 @@
 {
   "team": "IND",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T13:04:09.456Z",
+  "generatedAt": "2026-12-29T13:04:40.876Z",
   "rows": [
     {
       "pos": "PG",
@@ -19,15 +19,15 @@
           "status": null
         },
         {
-          "name": "Braden Smith",
-          "slug": "braden-smith",
-          "espnId": "5105854",
-          "status": null
-        },
-        {
           "name": "Blake Wesley",
           "slug": "blake-wesley",
           "espnId": "4683935",
+          "status": null
+        },
+        {
+          "name": "Braden Smith",
+          "slug": "braden-smith",
+          "espnId": "5105854",
           "status": null
         }
       ]
@@ -39,12 +39,12 @@
           "name": "Aaron Nesmith",
           "slug": "aaron-nesmith",
           "espnId": "4396909",
-          "status": "OUT"
+          "status": null
         },
         {
-          "name": "Braden Smith",
-          "slug": "braden-smith",
-          "espnId": "5105854",
+          "name": "Blake Wesley",
+          "slug": "blake-wesley",
+          "espnId": "4683935",
           "status": null
         },
         {
@@ -65,28 +65,28 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Jalen Slawson",
-          "slug": "jalen-slawson",
-          "espnId": "4398207",
-          "status": null
-        },
-        {
           "name": "Kelly Oubre Jr.",
           "slug": "kelly-oubre-jr",
           "espnId": "3133603",
           "status": null
         },
         {
+          "name": "Jalen Slawson",
+          "slug": "jalen-slawson",
+          "espnId": "4398207",
+          "status": null
+        },
+        {
           "name": "Aaron Nesmith",
           "slug": "aaron-nesmith",
           "espnId": "4396909",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Johnny Furphy",
           "slug": "johnny-furphy",
           "espnId": "5157066",
-          "status": "OUT"
+          "status": null
         }
       ]
     },
@@ -97,7 +97,7 @@
           "name": "Pascal Siakam",
           "slug": "pascal-siakam",
           "espnId": "3149673",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Obi Toppin",
@@ -115,7 +115,7 @@
           "name": "Jarace Walker",
           "slug": "jarace-walker",
           "espnId": "5106060",
-          "status": null
+          "status": "DTD"
         }
       ]
     },

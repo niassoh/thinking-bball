@@ -1,7 +1,7 @@
 {
   "team": "SAC",
   "season": "2026-27",
-  "generatedAt": "2026-12-27T13:04:08.387Z",
+  "generatedAt": "2026-12-29T13:04:45.754Z",
   "rows": [
     {
       "pos": "PG",
@@ -77,15 +77,15 @@
           "status": null
         },
         {
+          "name": "Daeqwon Plowden",
+          "slug": "daeqwon-plowden",
+          "espnId": "4279318",
+          "status": null
+        },
+        {
           "name": "Keegan Murray",
           "slug": "keegan-murray",
           "espnId": "4594327",
-          "status": "OUT"
-        },
-        {
-          "name": "Leaky Black",
-          "slug": "leaky-black",
-          "espnId": "4395650",
           "status": "OUT"
         }
       ]
@@ -106,16 +106,16 @@
           "status": null
         },
         {
-          "name": "De'Andre Hunter",
-          "slug": "de-andre-hunter",
-          "espnId": "4065732",
-          "status": null
-        },
-        {
           "name": "Leaky Black",
           "slug": "leaky-black",
           "espnId": "4395650",
           "status": "OUT"
+        },
+        {
+          "name": "Daeqwon Plowden",
+          "slug": "daeqwon-plowden",
+          "espnId": "4279318",
+          "status": null
         }
       ]
     },

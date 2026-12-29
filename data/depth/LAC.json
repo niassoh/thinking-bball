@@ -1,7 +1,7 @@
 {
   "team": "LAC",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T13:04:09.865Z",
+  "generatedAt": "2026-12-29T13:04:41.221Z",
   "rows": [
     {
       "pos": "PG",
@@ -10,18 +10,18 @@
           "name": "Darius Garland",
           "slug": "darius-garland",
           "espnId": "4396907",
-          "status": "OUT"
-        },
-        {
-          "name": "Keaton Wagler",
-          "slug": "keaton-wagler",
-          "espnId": "5254165",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Jalen Pickett",
           "slug": "jalen-pickett",
           "espnId": "4398390",
+          "status": null
+        },
+        {
+          "name": "Keaton Wagler",
+          "slug": "keaton-wagler",
+          "espnId": "5254165",
           "status": null
         },
         {
@@ -39,7 +39,7 @@
           "name": "Brandon Ingram",
           "slug": "brandon-ingram",
           "espnId": "3913176",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Keaton Wagler",
@@ -86,7 +86,7 @@
           "name": "Brandon Ingram",
           "slug": "brandon-ingram",
           "espnId": "3913176",
-          "status": "OUT"
+          "status": null
         }
       ]
     },
@@ -100,10 +100,10 @@
           "status": null
         },
         {
-          "name": "Kobe Sanders",
-          "slug": "kobe-sanders",
-          "espnId": "4702352",
-          "status": null
+          "name": "Baba Miller",
+          "slug": "baba-miller",
+          "espnId": "5075626",
+          "status": "DTD"
         },
         {
           "name": "Gradey Dick",
@@ -112,10 +112,10 @@
           "status": null
         },
         {
-          "name": "Baba Miller",
-          "slug": "baba-miller",
-          "espnId": "5075626",
-          "status": "OUT"
+          "name": "Kobe Sanders",
+          "slug": "kobe-sanders",
+          "espnId": "4702352",
+          "status": null
         }
       ]
     },
@@ -129,12 +129,6 @@
           "status": null
         },
         {
-          "name": "Isaiah Jackson",
-          "slug": "isaiah-jackson",
-          "espnId": "4432170",
-          "status": "OUT"
-        },
-        {
           "name": "Yanic Konan Niederhauser",
           "slug": "yanic-konan-niederhauser",
           "espnId": "5108024",
@@ -144,6 +138,12 @@
           "name": "Baba Miller",
           "slug": "baba-miller",
           "espnId": "5075626",
+          "status": "DTD"
+        },
+        {
+          "name": "Isaiah Jackson",
+          "slug": "isaiah-jackson",
+          "espnId": "4432170",
           "status": "OUT"
         }
       ]

@@ -1,7 +1,7 @@
 {
   "team": "UTA",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T13:04:16.423Z",
+  "generatedAt": "2026-12-29T13:04:46.800Z",
   "rows": [
     {
       "pos": "PG",
@@ -106,16 +106,16 @@
           "status": null
         },
         {
-          "name": "Kyle Filipowski",
-          "slug": "kyle-filipowski",
-          "espnId": "4684793",
-          "status": null
-        },
-        {
           "name": "Lauri Markkanen",
           "slug": "lauri-markkanen",
           "espnId": "4066336",
           "status": null
+        },
+        {
+          "name": "Josh Okogie",
+          "slug": "josh-okogie",
+          "espnId": "4065663",
+          "status": "DTD"
         }
       ]
     },
@@ -126,7 +126,7 @@
           "name": "Jusuf Nurkic",
           "slug": "jusuf-nurkic",
           "espnId": "3102530",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Jaxson Hayes",
