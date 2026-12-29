@@ -1,7 +1,7 @@
 {
   "team": "GSW",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T13:04:08.630Z",
+  "generatedAt": "2026-12-29T15:26:30.846Z",
   "rows": [
     {
       "pos": "PG",
@@ -57,7 +57,7 @@
           "name": "Will Richard",
           "slug": "will-richard",
           "espnId": "4897262",
-          "status": null
+          "status": "DTD"
         }
       ]
     },
@@ -74,7 +74,7 @@
           "name": "Will Richard",
           "slug": "will-richard",
           "espnId": "4897262",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Gary Payton II",
@@ -129,16 +129,16 @@
           "status": "OUT"
         },
         {
-          "name": "Charles Bassey",
-          "slug": "charles-bassey",
-          "espnId": "4397886",
-          "status": null
-        },
-        {
           "name": "Al Horford",
           "slug": "al-horford",
           "espnId": "3213",
           "status": "OUT"
+        },
+        {
+          "name": "Charles Bassey",
+          "slug": "charles-bassey",
+          "espnId": "4397886",
+          "status": null
         },
         {
           "name": "Graham Ike",

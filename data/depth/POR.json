@@ -1,7 +1,7 @@
 {
   "team": "POR",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T13:04:14.799Z",
+  "generatedAt": "2026-12-29T13:04:45.424Z",
   "rows": [
     {
       "pos": "PG",
@@ -71,6 +71,12 @@
           "status": null
         },
         {
+          "name": "Gary Trent Jr.",
+          "slug": "gary-trent-jr",
+          "espnId": "4277843",
+          "status": null
+        },
+        {
           "name": "Jrue Holiday",
           "slug": "jrue-holiday",
           "espnId": "3995",
@@ -80,12 +86,6 @@
           "name": "Sidy Cissoko",
           "slug": "sidy-cissoko",
           "espnId": "5081727",
-          "status": null
-        },
-        {
-          "name": "Deni Avdija",
-          "slug": "deni-avdija",
-          "espnId": "4683021",
           "status": null
         }
       ]
@@ -132,18 +132,18 @@
           "name": "Robert Williams III",
           "slug": "robert-williams-iii",
           "espnId": "4066211",
-          "status": "OUT"
+          "status": null
+        },
+        {
+          "name": "Micah Potter",
+          "slug": "micah-potter",
+          "espnId": "4066399",
+          "status": null
         },
         {
           "name": "Branden Carlson",
           "slug": "branden-carlson",
           "espnId": "4592435",
-          "status": null
-        },
-        {
-          "name": "Yang Hansen",
-          "slug": "yang-hansen",
-          "espnId": "5217746",
           "status": null
         }
       ]

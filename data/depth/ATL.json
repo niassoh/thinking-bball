@@ -1,7 +1,7 @@
 {
   "team": "ATL",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T13:04:05.094Z",
+  "generatedAt": "2026-12-29T13:04:36.816Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,21 +13,21 @@
           "status": null
         },
         {
-          "name": "Nickeil Alexander-Walker",
-          "slug": "nickeil-alexander-walker",
-          "espnId": "4278039",
-          "status": null
-        },
-        {
-          "name": "Dyson Daniels",
-          "slug": "dyson-daniels",
-          "espnId": "4869342",
-          "status": null
+          "name": "CJ McCollum",
+          "slug": "cj-mccollum",
+          "espnId": "2490149",
+          "status": "OUT"
         },
         {
           "name": "RayJ Dennis",
           "slug": "rayj-dennis",
           "espnId": "4431941",
+          "status": null
+        },
+        {
+          "name": "Nickeil Alexander-Walker",
+          "slug": "nickeil-alexander-walker",
+          "espnId": "4278039",
           "status": null
         }
       ]
@@ -45,7 +45,7 @@
           "name": "Corey Kispert",
           "slug": "corey-kispert",
           "espnId": "4280151",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Dyson Daniels",
@@ -80,7 +80,7 @@
           "name": "Corey Kispert",
           "slug": "corey-kispert",
           "espnId": "4280151",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Nickeil Alexander-Walker",
@@ -115,7 +115,7 @@
           "name": "Corey Kispert",
           "slug": "corey-kispert",
           "espnId": "4280151",
-          "status": "OUT"
+          "status": "DTD"
         }
       ]
     },

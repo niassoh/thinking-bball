@@ -1,7 +1,7 @@
 {
   "team": "CLE",
   "season": "2026-27",
-  "generatedAt": "2026-12-24T13:03:58.500Z",
+  "generatedAt": "2026-12-29T13:04:38.589Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,9 +13,9 @@
           "status": null
         },
         {
-          "name": "Tyrese Proctor",
-          "slug": "tyrese-proctor",
-          "espnId": "5023693",
+          "name": "Craig Porter Jr.",
+          "slug": "craig-porter-jr",
+          "espnId": "4701233",
           "status": null
         },
         {
@@ -25,9 +25,9 @@
           "status": null
         },
         {
-          "name": "Craig Porter Jr.",
-          "slug": "craig-porter-jr",
-          "espnId": "4701233",
+          "name": "Tyrese Proctor",
+          "slug": "tyrese-proctor",
+          "espnId": "5023693",
           "status": null
         }
       ]
@@ -106,15 +106,15 @@
           "status": "OUT"
         },
         {
-          "name": "Mario Hezonja",
-          "slug": "mario-hezonja",
-          "espnId": "2995706",
-          "status": null
-        },
-        {
           "name": "Peyton Watson",
           "slug": "peyton-watson",
           "espnId": "4576087",
+          "status": null
+        },
+        {
+          "name": "Mario Hezonja",
+          "slug": "mario-hezonja",
+          "espnId": "2995706",
           "status": null
         }
       ]

@@ -1,7 +1,7 @@
 {
   "team": "TOR",
   "season": "2026-27",
-  "generatedAt": "2026-12-27T13:04:09.076Z",
+  "generatedAt": "2026-12-29T13:04:46.440Z",
   "rows": [
     {
       "pos": "PG",
@@ -13,15 +13,15 @@
           "status": null
         },
         {
-          "name": "Ja'Kobe Walter",
-          "slug": "ja-kobe-walter",
-          "espnId": "4684272",
-          "status": null
-        },
-        {
           "name": "Jamal Shead",
           "slug": "jamal-shead",
           "espnId": "4432241",
+          "status": null
+        },
+        {
+          "name": "Ja'Kobe Walter",
+          "slug": "ja-kobe-walter",
+          "espnId": "4684272",
           "status": null
         },
         {
@@ -36,9 +36,9 @@
       "pos": "SG",
       "players": [
         {
-          "name": "Jamal Shead",
-          "slug": "jamal-shead",
-          "espnId": "4432241",
+          "name": "Ja'Kobe Walter",
+          "slug": "ja-kobe-walter",
+          "espnId": "4684272",
           "status": null
         },
         {
@@ -48,9 +48,9 @@
           "status": null
         },
         {
-          "name": "Ja'Kobe Walter",
-          "slug": "ja-kobe-walter",
-          "espnId": "4684272",
+          "name": "Jamal Shead",
+          "slug": "jamal-shead",
+          "espnId": "4432241",
           "status": null
         },
         {
@@ -74,7 +74,7 @@
           "name": "Jamison Battle",
           "slug": "jamison-battle",
           "espnId": "4431893",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Allen Graves",
@@ -94,22 +94,22 @@
       "pos": "PF",
       "players": [
         {
-          "name": "Allen Graves",
-          "slug": "allen-graves",
-          "espnId": "5149115",
-          "status": null
-        },
-        {
           "name": "Collin Murray-Boyles",
           "slug": "collin-murray-boyles",
           "espnId": "5093267",
           "status": null
         },
         {
+          "name": "Allen Graves",
+          "slug": "allen-graves",
+          "espnId": "5149115",
+          "status": null
+        },
+        {
           "name": "Jamison Battle",
           "slug": "jamison-battle",
           "espnId": "4431893",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Kyle Anderson",
@@ -144,7 +144,7 @@
           "name": "Jamison Battle",
           "slug": "jamison-battle",
           "espnId": "4431893",
-          "status": "DTD"
+          "status": null
         }
       ]
     }

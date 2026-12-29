@@ -1,7 +1,7 @@
 {
   "team": "DEN",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T13:04:07.801Z",
+  "generatedAt": "2026-12-29T13:04:39.358Z",
   "rows": [
     {
       "pos": "PG",
@@ -65,6 +65,12 @@
           "status": null
         },
         {
+          "name": "Derrick Jones Jr.",
+          "slug": "derrick-jones-jr",
+          "espnId": "3936099",
+          "status": "DTD"
+        },
+        {
           "name": "Christian Braun",
           "slug": "christian-braun",
           "espnId": "4431767",
@@ -75,12 +81,6 @@
           "slug": "julian-strawther",
           "espnId": "4432181",
           "status": null
-        },
-        {
-          "name": "Spencer Jones",
-          "slug": "spencer-jones",
-          "espnId": "4592427",
-          "status": "OUT"
         }
       ]
     },
@@ -97,18 +97,18 @@
           "name": "Derrick Jones Jr.",
           "slug": "derrick-jones-jr",
           "espnId": "3936099",
-          "status": null
-        },
-        {
-          "name": "Trevon Brazile",
-          "slug": "trevon-brazile",
-          "espnId": "4698719",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Cameron Johnson",
           "slug": "cameron-johnson",
           "espnId": "3138196",
+          "status": null
+        },
+        {
+          "name": "Marvin Bagley III",
+          "slug": "marvin-bagley-iii",
+          "espnId": "4277848",
           "status": null
         }
       ]
@@ -129,16 +129,16 @@
           "status": null
         },
         {
-          "name": "Trevon Brazile",
-          "slug": "trevon-brazile",
-          "espnId": "4698719",
-          "status": "OUT"
-        },
-        {
           "name": "DaRon Holmes II",
           "slug": "daron-holmes-ii",
           "espnId": "4433607",
           "status": null
+        },
+        {
+          "name": "Trevon Brazile",
+          "slug": "trevon-brazile",
+          "espnId": "4698719",
+          "status": "OUT"
         }
       ]
     }

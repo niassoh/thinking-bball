@@ -1,7 +1,7 @@
 {
   "team": "DET",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T13:04:08.216Z",
+  "generatedAt": "2026-12-29T13:04:39.704Z",
   "rows": [
     {
       "pos": "PG",
@@ -36,9 +36,9 @@
       "pos": "SG",
       "players": [
         {
-          "name": "Duncan Robinson",
-          "slug": "duncan-robinson",
-          "espnId": "3157465",
+          "name": "Isaiah Joe",
+          "slug": "isaiah-joe",
+          "espnId": "4395702",
           "status": null
         },
         {
@@ -48,9 +48,9 @@
           "status": null
         },
         {
-          "name": "Isaiah Joe",
-          "slug": "isaiah-joe",
-          "espnId": "4395702",
+          "name": "Duncan Robinson",
+          "slug": "duncan-robinson",
+          "espnId": "3157465",
           "status": null
         },
         {
@@ -65,6 +65,18 @@
       "pos": "SF",
       "players": [
         {
+          "name": "Duncan Robinson",
+          "slug": "duncan-robinson",
+          "espnId": "3157465",
+          "status": null
+        },
+        {
+          "name": "Javonte Green",
+          "slug": "javonte-green",
+          "espnId": "2596112",
+          "status": null
+        },
+        {
           "name": "Ausar Thompson",
           "slug": "ausar-thompson",
           "espnId": "4684742",
@@ -75,30 +87,12 @@
           "slug": "isaiah-joe",
           "espnId": "4395702",
           "status": null
-        },
-        {
-          "name": "Ronald Holland II",
-          "slug": "ronald-holland-ii",
-          "espnId": "4683771",
-          "status": null
-        },
-        {
-          "name": "Kevin Huerter",
-          "slug": "kevin-huerter",
-          "espnId": "4066372",
-          "status": null
         }
       ]
     },
     {
       "pos": "PF",
       "players": [
-        {
-          "name": "John Collins",
-          "slug": "john-collins",
-          "espnId": "3908845",
-          "status": "OUT"
-        },
         {
           "name": "Ausar Thompson",
           "slug": "ausar-thompson",
@@ -110,6 +104,12 @@
           "slug": "ronald-holland-ii",
           "espnId": "4683771",
           "status": null
+        },
+        {
+          "name": "John Collins",
+          "slug": "john-collins",
+          "espnId": "3908845",
+          "status": "DTD"
         },
         {
           "name": "Javonte Green",
@@ -123,10 +123,10 @@
       "pos": "C",
       "players": [
         {
-          "name": "Jalen Duren",
-          "slug": "jalen-duren",
-          "espnId": "4433621",
-          "status": "OUT"
+          "name": "John Collins",
+          "slug": "john-collins",
+          "espnId": "3908845",
+          "status": "DTD"
         },
         {
           "name": "Paul Reed",
@@ -138,13 +138,13 @@
           "name": "Tolu Smith",
           "slug": "tolu-smith",
           "espnId": "4397882",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
-          "name": "John Collins",
-          "slug": "john-collins",
-          "espnId": "3908845",
-          "status": "OUT"
+          "name": "Ugonna Onyenso",
+          "slug": "ugonna-onyenso",
+          "espnId": "5037878",
+          "status": null
         }
       ]
     }
