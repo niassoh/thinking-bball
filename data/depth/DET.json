@@ -1,7 +1,7 @@
 {
   "team": "DET",
   "season": "2026-27",
-  "generatedAt": "2026-12-29T13:04:39.704Z",
+  "generatedAt": "2026-12-30T13:03:58.066Z",
   "rows": [
     {
       "pos": "PG",
@@ -106,15 +106,15 @@
           "status": null
         },
         {
-          "name": "John Collins",
-          "slug": "john-collins",
-          "espnId": "3908845",
-          "status": "DTD"
-        },
-        {
           "name": "Javonte Green",
           "slug": "javonte-green",
           "espnId": "2596112",
+          "status": null
+        },
+        {
+          "name": "Isaac Jones",
+          "slug": "isaac-jones",
+          "espnId": "5107818",
           "status": null
         }
       ]
@@ -123,10 +123,10 @@
       "pos": "C",
       "players": [
         {
-          "name": "John Collins",
-          "slug": "john-collins",
-          "espnId": "3908845",
-          "status": "DTD"
+          "name": "Jalen Duren",
+          "slug": "jalen-duren",
+          "espnId": "4433621",
+          "status": "OUT"
         },
         {
           "name": "Paul Reed",

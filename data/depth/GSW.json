@@ -1,7 +1,7 @@
 {
   "team": "GSW",
   "season": "2026-27",
-  "generatedAt": "2026-12-29T15:26:30.846Z",
+  "generatedAt": "2026-12-30T13:03:58.435Z",
   "rows": [
     {
       "pos": "PG",
@@ -109,13 +109,13 @@
           "name": "Al Horford",
           "slug": "al-horford",
           "espnId": "3213",
-          "status": "OUT"
+          "status": null
         },
         {
-          "name": "Draymond Green",
-          "slug": "draymond-green",
-          "espnId": "6589",
-          "status": "OUT"
+          "name": "Gui Santos",
+          "slug": "gui-santos",
+          "espnId": "4997536",
+          "status": null
         }
       ]
     },
@@ -123,16 +123,16 @@
       "pos": "C",
       "players": [
         {
-          "name": "Draymond Green",
-          "slug": "draymond-green",
-          "espnId": "6589",
+          "name": "Anthony Davis",
+          "slug": "anthony-davis",
+          "espnId": "6583",
           "status": "OUT"
         },
         {
           "name": "Al Horford",
           "slug": "al-horford",
           "espnId": "3213",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Charles Bassey",

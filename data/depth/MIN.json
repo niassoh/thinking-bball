@@ -1,7 +1,7 @@
 {
   "team": "MIN",
   "season": "2026-27",
-  "generatedAt": "2026-12-29T13:04:42.942Z",
+  "generatedAt": "2026-12-30T13:04:01.521Z",
   "rows": [
     {
       "pos": "PG",
@@ -65,28 +65,28 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Jaden McDaniels",
-          "slug": "jaden-mcdaniels",
-          "espnId": "4431671",
-          "status": null
-        },
-        {
           "name": "Jaylen Clark",
           "slug": "jaylen-clark",
           "espnId": "4432247",
-          "status": "OUT"
-        },
-        {
-          "name": "Donte DiVincenzo",
-          "slug": "donte-divincenzo",
-          "espnId": "3934673",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Terrence Shannon Jr.",
           "slug": "terrence-shannon-jr",
           "espnId": "4432847",
           "status": "OUT"
+        },
+        {
+          "name": "Cody Williams",
+          "slug": "cody-williams",
+          "espnId": "4895758",
+          "status": null
+        },
+        {
+          "name": "Donte DiVincenzo",
+          "slug": "donte-divincenzo",
+          "espnId": "3934673",
+          "status": null
         }
       ]
     },
@@ -94,15 +94,15 @@
       "pos": "PF",
       "players": [
         {
-          "name": "Trey Lyles",
-          "slug": "trey-lyles",
-          "espnId": "3136196",
-          "status": null
-        },
-        {
           "name": "Jaden McDaniels",
           "slug": "jaden-mcdaniels",
           "espnId": "4431671",
+          "status": null
+        },
+        {
+          "name": "Trey Lyles",
+          "slug": "trey-lyles",
+          "espnId": "3136196",
           "status": null
         },
         {

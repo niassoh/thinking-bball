@@ -60,31 +60,19 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "john-collins",
+    "status": "OUT",
+    "team": "Detroit Pistons",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "taurean-prince",
     "status": "OUT",
     "team": "Detroit Pistons",
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "jalen-duren",
-    "status": "OUT",
-    "team": "Detroit Pistons",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "moses-moody",
-    "status": "OUT",
-    "team": "Golden State Warriors",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "jimmy-butler-iii",
-    "status": "OUT",
-    "team": "Golden State Warriors",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "kristaps-porzingis",
     "status": "OUT",
     "team": "Golden State Warriors",
     "reason": "injured but not on a depth chart"
@@ -115,7 +103,7 @@
   },
   {
     "slug": "cameron-carr",
-    "status": "OUT",
+    "status": "DTD",
     "team": "Los Angeles Lakers",
     "reason": "injured but not on a depth chart"
   },
@@ -216,12 +204,6 @@
     "reason": "injured but not on a depth chart"
   },
   {
-    "slug": "jase-richardson",
-    "status": "OUT",
-    "team": "Orlando Magic",
-    "reason": "injured but not on a depth chart"
-  },
-  {
     "slug": "franz-wagner",
     "status": "OUT",
     "team": "Orlando Magic",
@@ -255,12 +237,6 @@
     "slug": "mark-williams",
     "status": "OUT",
     "team": "Phoenix Suns",
-    "reason": "injured but not on a depth chart"
-  },
-  {
-    "slug": "damian-lillard",
-    "status": "OUT",
-    "team": "Portland Trail Blazers",
     "reason": "injured but not on a depth chart"
   },
   {
@@ -300,6 +276,12 @@
     "reason": "injured but not on a depth chart"
   },
   {
+    "slug": "nate-bittle",
+    "status": "DTD",
+    "team": "Toronto Raptors",
+    "reason": "injured but not on a depth chart"
+  },
+  {
     "slug": "scottie-barnes",
     "status": "OUT",
     "team": "Toronto Raptors",
@@ -315,6 +297,18 @@
     "slug": "josh-green",
     "status": "OUT",
     "team": "Utah Jazz",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "kristaps-porzingis",
+    "status": "OUT",
+    "team": "Washington Wizards",
+    "reason": "injured but not on a depth chart"
+  },
+  {
+    "slug": "moses-moody",
+    "status": "OUT",
+    "team": "Washington Wizards",
     "reason": "injured but not on a depth chart"
   },
   {
