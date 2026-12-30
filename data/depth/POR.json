@@ -1,7 +1,7 @@
 {
   "team": "POR",
   "season": "2026-27",
-  "generatedAt": "2026-12-29T13:04:45.424Z",
+  "generatedAt": "2026-12-30T13:04:04.197Z",
   "rows": [
     {
       "pos": "PG",
@@ -25,9 +25,9 @@
           "status": null
         },
         {
-          "name": "Deni Avdija",
-          "slug": "deni-avdija",
-          "espnId": "4683021",
+          "name": "Damian Lillard",
+          "slug": "damian-lillard",
+          "espnId": "6606",
           "status": null
         }
       ]
@@ -36,9 +36,9 @@
       "pos": "SG",
       "players": [
         {
-          "name": "Jayson Kent",
-          "slug": "jayson-kent",
-          "espnId": "4703889",
+          "name": "Damian Lillard",
+          "slug": "damian-lillard",
+          "espnId": "6606",
           "status": null
         },
         {
@@ -48,15 +48,15 @@
           "status": null
         },
         {
-          "name": "Sidy Cissoko",
-          "slug": "sidy-cissoko",
-          "espnId": "5081727",
+          "name": "Jayson Kent",
+          "slug": "jayson-kent",
+          "espnId": "4703889",
           "status": null
         },
         {
-          "name": "Jrue Holiday",
-          "slug": "jrue-holiday",
-          "espnId": "3995",
+          "name": "Sidy Cissoko",
+          "slug": "sidy-cissoko",
+          "espnId": "5081727",
           "status": null
         }
       ]
@@ -77,15 +77,15 @@
           "status": null
         },
         {
-          "name": "Jrue Holiday",
-          "slug": "jrue-holiday",
-          "espnId": "3995",
-          "status": null
-        },
-        {
           "name": "Sidy Cissoko",
           "slug": "sidy-cissoko",
           "espnId": "5081727",
+          "status": null
+        },
+        {
+          "name": "Deni Avdija",
+          "slug": "deni-avdija",
+          "espnId": "4683021",
           "status": null
         }
       ]
@@ -126,7 +126,7 @@
           "name": "Donovan Clingan",
           "slug": "donovan-clingan",
           "espnId": "5105565",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Robert Williams III",

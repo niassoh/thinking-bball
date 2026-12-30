@@ -1,7 +1,7 @@
 {
   "team": "LAC",
   "season": "2026-27",
-  "generatedAt": "2026-12-29T13:04:41.221Z",
+  "generatedAt": "2026-12-30T13:03:59.682Z",
   "rows": [
     {
       "pos": "PG",
@@ -10,7 +10,7 @@
           "name": "Darius Garland",
           "slug": "darius-garland",
           "espnId": "4396907",
-          "status": "DTD"
+          "status": "OUT"
         },
         {
           "name": "Jalen Pickett",
@@ -103,7 +103,7 @@
           "name": "Baba Miller",
           "slug": "baba-miller",
           "espnId": "5075626",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Gradey Dick",
@@ -138,13 +138,13 @@
           "name": "Baba Miller",
           "slug": "baba-miller",
           "espnId": "5075626",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Isaiah Jackson",
           "slug": "isaiah-jackson",
           "espnId": "4432170",
-          "status": "OUT"
+          "status": null
         }
       ]
     }

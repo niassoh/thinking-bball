@@ -1,13 +1,25 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-29T14:22:37.306Z",
+  "generatedAt": "2026-12-30T13:52:30.172Z",
   "recent": {
-    "start": "2026-11-29",
-    "end": "2026-12-28",
+    "start": "2026-11-30",
+    "end": "2026-12-29",
     "games": 13,
-    "seasonGames": 31
+    "seasonGames": 32
   },
   "games": [
+    {
+      "date": "2026-12-29",
+      "gameId": "0022600470",
+      "opp": "HOU",
+      "home": true,
+      "result": "W",
+      "pts": 6,
+      "reb": 0,
+      "ast": 3,
+      "ts": 100,
+      "oppRank": 3
+    },
     {
       "date": "2026-12-27",
       "gameId": "0022600457",
@@ -18,7 +30,7 @@
       "reb": 1,
       "ast": 1,
       "ts": 45.8,
-      "oppRank": 4
+      "oppRank": 5
     },
     {
       "date": "2026-12-25",
@@ -30,7 +42,7 @@
       "reb": 4,
       "ast": 5,
       "ts": 54.2,
-      "oppRank": 21
+      "oppRank": 17
     },
     {
       "date": "2026-12-23",
@@ -42,7 +54,7 @@
       "reb": 0,
       "ast": 1,
       "ts": 55.6,
-      "oppRank": 11
+      "oppRank": 12
     },
     {
       "date": "2026-12-21",
@@ -54,19 +66,7 @@
       "reb": 1,
       "ast": 1,
       "ts": 71.4,
-      "oppRank": 15
-    },
-    {
-      "date": "2026-12-19",
-      "gameId": "0022600399",
-      "opp": "DEN",
-      "home": false,
-      "result": "W",
-      "pts": 14,
-      "reb": 2,
-      "ast": 4,
-      "ts": 53.8,
-      "oppRank": 11
+      "oppRank": 14
     }
   ]
 }
