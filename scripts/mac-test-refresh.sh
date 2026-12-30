@@ -3,9 +3,11 @@
 # data into this branch, pulls the season being played through Ben's DEV sheet (DEV_SHEET:
 # the regular season's every column comes from it here) and his team sheet (sheets-teamcat.js's
 # own), and redeploys the test site, once a day. launchd
-# (com.thinkingbball.test) runs it at 11 am Pacific: the nightly lands by 7-8 am and the
-# Mac's last retry (scripts/mac-supervise.js, 10 am) is done by then; a Mac asleep at 11 runs
-# it on waking. It doesn't run the nightly itself: a second run would read the stats and
+# (com.thinkingbball.test) runs it with --auto every 5 minutes from 5:40 to 11 am Pacific: it
+# starts once the nightly's data is on master, while no production run is driving the team
+# sheet, and exits otherwise. 11 am runs it regardless, unless it's done: the fallback for a
+# late nightly, and the second try after a failure. A Mac asleep runs it on waking. Without
+# --auto it runs now. It doesn't run the nightly itself: a second run would read the stats and
 # team sheets and NBA.com twice a day. The data cache merges key by key
 # (scripts/merge-cache.js: master's season being played, this branch's backfilled past
 # seasons, which this branch keeps); the game logs and WOWY files take master's; the audit
@@ -17,12 +19,28 @@ SITE_REF=team-units
 BRANCH=claude-copy-backfill
 DEV_SHEET=1pAtEMUpYzhsaHt5uzHcEOO1BXsWSvdIs1BAbf5Tyruk
 SEASON=2026-27
-TMP=$(mktemp -d)
-trap 'rm -rf $TMP' EXIT
 # Git's own credential manager can wait on a login window no one sees; gh's token never does.
 export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=2
 export GIT_CONFIG_KEY_0=credential.helper GIT_CONFIG_VALUE_0=
 export GIT_CONFIG_KEY_1=credential.helper GIT_CONFIG_VALUE_1='!gh auth git-credential'
+
+STAMP=$(git rev-parse --absolute-git-dir)/test-refresh # the last day it was tried, or done
+TODAY=$(date +%F)
+last=$(cat $STAMP 2>/dev/null)
+if [[ "${1:-}" == --auto ]]; then
+  [[ $last == "$TODAY done" ]] && exit 0
+  if (( $(date +%H) < 11 )); then
+    [[ $last == "$TODAY tried" ]] && exit 0
+    git fetch -q origin master || exit 0
+    [[ -n "$(git log -1 --since=midnight --grep='^Data: nightly' --format=%h origin/master)" ]] || exit 0
+    for wf in nightly.yml team-retry.yml; do
+      [[ "$(gh run list -R niassoh/thinking-bball -w $wf -L 10 --json status -q 'map(select(.status != "completed")) | length')" == 0 ]] || exit 0
+    done
+  fi
+fi
+print "$TODAY tried" > $STAMP
+TMP=$(mktemp -d)
+trap '(( $? )) || print "$TODAY done" > $STAMP; rm -rf $TMP' EXIT
 
 print "== $(date) (test refresh)"
 fail() {
@@ -73,7 +91,8 @@ fi
 node sheets-teamcat.js --season=$SEASON || osascript -e "display notification \"test refresh: the team sheet pull failed or came back short\" with title \"thinking-bball test\""
 git add data/cached-data.json
 git diff --cached --quiet || git commit -q -m "Data: $SEASON from the team sheet $(date +%F)"
-if [[ -z "$(git log origin/$BRANCH..HEAD)" ]]; then
+# (A second try still deploys: the first may have pushed and failed after.)
+if [[ -z "$(git log origin/$BRANCH..HEAD)" && $last != "$TODAY tried" ]]; then
   print "nothing new"
   exit 0
 fi
