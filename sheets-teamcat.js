@@ -240,6 +240,24 @@ const keepLacking = ({ values }, lacking) => {
     }
   }
 }
+// Format's Last Month has no record of its own: each team's over the same 30 days, from the
+// sheet's LAST30 tab, added as two more of its columns. Unread, the board goes without them.
+const lastMonthRecord = async (sheets, values) => {
+  try {
+    const [head, ...teams] = (await sheets.spreadsheets.values.get({ auth, spreadsheetId: SHEET, range: 'LAST30!A5:Z36' })).data.values
+    const width = values[4].length
+    const add = (row, i, v) => { while (row.length < width + i) row.push(''); row[width + i] = v }
+    ;['Wins', 'Losses'].forEach((name, i) => {
+      const k = head.indexOf(name)
+      if (k < 0) throw new Error(`LAST30 has no ${name}`)
+      add(values[0], i, 'Last Month')
+      add(values[4], i, `${name} last month`)
+      for (const r of values.slice(5)) if (r[0]) add(r, i, (teams.find(t => t[0] === r[0]) || [])[k] || '')
+    })
+  } catch (e) {
+    console.error(`Team sheet's last-month records not read: ${e.message}`)
+  }
+}
 // Fetch data from TB daily stat sheet, with a 15 second buffer between attempts to allow sheet to process
 const pullSheet = attempt => {
   console.log('Starting attempt #' + attempt + '...')
@@ -267,7 +285,7 @@ const pullSheet = attempt => {
       spreadsheetId: spreadsheetId,
       range: sheetName
     },
-    onRead
+    (err, response) => err ? onRead(err) : lastMonthRecord(sheets, response.data.values).then(() => onRead(null, response))
   )
   function onRead (err, response, kept = false) {
       if (err) {
