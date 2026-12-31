@@ -1,7 +1,7 @@
 {
   "team": "DET",
   "season": "2026-27",
-  "generatedAt": "2026-12-30T13:03:58.066Z",
+  "generatedAt": "2026-12-31T13:04:08.292Z",
   "rows": [
     {
       "pos": "PG",
@@ -126,7 +126,7 @@
           "name": "Jalen Duren",
           "slug": "jalen-duren",
           "espnId": "4433621",
-          "status": "OUT"
+          "status": null
         },
         {
           "name": "Paul Reed",
@@ -138,13 +138,13 @@
           "name": "Tolu Smith",
           "slug": "tolu-smith",
           "espnId": "4397882",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Ugonna Onyenso",
           "slug": "ugonna-onyenso",
           "espnId": "5037878",
-          "status": null
+          "status": "DTD"
         }
       ]
     }
