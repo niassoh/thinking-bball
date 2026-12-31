@@ -1,16 +1,16 @@
 {
   "team": "CHA",
   "season": "2026-27",
-  "generatedAt": "2026-12-30T13:03:56.096Z",
+  "generatedAt": "2026-12-31T13:04:06.615Z",
   "rows": [
     {
       "pos": "PG",
       "players": [
         {
-          "name": "Coby White",
-          "slug": "coby-white",
-          "espnId": "4395651",
-          "status": "OUT"
+          "name": "Dennis Schroder",
+          "slug": "dennis-schroder",
+          "espnId": "3032979",
+          "status": null
         },
         {
           "name": "Christian Anderson",
@@ -19,16 +19,16 @@
           "status": null
         },
         {
-          "name": "Dennis Schroder",
-          "slug": "dennis-schroder",
-          "espnId": "3032979",
-          "status": null
-        },
-        {
           "name": "Kylan Boswell",
           "slug": "kylan-boswell",
           "espnId": "4684269",
           "status": null
+        },
+        {
+          "name": "Coby White",
+          "slug": "coby-white",
+          "espnId": "4395651",
+          "status": "OUT"
         }
       ]
     },
@@ -42,15 +42,15 @@
           "status": null
         },
         {
-          "name": "Dennis Schroder",
-          "slug": "dennis-schroder",
-          "espnId": "3032979",
-          "status": null
-        },
-        {
           "name": "Sion James",
           "slug": "sion-james",
           "espnId": "4602025",
+          "status": null
+        },
+        {
+          "name": "Dennis Schroder",
+          "slug": "dennis-schroder",
+          "espnId": "3032979",
           "status": null
         },
         {

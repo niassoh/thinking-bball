@@ -1,7 +1,7 @@
 {
   "team": "GSW",
   "season": "2026-27",
-  "generatedAt": "2026-12-30T13:03:58.435Z",
+  "generatedAt": "2026-12-31T13:04:08.623Z",
   "rows": [
     {
       "pos": "PG",
@@ -10,7 +10,7 @@
           "name": "Stephen Curry",
           "slug": "stephen-curry",
           "espnId": "3975",
-          "status": "OUT"
+          "status": "DTD"
         },
         {
           "name": "Brandon Williams",
@@ -28,7 +28,7 @@
           "name": "Brandin Podziemski",
           "slug": "brandin-podziemski",
           "espnId": "4709138",
-          "status": null
+          "status": "DTD"
         }
       ]
     },
@@ -39,7 +39,7 @@
           "name": "Brandin Podziemski",
           "slug": "brandin-podziemski",
           "espnId": "4709138",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "De'Anthony Melton",
@@ -51,13 +51,13 @@
           "name": "Gary Payton II",
           "slug": "gary-payton-ii",
           "espnId": "3134903",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Will Richard",
           "slug": "will-richard",
           "espnId": "4897262",
-          "status": "DTD"
+          "status": null
         }
       ]
     },
@@ -74,13 +74,13 @@
           "name": "Will Richard",
           "slug": "will-richard",
           "espnId": "4897262",
-          "status": "DTD"
+          "status": null
         },
         {
           "name": "Gary Payton II",
           "slug": "gary-payton-ii",
           "espnId": "3134903",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Georges Niang",
@@ -126,18 +126,18 @@
           "name": "Anthony Davis",
           "slug": "anthony-davis",
           "espnId": "6583",
-          "status": "OUT"
-        },
-        {
-          "name": "Al Horford",
-          "slug": "al-horford",
-          "espnId": "3213",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Charles Bassey",
           "slug": "charles-bassey",
           "espnId": "4397886",
+          "status": null
+        },
+        {
+          "name": "Al Horford",
+          "slug": "al-horford",
+          "espnId": "3213",
           "status": null
         },
         {

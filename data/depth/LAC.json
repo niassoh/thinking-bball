@@ -1,7 +1,7 @@
 {
   "team": "LAC",
   "season": "2026-27",
-  "generatedAt": "2026-12-30T13:03:59.682Z",
+  "generatedAt": "2026-12-31T13:04:09.627Z",
   "rows": [
     {
       "pos": "PG",
@@ -22,7 +22,7 @@
           "name": "Keaton Wagler",
           "slug": "keaton-wagler",
           "espnId": "5254165",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Bradley Beal",
@@ -45,7 +45,7 @@
           "name": "Keaton Wagler",
           "slug": "keaton-wagler",
           "espnId": "5254165",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Kobe Sanders",
@@ -65,15 +65,15 @@
       "pos": "SF",
       "players": [
         {
-          "name": "Max Strus",
-          "slug": "max-strus",
-          "espnId": "4065778",
-          "status": null
-        },
-        {
           "name": "Kobe Sanders",
           "slug": "kobe-sanders",
           "espnId": "4702352",
+          "status": null
+        },
+        {
+          "name": "Max Strus",
+          "slug": "max-strus",
+          "espnId": "4065778",
           "status": null
         },
         {
@@ -103,7 +103,7 @@
           "name": "Baba Miller",
           "slug": "baba-miller",
           "espnId": "5075626",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Gradey Dick",
@@ -138,7 +138,7 @@
           "name": "Baba Miller",
           "slug": "baba-miller",
           "espnId": "5075626",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Isaiah Jackson",

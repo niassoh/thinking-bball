@@ -1,62 +1,50 @@
 {
   "season": "2026-27",
   "team": "NOP",
-  "gp": 17,
-  "generatedAt": "2026-12-22T19:33:12.761Z",
+  "gp": 21,
+  "generatedAt": "2026-12-31T14:39:06.537Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · NOP",
-      "minutes": 296,
-      "poss": 609,
-      "net": 1.5,
-      "ortg": 105.6,
-      "drtg": 104.1
+      "minutes": 361,
+      "poss": 741,
+      "net": 1.8
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · NOP",
-      "minutes": 1217,
-      "poss": 2539,
-      "net": -8,
-      "ortg": 112.3,
-      "drtg": 120.4
+      "minutes": 1344,
+      "poss": 2790,
+      "net": -8.9
     },
     {
       "label": "On, w/o Fears",
       "sub": "2026–27 · NOP",
-      "minutes": 173,
-      "poss": 356,
-      "net": 8.4,
-      "ortg": 110.3,
-      "drtg": 101.9
+      "minutes": 199,
+      "poss": 409,
+      "net": 5.6
     },
     {
       "label": "On, w/o Williamson",
       "sub": "2026–27 · NOP",
-      "minutes": 236,
-      "poss": 480,
-      "net": -6,
-      "ortg": 101.3,
-      "drtg": 107.3
+      "minutes": 285,
+      "poss": 576,
+      "net": -3.5
     },
     {
       "label": "On, w/o Bey",
       "sub": "2026–27 · NOP",
-      "minutes": 84,
-      "poss": 167,
-      "net": -6.6,
-      "ortg": 97.6,
-      "drtg": 104.2
+      "minutes": 118,
+      "poss": 238,
+      "net": -7.6
     },
     {
       "label": "Neither Watford nor Fears",
       "sub": "2026–27 · NOP",
-      "minutes": 381,
-      "poss": 791,
-      "net": -7,
-      "ortg": 109.4,
-      "drtg": 116.5
+      "minutes": 417,
+      "poss": 860,
+      "net": -7.6
     }
   ]
 }
