@@ -1,29 +1,29 @@
 {
   "season": "2026-27",
   "team": "ATL",
-  "gp": 30,
-  "generatedAt": "2026-12-30T13:56:38.388Z",
+  "gp": 31,
+  "generatedAt": "2027-01-01T14:20:55.191Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · ATL",
-      "minutes": 776,
-      "poss": 1625,
-      "net": -0.9
+      "minutes": 805,
+      "poss": 1684,
+      "net": -0.4
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · ATL",
-      "minutes": 765,
-      "poss": 1595,
-      "net": 3.6
+      "minutes": 784,
+      "poss": 1634,
+      "net": 4
     },
     {
       "label": "On, w/o Daniels",
       "sub": "2026–27 · ATL",
-      "minutes": 352,
-      "poss": 745,
-      "net": -10.6
+      "minutes": 359,
+      "poss": 760,
+      "net": -10.1
     },
     {
       "label": "On, w/o Alexander-Walker",
@@ -42,9 +42,9 @@
     {
       "label": "Neither Dort nor Daniels",
       "sub": "2026–27 · ATL",
-      "minutes": 152,
-      "poss": 319,
-      "net": -3.8
+      "minutes": 157,
+      "poss": 329,
+      "net": -1.2
     }
   ]
 }
