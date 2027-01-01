@@ -5,7 +5,7 @@ const { leaderboard } = require('../lib/profile')
 
 test('the glossary: every category\'s stats, and no 1-for-1 shooting record', () => {
   const d = glossaryDoc()
-  assert.deepStrictEqual(d.groups.map(g => g.id).slice(0, 2), ['impact', 'creation'])
+  assert.deepStrictEqual(d.groups.map(g => g.id).slice(0, 2), ['impact', 'offense'])
   for (const g of d.groups) for (const l of g.stats) assert.ok(d.stats[l], l)
   // A shooting percentage's record needs its shots in the top half too (Ibaka's 100% on
   // wide-open 3s was one make).

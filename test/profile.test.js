@@ -434,13 +434,11 @@ test('playoffs profile: his runs in the regular profile\'s shape, percentiles fr
   assert.deepStrictEqual(p.playoffs, r.playoffs)
 })
 
-test('a stat\'s decimals follow the sheet\'s rounding row, never past its values\'', () => {
+test('a stat\'s decimals follow the sheet\'s rounding row, or its values\' without one', () => {
   // Shooting+ is "0" (Ben's export writes it 142.2), BPM has none set.
   const d = leaderboard('2025-26')
   assert.strictEqual(d.stats['Shooting+'].dec, 0)
   assert.strictEqual(d.stats.BPM.dec, 1)
-  // Good:Bad Pass is "1.00", but its values carry one place.
-  assert.strictEqual(d.stats['Good:Bad Pass'].dec, 1)
 })
 
 test('multi-year stats say how many seasons they span in the regular season only', () => {
@@ -534,11 +532,11 @@ test('before 2000-01 every season is a row of Ben\'s Format export, nothing work
   const kerr = at(buildProfile('steve-kerr'), '1998-99')
   assert.ok(!kerr.empty && !kerr.unsourced)
   assert.deepStrictEqual([kerr.mp, kerr.tm], [732, 'SAS'])
-  // Kobe's 1996-97: the play-by-play archive's games (67 of his 71), every stat the sheet's.
+  // Kobe's 1996-97: all 71 of his games, every stat the sheet's.
   const kobe = buildProfile('kobe-bryant')
   const i = kobe.seasons.findIndex(s => s.season === '1996-97')
   const s = kobe.seasons[i]
-  assert.deepStrictEqual([s.mp, s.gp, s.tm, s.role], [1010, 67, 'LAL', 'Spot-Up Shooter'])
+  assert.deepStrictEqual([s.mp, s.gp, s.tm, s.role], [1101, 71, 'LAL', 'Spot-Up Shooter'])
   assert.ok(!s.derived && !s.unsourced && kobe.stats.OBPM.vals[i] !== null)
   assert.ok(leaderboard('1996-97').players.some(r => r.slug === 'kobe-bryant'))
   assert.ok(buildProfile('kobe-bryant', { type: 'playoffs' }).seasons.every(x => !x.unsourced))
@@ -611,7 +609,7 @@ test("footprint: teammates' stats leave his own shots out (Giannis's teammates s
 
 test('leaderboard: a season\'s players with each stat as their profiles show it, and Footprint\'s swings in the regular season', () => {
   const d = leaderboard('2025-26')
-  assert.deepStrictEqual(d.groups.map(g => g.id), ['impact', 'creation', 'offense', 'rim', 'shooting', 'adv-shooting', 'defense', 'man-defense', 'team', 'transition', 'half-court', 'adj-factors', 'footprint', 'lonestar', 'lonestar-duo'])
+  assert.deepStrictEqual(d.groups.map(g => g.id), ['impact', 'offense', 'scoring', 'creation', 'rim', 'shooting', 'adv-shooting', 'defense', 'man-defense', 'team', 'adj-factors', 'transition', 'half-court', 'footprint', 'lonestar', 'lonestar-duo'])
   // Every group's stats and their sides (Lonestar's on and off), then the hidden
   // single-season rim-defense columns and Footprint's span weights (in no group).
   const hidden = d.labels.filter(l => !d.groups.some(g => g.stats.some(x => x === l || (d.stats[x].sub || []).includes(l))))
@@ -749,7 +747,7 @@ test('leaderboard recent: the last 30 days as the sheet scoped them, with the st
     assert.ok(doc.players.every(p => p.v[top] === null || (p.p[top] >= 0 && p.p[top] <= 100)))
   }
   // Ben's DEV-only categories too: the window is the production sheet's.
-  assert.deepStrictEqual(doc.groups.filter(g => g.na).map(g => g.id), ['adv-shooting', 'man-defense', 'team', 'transition', 'half-court', 'adj-factors', 'footprint', 'lonestar'])
+  assert.deepStrictEqual(doc.groups.filter(g => g.na).map(g => g.id), ['adv-shooting', 'man-defense', 'team', 'adj-factors', 'transition', 'half-court', 'footprint', 'lonestar'])
   assert.strictEqual(doc.stats.LIFT.na, true)
   assert.ok(!doc.stats.BPM.na)
 })
@@ -758,11 +756,11 @@ test('playoffs: LIFT for every run, with the model\'s spans; stats their sheet l
   const spans = require('../data/lift-spans.json').playoffs
   const { labels, players } = leaderboard('2022-23', { type: 'playoffs' })
   const lebron = players.find(p => p.slug === 'lebron-james')
-  assert.strictEqual(lebron.v[labels.indexOf('LIFT')], 5.1)
+  assert.strictEqual(lebron.v[labels.indexOf('LIFT')], 5.4)
   // Ben's export: his 3 and 18 years ending in 2023; no 2, as he missed the 2022 playoffs.
   assert.strictEqual(lebron.liftSpans[0], null)
-  assert.strictEqual(lebron.liftSpans[1][0], 5.81)
-  assert.strictEqual(lebron.liftSpans[16][0], 9.37)
+  assert.strictEqual(lebron.liftSpans[1][0], 6.05)
+  assert.strictEqual(lebron.liftSpans[16][0], 9.34)
   assert.deepStrictEqual(lebron.liftSpans, spans[2544][2023])
   for (const l of ['DP RAPM', 'CORP', 'mSQ impact']) assert.ok(!labels.includes(l), l)
   for (const l of ['Time of Poss %', 'HC pts/75', 'Trans pts/75']) assert.notStrictEqual(lebron.v[labels.indexOf(l)] ?? null, null, l)
