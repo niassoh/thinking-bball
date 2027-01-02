@@ -1,36 +1,29 @@
 {
   "season": "2026-27",
   "team": "DAL",
-  "gp": 30,
-  "generatedAt": "2026-12-31T14:46:41.931Z",
+  "gp": 31,
+  "generatedAt": "2027-01-02T15:33:01.828Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · DAL",
-      "minutes": 472,
-      "poss": 942,
-      "net": 0.7
+      "minutes": 495,
+      "poss": 987,
+      "net": 0.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DAL",
-      "minutes": 1017,
-      "poss": 2098,
-      "net": 4.2
+      "minutes": 1042,
+      "poss": 2146,
+      "net": 4.7
     },
     {
       "label": "On, w/o Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 215,
-      "poss": 419,
-      "net": -9.8
-    },
-    {
-      "label": "On, w/o Gafford",
-      "sub": "2026–27 · DAL",
-      "minutes": 289,
-      "poss": 579,
-      "net": 3.8
+      "minutes": 238,
+      "poss": 464,
+      "net": -9.3
     },
     {
       "label": "On, w/o Risacher",
@@ -40,11 +33,18 @@
       "net": 5.1
     },
     {
+      "label": "On, w/o Gafford",
+      "sub": "2026–27 · DAL",
+      "minutes": 312,
+      "poss": 624,
+      "net": 3.2
+    },
+    {
       "label": "Neither Clayton Jr. nor Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 210,
-      "poss": 432,
-      "net": -8.3
+      "minutes": 236,
+      "poss": 480,
+      "net": -5
     }
   ]
 }
