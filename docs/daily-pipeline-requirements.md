@@ -36,7 +36,7 @@ that fails keeps yesterday's files and the rest still run.
 | 6 | Lineups | `npm run pull:lineups` | `data/lineups/`, `data/lineup-players.json`, `data/stints.json` |
 | 7 | Bio | `npm run pull:bio` | `data/bio.json`; a rookie site_Data doesn't list yet takes the NBA id from 6's player list |
 | 8 | Player totals | `npm run pull:player-totals` | `data/player-totals.json` |
-| 9 | Game logs, WOWY | `npm run pull:games` | `data/gamelog/`, `data/wowy/` (WOWY summed from 6's files) |
+| 9 | Game logs, WOWY | `npm run pull:games` | `data/gamelog/`, `data/wowy/` (WOWY summed from 6's files), `data/game-days/` (every player's line in every game, a file a day) |
 | 10 | Shots | `npm run pull:shots` | `data/shotshift/`; ESPN's finished games are cached between runs |
 | 11 | Tracking seasons | `node scripts/tracking-seasons.js` | `data/tracking-seasons.json`, from the bucket's season files |
 | 12 | Play-by-play | on the Mac, at 5 am and the 7 am top-up (below) | `data/pbp/<season>/<gameId>.json.gz`: each new game's NBA.com v3 play-by-play and starters, checked against pbpstats' final score (kept in git, about 10 KB a game) |
@@ -190,8 +190,7 @@ and pushing the frontend by hand.
 - **Local work:** pull before changing `data/`; the run commits it every night.
 - **Minutes:** 2,000 a month on the free tier, shared by all private repos; when they run
   out, runs stop until the month resets. Expect about 20–35 minutes a night until January
-  and 35–70 after. If it gets tight: fetch game logs only for players whose team played,
-  or run the recent shift every other day.
+  and 35–70 after. If it gets tight: run the recent shift every other day.
 
 ## Season rollover (each October)
 
