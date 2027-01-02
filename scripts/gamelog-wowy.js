@@ -1,5 +1,5 @@
 // For every player in the latest season pull:
-//   data/gamelog/<slug>.json: last 5 games (pbpstats game logs + game list for
+//   data/gamelog/<slug>.json: last 5 games (pbpstats' lines a day, lib/gameDays.js + game list for
 //     home/away and final score; opponent tier from the latest teamcat Net rank)
 //     and games played in the shared recent window (lib/window.js)
 //   data/wowy/<slug>.json: team net rating per 100 with him on/off, and on
@@ -13,6 +13,7 @@ const fs = require('fs')
 const path = require('path')
 const { loadSheet, loadCache, slugify, num } = require('../lib/players')
 const pbp = require('../lib/pbpstats')
+const gameDays = require('../lib/gameDays')
 const { writeArtifact, loadBio, latestSeasonRows } = require('../lib/artifacts')
 const { recentWindow } = require('../lib/window')
 const { sum } = require('../lib/lineups')
@@ -79,6 +80,12 @@ const main = async () => {
   const poKey = `dailycat-playoffs-${season.slice(-2)}`
   const mateRows = TYPE === 'playoffs' && loadCache()[poKey] ? loadSheet(poKey).rows : rows
 
+  // The playoffs keep a call a player: run by hand, over far fewer of them.
+  const list = [...games.values()]
+  const allLogs = TYPE === 'regular' ? gameDays.gameLogs(list, await gameDays.update(season, list, d => pbp.dayTotals(season, d))) : null
+  // Only the season type's own games (a play-in game can show up in playoff logs).
+  const logsOf = async id => (allLogs ? allLogs[id] || [] : (await pbp.gameLogs(id, season, TYPE)).filter(g => games.has(g.GameId)))
+
   let logsChanged = 0
   let wowyChanged = 0
   let skipped = 0
@@ -88,7 +95,7 @@ const main = async () => {
     const nbaId = bio[slug] && bio[slug].nbaId
     if (!nbaId) { skipped++; continue }
     try {
-      const changed = await updatePlayer({ r, slug, nbaId, season, games, win, netRank, bio, rows: mateRows })
+      const changed = await updatePlayer({ r, slug, nbaId, logs: await logsOf(nbaId), season, games, win, netRank, bio, rows: mateRows })
       logsChanged += changed.logs
       wowyChanged += changed.wowy
     } catch (err) {
@@ -100,10 +107,8 @@ const main = async () => {
   console.log(`gamelog-wowy ${season}${TYPE === 'playoffs' ? ' playoffs' : ''}: ${logsChanged} game logs and ${wowyChanged} WOWY files changed; ${skipped} players without an NBA id; ${failed.length} failed${failed.length ? ': ' + failed.join(', ') : ''}`)
 }
 
-const updatePlayer = async ({ r, slug, nbaId, season, games, win, netRank, bio, rows }) => {
+const updatePlayer = async ({ r, slug, nbaId, logs, season, games, win, netRank, bio, rows }) => {
   const changed = { logs: 0, wowy: 0 }
-  // Only the season type's own games (a play-in game can show up in playoff logs).
-  const logs = (await pbp.gameLogs(nbaId, season, TYPE)).filter(g => games.has(g.GameId))
   if (!logs.length) return changed
   const counts = win
     ? { recent: { start: win.start, end: win.end, games: logs.filter(g => g.Date >= win.start && g.Date <= win.end).length, seasonGames: logs.length } }
