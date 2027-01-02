@@ -4,10 +4,11 @@
 # the regular season's every column comes from it here) and his team sheet (sheets-teamcat.js's
 # own), and redeploys the test site, once a day. launchd
 # (com.thinkingbball.test) runs it with --auto every 5 minutes from 5:40 to 11 am Pacific: it
-# starts once the nightly's data is on master, while no production run is driving the team
-# sheet, and exits otherwise. 11 am runs it regardless, unless it's done: the fallback for a
-# late nightly, and the second try after a failure. A Mac asleep runs it on waking. Without
-# --auto it runs now. It doesn't run the nightly itself: a second run would read the stats and
+# starts once the nightly's data is on master and Ben's own nightly has filled both sheets
+# (scripts/sheets-ready.js), and exits otherwise. A production run still going doesn't hold it
+# up: that one drives other sheets. 11 am runs it regardless, unless it's done: the fallback
+# for a late nightly, and the second try after a failure. A Mac asleep runs it on waking.
+# Without --auto it runs now. It doesn't run the nightly itself: a second run would read the stats and
 # team sheets and NBA.com twice a day. The data cache merges key by key
 # (scripts/merge-cache.js: master's season being played, this branch's backfilled past
 # seasons, which this branch keeps); the game logs and WOWY files take master's; the audit
@@ -18,6 +19,7 @@ cd "${0:A:h}/.."
 SITE_REF=team-units
 BRANCH=claude-copy-backfill
 DEV_SHEET=1pAtEMUpYzhsaHt5uzHcEOO1BXsWSvdIs1BAbf5Tyruk
+TEAM_SHEET=11JdznMRAicSvnMW2aMeDoTK9SpkSseoj7HPTmiaAi0w # sheets-teamcat.js's default
 SEASON=2026-27
 # Git's own credential manager can wait on a login window no one sees; gh's token never does.
 export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=2
@@ -33,9 +35,7 @@ if [[ "${1:-}" == --auto ]]; then
     [[ $last == "$TODAY tried" ]] && exit 0
     git fetch -q origin master || exit 0
     [[ -n "$(git log -1 --since=midnight --grep='^Data: nightly' --format=%h origin/master)" ]] || exit 0
-    for wf in nightly.yml team-retry.yml; do
-      [[ "$(gh run list -R niassoh/thinking-bball -w $wf -L 10 --json status -q 'map(select(.status != "completed")) | length')" == 0 ]] || exit 0
-    done
+    node scripts/sheets-ready.js $DEV_SHEET $TEAM_SHEET > /dev/null 2>&1 || exit 0
   fi
 fi
 print "$TODAY tried" > $STAMP
@@ -49,6 +49,18 @@ fail() {
   [[ -n "${NTFY_TOPIC:-}" ]] && curl -s -m 20 -H 'Title: thinking-bball test' -d "$1" "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
   exit 1
 }
+# The sheets are read whatever this says (a first read at 11 am, or one by hand, can be before
+# they're filled), but whoever is relying on the site hears that they aren't all new.
+warn() {
+  print "WARNING: $1"
+  osascript -e "display notification \"$1\" with title \"thinking-bball test\""
+  [[ -n "${NTFY_TOPIC:-}" ]] && curl -s -m 20 -H 'Title: thinking-bball test' -d "$1" "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+}
+if ! sheets=$(node scripts/sheets-ready.js $DEV_SHEET $TEAM_SHEET); then
+  warn "test refresh: Ben's sheets aren't filled for today yet, so the site may show yesterday's stats"
+elif [[ -n "$sheets" ]]; then
+  warn "test refresh: Ben's nightly says ${sheets//\"/}"
+fi
 
 [[ "$(git branch --show-current)" == $BRANCH ]] || fail "test refresh: $PWD isn't on $BRANCH"
 [[ -z "$(git status --porcelain --untracked-files=no)" ]] || fail "test refresh: $BRANCH has uncommitted changes, skipped"
