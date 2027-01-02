@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "DAL",
   "gp": 20,
-  "generatedAt": "2026-12-30T13:53:02.900Z",
+  "generatedAt": "2027-01-02T13:36:26.097Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -14,9 +14,9 @@
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DAL",
-      "minutes": 872,
-      "poss": 1762,
-      "net": 1.9
+      "minutes": 920,
+      "poss": 1855,
+      "net": 2.4
     },
     {
       "label": "On, w/o Flagg",
@@ -26,13 +26,6 @@
       "net": -4.3
     },
     {
-      "label": "On, w/o Gafford",
-      "sub": "2026–27 · DAL",
-      "minutes": 258,
-      "poss": 546,
-      "net": 8.2
-    },
-    {
       "label": "On, w/o Risacher",
       "sub": "2026–27 · DAL",
       "minutes": 367,
@@ -40,11 +33,18 @@
       "net": 9
     },
     {
+      "label": "On, w/o Gafford",
+      "sub": "2026–27 · DAL",
+      "minutes": 258,
+      "poss": 546,
+      "net": 8.2
+    },
+    {
       "label": "Neither Irving nor Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 254,
-      "poss": 504,
-      "net": -12.3
+      "minutes": 302,
+      "poss": 597,
+      "net": -8.7
     }
   ]
 }

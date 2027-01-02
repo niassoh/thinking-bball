@@ -2,7 +2,7 @@
   "season": "2026-27",
   "team": "WAS",
   "gp": 27,
-  "generatedAt": "2026-12-31T14:42:51.399Z",
+  "generatedAt": "2027-01-02T14:05:04.003Z",
   "rows": [
     {
       "label": "Team, he’s on",
@@ -14,9 +14,9 @@
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · WAS",
-      "minutes": 710,
-      "poss": 1437,
-      "net": -7.7
+      "minutes": 758,
+      "poss": 1534,
+      "net": -8.4
     },
     {
       "label": "On, w/o Young",
@@ -26,13 +26,6 @@
       "net": -11.3
     },
     {
-      "label": "On, w/o George",
-      "sub": "2026–27 · WAS",
-      "minutes": 253,
-      "poss": 528,
-      "net": -13.4
-    },
-    {
       "label": "On, w/o Dybantsa",
       "sub": "2026–27 · WAS",
       "minutes": 241,
@@ -40,11 +33,18 @@
       "net": -5.7
     },
     {
+      "label": "On, w/o George",
+      "sub": "2026–27 · WAS",
+      "minutes": 253,
+      "poss": 528,
+      "net": -13.4
+    },
+    {
       "label": "Neither Davis nor Young",
       "sub": "2026–27 · WAS",
-      "minutes": 181,
-      "poss": 360,
-      "net": -13.3
+      "minutes": 196,
+      "poss": 389,
+      "net": -11.3
     }
   ]
 }
