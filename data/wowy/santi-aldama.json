@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "DAL",
-  "gp": 22,
-  "generatedAt": "2026-12-30T14:13:56.968Z",
+  "gp": 23,
+  "generatedAt": "2027-01-02T13:59:01.280Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · DAL",
-      "minutes": 398,
-      "poss": 791,
-      "net": 11.3
+      "minutes": 432,
+      "poss": 855,
+      "net": 12.3
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DAL",
-      "minutes": 1091,
-      "poss": 2249,
-      "net": 0.3
+      "minutes": 1105,
+      "poss": 2277,
+      "net": 0
     },
     {
       "label": "On, w/o Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 150,
-      "poss": 291,
-      "net": -1
-    },
-    {
-      "label": "On, w/o Gafford",
-      "sub": "2026–27 · DAL",
-      "minutes": 244,
-      "poss": 491,
-      "net": 14.5
+      "minutes": 184,
+      "poss": 355,
+      "net": 3.7
     },
     {
       "label": "On, w/o Risacher",
       "sub": "2026–27 · DAL",
-      "minutes": 270,
-      "poss": 524,
-      "net": 14.9
+      "minutes": 281,
+      "poss": 545,
+      "net": 14.5
+    },
+    {
+      "label": "On, w/o Gafford",
+      "sub": "2026–27 · DAL",
+      "minutes": 278,
+      "poss": 556,
+      "net": 15.7
     },
     {
       "label": "Neither Aldama nor Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 276,
-      "poss": 561,
-      "net": -13.2
+      "minutes": 290,
+      "poss": 589,
+      "net": -13.6
     }
   ]
 }

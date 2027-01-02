@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "WAS",
-  "gp": 34,
-  "generatedAt": "2026-12-31T14:20:48.017Z",
+  "gp": 35,
+  "generatedAt": "2027-01-02T13:35:49.236Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · WAS",
-      "minutes": 1158,
-      "poss": 2380,
-      "net": -4
+      "minutes": 1191,
+      "poss": 2448,
+      "net": -4.9
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · WAS",
-      "minutes": 484,
-      "poss": 972,
-      "net": -12
-    },
-    {
-      "label": "On, w/o George",
-      "sub": "2026–27 · WAS",
-      "minutes": 398,
-      "poss": 828,
-      "net": -9.2
+      "minutes": 499,
+      "poss": 1001,
+      "net": -11.3
     },
     {
       "label": "On, w/o Dybantsa",
       "sub": "2026–27 · WAS",
-      "minutes": 468,
-      "poss": 964,
-      "net": -4.9
+      "minutes": 477,
+      "poss": 983,
+      "net": -5.8
+    },
+    {
+      "label": "On, w/o George",
+      "sub": "2026–27 · WAS",
+      "minutes": 431,
+      "poss": 896,
+      "net": -11
     },
     {
       "label": "On, w/o Davis",
       "sub": "2026–27 · WAS",
-      "minutes": 529,
-      "poss": 1077,
-      "net": -5.8
+      "minutes": 562,
+      "poss": 1145,
+      "net": -7.4
     },
     {
-      "label": "Neither Young nor George",
+      "label": "Neither Young nor Dybantsa",
       "sub": "2026–27 · WAS",
-      "minutes": 199,
-      "poss": 406,
-      "net": -10.6
+      "minutes": 146,
+      "poss": 298,
+      "net": 0
     }
   ]
 }

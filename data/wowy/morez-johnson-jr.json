@@ -1,50 +1,50 @@
 {
   "season": "2026-27",
   "team": "DAL",
-  "gp": 30,
-  "generatedAt": "2026-12-30T14:10:40.684Z",
+  "gp": 31,
+  "generatedAt": "2027-01-02T13:57:46.012Z",
   "rows": [
     {
       "label": "Team, he’s on",
       "sub": "2026–27 · DAL",
-      "minutes": 607,
-      "poss": 1234,
-      "net": 5.2
+      "minutes": 635,
+      "poss": 1290,
+      "net": 5.5
     },
     {
       "label": "Team, he’s off",
       "sub": "2026–27 · DAL",
-      "minutes": 881,
-      "poss": 1805,
-      "net": 1.8
+      "minutes": 901,
+      "poss": 1843,
+      "net": 1.9
     },
     {
       "label": "On, w/o Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 198,
-      "poss": 387,
-      "net": -6.7
-    },
-    {
-      "label": "On, w/o Gafford",
-      "sub": "2026–27 · DAL",
-      "minutes": 492,
-      "poss": 1010,
-      "net": 6.6
+      "minutes": 226,
+      "poss": 442,
+      "net": -4.3
     },
     {
       "label": "On, w/o Risacher",
       "sub": "2026–27 · DAL",
       "minutes": 274,
       "poss": 552,
-      "net": 2.9
+      "net": 2.7
+    },
+    {
+      "label": "On, w/o Gafford",
+      "sub": "2026–27 · DAL",
+      "minutes": 520,
+      "poss": 1066,
+      "net": 6.9
     },
     {
       "label": "Neither Johnson Jr. nor Flagg",
       "sub": "2026–27 · DAL",
-      "minutes": 228,
-      "poss": 465,
-      "net": -11
+      "minutes": 248,
+      "poss": 502,
+      "net": -9.6
     }
   ]
 }

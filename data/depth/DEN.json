@@ -1,7 +1,7 @@
 {
   "team": "DEN",
   "season": "2026-27",
-  "generatedAt": "2027-01-01T13:03:49.360Z",
+  "generatedAt": "2027-01-02T13:03:37.510Z",
   "rows": [
     {
       "pos": "PG",
@@ -16,7 +16,7 @@
           "name": "Kris Dunn",
           "slug": "kris-dunn",
           "espnId": "2991139",
-          "status": null
+          "status": "DTD"
         },
         {
           "name": "Tyus Jones",
@@ -68,7 +68,7 @@
           "name": "Derrick Jones Jr.",
           "slug": "derrick-jones-jr",
           "espnId": "3936099",
-          "status": "DTD"
+          "status": "OUT"
         },
         {
           "name": "Christian Braun",
@@ -97,7 +97,7 @@
           "name": "Derrick Jones Jr.",
           "slug": "derrick-jones-jr",
           "espnId": "3936099",
-          "status": "DTD"
+          "status": "OUT"
         },
         {
           "name": "Cameron Johnson",
@@ -138,7 +138,7 @@
           "name": "Trevon Brazile",
           "slug": "trevon-brazile",
           "espnId": "4698719",
-          "status": "OUT"
+          "status": null
         }
       ]
     }
